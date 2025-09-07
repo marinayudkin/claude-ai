@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savory Spoon | Breads</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link:hover {
+            color: #a0522d;
+        }
+
+        .btn-primary {
+            background-color: #a0522d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a4524;
+        }
+
+        .bread-card:hover .bread-img {
+            transform: scale(1.05);
+        }
+
+        .difficulty-easy {
+            background-color: #c3d9c4;
+            color: #2d5a2e;
+        }
+
+        .difficulty-medium {
+            background-color: #f9e3a1;
+            color: #8a6d3b;
+        }
+
+        .difficulty-hard {
+            background-color: #f4c7c3;
+            color: #a94442;
+        }
+    </style>
+</head>
+
+<body class="bg-[#ffffff] text-[#333333] font-sans">
+    <!-- Navigation -->
+    <nav class="bg-[#f9f6f1] py-4 px-6 shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-[#a0522d]">Savory Spoon</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link font-medium">Home</a>
+                <a href="appetizers.html" class="nav-link font-medium">Appetizers</a>
+                <a href="bread.html" class="nav-link font-medium text-[#a0522d]">Breads</a>
+                <a href="#" class="nav-link font-medium">About</a>
+                <a href="#" class="nav-link font-medium">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="py-16 bg-[#f9f6f1]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center">
+                <h1 class="text-4xl font-serif font-bold mb-4">Artisan Bread Recipes</h1>
+                <p class="max-w-2xl mx-auto text-lg">From crusty sourdough to soft dinner rolls - master the art of
+                    bread making</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bread Categories -->
+    <section class="py-8 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="px-4 py-2 rounded-full bg-[#a0522d] text-white">All Breads</button>
+                <button class="px-4 py-2 rounded-full border border-gray-300 hover:bg-[#f9f6f1]">Sourdough</button>
+                <button class="px-4 py-2 rounded-full border border-gray-300 hover:bg-[#f9f6f1]">Whole Grain</button>
+                <button class="px-4 py-2 rounded-full border border-gray-300 hover:bg-[#f9f6f1]">Sweet Breads</button>
+                <button class="px-4 py-2 rounded-full border border-gray-300 hover:bg-[#f9f6f1]">Flatbreads</button>
+                <button class="px-4 py-2 rounded-full border border-gray-300 hover:bg-[#f9f6f1]">Quick Breads</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bread Recipes -->
+    <section class="py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Bread 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/301" alt="Sourdough Bread"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">24 HRS</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-hard">Advanced</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">Classic Sourdough</h3>
+                        <p class="text-sm text-gray-600 mb-4">Traditional sourdough with perfect crust and airy crumb
+                            using your starter.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.9 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bread 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/302" alt="Focaccia"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">3 HRS</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-medium">Intermediate</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">Herb Focaccia</h3>
+                        <p class="text-sm text-gray-600 mb-4">Olive oil-rich Italian flatbread topped with rosemary and
+                            sea salt.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.7 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bread 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/303" alt="Banana Bread"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">1 HR</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-easy">Beginner</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">Moist Banana Bread</h3>
+                        <p class="text-sm text-gray-600 mb-4">Classic banana bread with walnuts - perfect for using
+                            overripe bananas.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.8 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bread 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/304" alt="Baguette"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">6 HRS</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-medium">Intermediate</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">French Baguette</h3>
+                        <p class="text-sm text-gray-600 mb-4">Crispy crust with a light interior - the quintessential
+                            French bread.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.6 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bread 5 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/305" alt="Naan"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">2 HRS</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-easy">Beginner</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">Garlic Naan</h3>
+                        <p class="text-sm text-gray-600 mb-4">Soft, pillowy Indian flatbread brushed with garlic butter.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.9 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bread 6 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/306" alt="Brioche"
+                            class="w-full h-48 object-cover bread-img transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-medium text-[#a0522d]">4 HRS</span>
+                            <span class="text-xs px-2 py-1 rounded-full difficulty-medium">Intermediate</span>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold mb-2">Buttery Brioche</h3>
+                        <p class="text-sm text-gray-600 mb-4">Rich, tender bread with a golden crust - perfect for
+                            French toast.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium">4.7 <i data-feather="star"
+                                    class="w-4 h-4 inline text-[#d4af37]"></i></span>
+                            <a href="#" class="text-[#a0522d] font-medium text-sm">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="mt-12 flex justify-center">
+                <nav class="flex items-center space-x-2">
+                    <a href="#" class="px-3 py-1 rounded-full bg-[#a0522d] text-white">1</a>
+                    <a href="#" class="px-3 py-1 rounded-full hover:bg-[#f9f6f1]">2</a>
+                    <a href="#" class="px-3 py-1 rounded-full hover:bg-[#f9f6f1]">3</a>
+                    <a href="#" class="px-3 py-1 rounded-full hover:bg-[#f9f6f1]">Next <i data-feather="chevron-right"
+                            class="w-4 h-4 inline"></i></a>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Baker's Tips -->
+    <section class="py-16 bg-[#f9f6f1]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-serif font-bold mb-4">Baker's Tips</h2>
+                <p class="max-w-2xl mx-auto text-lg">Essential advice for perfect bread every time</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up">
+                    <div class="w-12 h-12 bg-[#a0522d] rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="thermometer" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-2">Temperature Matters</h3>
+                    <p class="text-sm text-gray-600">Use warm (not hot) water for yeast activation and maintain a
+                        draft-free rising environment.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-[#a0522d] rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="clock" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-2">Patience is Key</h3>
+                    <p class="text-sm text-gray-600">Allow proper rising time - rushing the process affects texture and
+                        flavor development.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-[#a0522d] rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="scales" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-2">Weigh Ingredients</h3>
+                    <p class="text-sm text-gray-600">For consistent results, use a kitchen scale instead of measuring
+                        cups for flour.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#333333] text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-[#d4af37]">Savory Spoon</h3>
+                    <p class="text-sm">Bringing the world's flavors to your kitchen with tested, perfected recipes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Recipes</h4>
+                    <ul class="space-y-2">
+                        <li><a href="appetizers.html" class="text-sm hover:text-[#a0522d]">Appetizers</a></li>
+                        <li><a href="bread.html" class="text-sm hover:text-[#a0522d]">Breads</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Main Courses</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Desserts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Cooking Tips</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Seasonal Guides</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Kitchen Essentials</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="twitter"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-sm text-center">
+                <p>&copy; 2023 Savory Spoon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+
+</html>

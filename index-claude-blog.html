@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naturally Delicious - Gluten-Free Recipes & Lifestyle</title>
+    <meta name="description" content="Discover naturally gluten-free recipes that don't compromise on flavor. From traditional dishes to modern favorites, all naturally free from gluten.">
+    <meta name="keywords" content="naturally gluten-free recipes, gluten-free cooking, celiac-friendly meals, wheat-free recipes">
+    
+    <style>
+        /* CSS Variables for Color Palette */
+        :root {
+            --soft-white: #ffffff;
+            --warm-beige: #f9f6f1;
+            --charcoal-gray: #333333;
+            --terracotta-brown: #a0522d;
+            --muted-sage-green: #c3d9c4;
+            --dusty-gold: #d4af37;
+        }
+
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: var(--charcoal-gray);
+            background-color: var(--soft-white);
+        }
+
+        /* Header & Navigation */
+        .header {
+            background-color: var(--warm-beige);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--terracotta-brown);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--charcoal-gray);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--terracotta-brown);
+        }
+
+        /* Search Bar */
+        .search-container {
+            position: relative;
+        }
+
+        .search-bar {
+            padding: 10px 40px 10px 15px;
+            border: 2px solid var(--muted-sage-green);
+            border-radius: 25px;
+            background-color: var(--soft-white);
+            color: var(--charcoal-gray);
+            width: 250px;
+            font-size: 14px;
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--terracotta-brown);
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--warm-beige) 0%, var(--muted-sage-green) 100%);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--charcoal-gray);
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: var(--terracotta-brown);
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            color: var(--charcoal-gray);
+        }
+
+        .cta-button {
+            background-color: var(--dusty-gold);
+            color: var(--charcoal-gray);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Featured Categories */
+        .featured-categories {
+            padding: 80px 20px;
+            background-color: var(--soft-white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--charcoal-gray);
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--terracotta-brown);
+            margin-bottom: 60px;
+            font-style: italic;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .category-card {
+            background-color: var(--warm-beige);
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .category-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--terracotta-brown);
+        }
+
+        .category-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--charcoal-gray);
+        }
+
+        .category-card p {
+            color: var(--charcoal-gray);
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .category-link {
+            color: var(--terracotta-brown);
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            transition: border-bottom 0.3s ease;
+        }
+
+        .category-link:hover {
+            border-bottom: 2px solid var(--terracotta-brown);
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            background-color: var(--muted-sage-green);
+            padding: 80px 20px;
+        }
+
+        .newsletter-content {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 2.5rem;
+            color: var(--charcoal-gray);
+            margin-bottom: 20px;
+        }
+
+        .newsletter p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: var(--charcoal-gray);
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 15px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .email-input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid var(--soft-white);
+            border-radius: 30px;
+            font-size: 16px;
+            background-color: var(--soft-white);
+        }
+
+        .subscribe-btn {
+            background-color: var(--terracotta-brown);
+            color: var(--soft-white);
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .subscribe-btn:hover {
+            background-color: #8b4513;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--charcoal-gray);
+            color: var(--soft-white);
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-section h3 {
+            color: var(--dusty-gold);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: var(--soft-white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--dusty-gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            color: #aaa;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .search-bar {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">Naturally Delicious</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recipes/">Recipes</a></li>
+                <li><a href="/cookbook/">Cookbook</a></li>
+                <li><a href="/videos/">Videos</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search recipes..." id="searchInput">
+                <button class="search-btn" onclick="performSearch()">🔍</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Naturally Gluten-Free Recipes</h1>
+            <p class="hero-subtitle">Delicious dishes that happen to be gluten-free</p>
+            <p class="hero-description">
+                Discover the joy of cooking with naturally gluten-free ingredients. From traditional family recipes to modern favorites, 
+                every dish is created to satisfy without compromise. No substitutes needed—just pure, delicious food.
+            </p>
+            <a href="/recipes/" class="cta-button">Explore Recipes</a>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Recipe Categories</h2>
+            <p class="section-subtitle">Explore our collection of naturally gluten-free dishes</p>
+            
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">🍽️</div>
+                    <h3>Main Course</h3>
+                    <p>Hearty, satisfying meals that bring the family together. From grilled proteins to rice-based dishes.</p>
+                    <a href="/recipes/main-course.html" class="category-link">View Recipes →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🌮</div>
+                    <h3>Tacos & Mexican</h3>
+                    <p>Authentic flavors using corn tortillas, fresh salsas, and traditional spices that are naturally gluten-free.</p>
+                    <a href="/recipes/tacos.html" class="category-link">View Recipes →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🥗</div>
+                    <h3>Fresh Salads</h3>
+                    <p>Vibrant, nutrient-packed salads with creative dressings and seasonal ingredients.</p>
+                    <a href="/recipes/salads.html" class="category-link">View Recipes →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🍲</div>
+                    <h3>Soups & Stews</h3>
+                    <p>Comforting bowls of goodness, perfect for any season and naturally thickened with wholesome ingredients.</p>
+                    <a href="/recipes/soups.html" class="category-link">View Recipes →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🧁</div>
+                    <h3>Desserts</h3>
+                    <p>Sweet treats made with almond flour, coconut, and other naturally gluten-free ingredients.</p>
+                    <a href="/recipes/desserts.html" class="category-link">View Recipes →</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">👶</div>
+                    <h3>Kid-Friendly</h3>
+                    <p>Simple, fun recipes that kids love and parents can feel good about serving.</p>
+                    <a href="/recipes/kid-friendly.html" class="category-link">View Recipes →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Join Our Community</h2>
+            <p>Get weekly recipes, cooking tips, and gluten-free living advice delivered to your inbox.</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" class="email-input" placeholder="Your email address" required>
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Recipes</h3>
+                <ul>
+                    <li><a href="/recipes/main-course.html">Main Course</a></li>
+                    <li><a href="/recipes/appetizers.html">Appetizers</a></li>
+                    <li><a href="/recipes/desserts.html">Desserts</a></li>
+                    <li><a href="/recipes/breakfast.html">Breakfast</a></li>
+                    <li><a href="/recipes/soups.html">Soups</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="/cookbook/">Digital Cookbook</a></li>
+                    <li><a href="/videos/">Video Tutorials</a></li>
+                    <li><a href="/challenge/">Cooking Challenge</a></li>
+                    <li><a href="/faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="/about/">Our Story</a></li>
+                    <li><a href="/about/subscribe.html">Newsletter</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                    <li><a href="/press.html">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="/terms.html">Terms of Service</a></li>
+                    <li><a href="/accessibility.html">Accessibility</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Naturally Delicious. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Search functionality
+        function performSearch() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            if (searchTerm.trim()) {
+                // In a real implementation, this would search your recipe database
+                alert(`Searching for: ${searchTerm}\n\nThis would redirect to search results page in a full implementation.`);
+                // Example: window.location.href = `/search?q=${encodeURIComponent(searchTerm)}`;
+            }
+        }
+
+        // Newsletter subscription
+        function subscribeNewsletter(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('.email-input').value;
+            
+            // In a real implementation, this would integrate with your email service
+            alert(`Thank you for subscribing with email: ${email}\n\nThis would integrate with Mailchimp or similar service in a full implementation.`);
+            event.target.reset();
+        }
+
+        // Search on Enter key
+        document.getElementById('searchInput').addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | GlutenFree Kitchen</title>
+    <meta name="description" content="Learn how GlutenFree Kitchen protects your privacy and handles your personal information. Our comprehensive privacy policy explains our data practices.">
+    <meta name="keywords" content="privacy policy, data protection, gluten free kitchen privacy">
+    <meta name="author" content="GlutenFree Kitchen">
+    <meta property="og:title" content="Privacy Policy - GlutenFree Kitchen">
+    <meta property="og:description" content="Understanding how we protect your privacy and handle your personal information at GlutenFree Kitchen.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://glutenfreekitchen.com/privacy">
+    <link rel="canonical" href="https://glutenfreekitchen.com/privacy">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #8B4513;
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: #f8f9fa;
+            padding: 0.5rem 0;
+            margin-top: 80px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .breadcrumb-nav {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .breadcrumb-nav a {
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .breadcrumb-nav a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(135deg, #e8f5e8 0%, #d4edda 100%);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #2d5a27;
+            margin-bottom: 1rem;
+        }
+        
+        .page-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .privacy-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .privacy-icon-item {
+            text-align: center;
+        }
+        
+        .privacy-emoji {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .privacy-label {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 4rem 0;
+        }
+        
+        .content-container {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        
+        /* Table of Contents */
+        .toc {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 120px;
+            height: fit-content;
+        }
+        
+        .toc h3 {
+            font-family: 'Playfair Display', serif;
+            color: #2d5a27;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .toc ul {
+            list-style: none;
+        }
+        
+        .toc ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .toc ul li a {
+            color: #666;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            padding: 0.3rem 0;
+            display: block;
+            border-left: 3px solid transparent;
+            padding-left: 1rem;
+        }
+        
+        .toc ul li a:hover,
+        .toc ul li a.active {
+            color: #2d5a27;
+            border-left-color: #2d5a27;
+        }
+        
+        /* Privacy Content */
+        .privacy-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .privacy-section {
+            margin-bottom: 3rem;
+        }
+        
+        .privacy-section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .privacy-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #2d5a27;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .privacy-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #2d5a27;
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .privacy-section h4 {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.8rem;
+            margin-top: 1.5rem;
+        }
+        
+        .privacy-section p {
+            margin-bottom: 1.5rem;
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+        
+        .privacy-section ul, .privacy-section ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.8rem;
+        }
+        
+        .privacy-section ul li, .privacy-section ol li {
+            margin-bottom: 0.8rem;
+            color: #555;
+            line-height: 1.7;
+        }
+        
+        /* Highlight Boxes */
+        .highlight-box {
+            background: linear-gradient(135deg, #e8f5e8 0%, #d4edda 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            border-left: 4px solid #2d5a27;
+        }
+        
+        .highlight-box h4 {
+            font-family: 'Playfair Display', serif;
+            color: #2d5a27;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+            color: #666;
+        }
+        
+        /* Info Box */
+        .info-box {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border-left: 4px solid #28a745;
+        }
+        
+        .info-box h4 {
+            color: #155724;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        
+        .info-box p {
+            color: #155724;
+            margin: 0;
+        }
+        
+        /* Data Cards */
+        .data-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .data-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 4px solid #2d5a27;
+            transition: transform 0.3s ease;
+        }
+        
+        .data-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .data-card h4 {
+            font-weight: 600;
+            color: #2d5a27;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        
+        .data-card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        /* Rights Box */
+        .rights-box {
+            background: #2d5a27;
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .rights-box h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .rights-box p {
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+        
+        .rights-box a {
+            color: #e8f5e8;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.8rem 2rem;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .rights-box a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: #f5f1eb;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section ul li a:hover {
+            color: #f5f1eb;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 1rem;
+            text-align: center;
+            color: #ccc;
+        }
+        
+        /* Last Updated */
+        .last-updated {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .content-container {
+                grid-template-columns: 220px 1fr;
+                gap: 2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+            
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .content-container {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            
+            .toc {
+                position: static;
+                margin-bottom: 2rem;
+            }
+            
+            .privacy-content {
+                padding: 2rem;
+            }
+            
+            .privacy-icons {
+                gap: 1rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .page-header {
+                padding: 2rem 0;
+            }
+            
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .privacy-content {
+                padding: 1.5rem;
+            }
+            
+            .main-content {
+                padding: 2rem 0;
+            }
+            
+            .data-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Privacy Policy - GlutenFree Kitchen",
+        "description": "Privacy policy explaining how GlutenFree Kitchen protects and handles your personal information",
+        "url": "https://glutenfreekitchen.com/privacy"
+    }
+    </script>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recipes">Recipes</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/">Home</a> &gt; <span>Privacy Policy</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Privacy Policy</h1>
+                <p>Your privacy is not just a policy point for us—it's a fundamental reflection of how we see our relationship with you. In an era where personal data often feels like a commodity, we believe in transparency, respect, and genuine care for the information you share with our community.</p>
+                <div class="privacy-icons">
+                    <div class="privacy-icon-item">
+                        <span class="privacy-emoji">🔒</span>
+                        <span class="privacy-label">Secure Data</span>
+                    </div>
+                    <div class="privacy-icon-item">
+                        <span class="privacy-emoji">🤝</span>
+                        <span class="privacy-label">Transparent Practices</span>
+                    </div>
+                    <div class="privacy-icon-item">
+                        <span class="privacy-emoji">💚</span>
+                        <span class="privacy-label">Respectful Use</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="main-content">
+            <div class="container">
+                <div class="content-container">
+                    <!-- Table of Contents -->
+                    <aside class="toc">
+                        <h3>Quick Navigation</h3>
+                        <ul>
+                            <li><a href="#our-approach">Our Approach</a></li>
+                            <li><a href="#information-we-collect">Information We Collect</a></li>
+                            <li><a href="#how-we-use">How We Use Information</a></li>
+                            <li><a href="#sharing-disclosure">Sharing & Disclosure</a></li>
+                            <li><a href="#data-security">Data Security</a></li>
+                            <li><a href="#cookies-tracking">Cookies & Tracking</a></li>
+                            <li><a href="#your-rights">Your Privacy Rights</a></li>
+                            <li><a href="#data-retention">Data Retention</a></li>
+                            <li><a href="#international-users">International Users</a></li>
+                            <li><a href="#children-privacy">Children's Privacy</a></li>
+                            <li><a href="#policy-updates">Policy Updates</a></li>
+                            <li><a href="#contact-us">Contact Us</a></li>
+                        </ul>
+                    </aside>
+
+                    <!-- Privacy Content -->
+                    <div class="privacy-content">
+                        <div class="last-updated">
+                            Last updated: August 20, 2025
+                        </div>
+
+                        <section class="privacy-section" id="our-approach">
+                            <h2>1. Our Privacy Philosophy</h2>
+                            <p>Privacy, to us, represents something profound—the space between who we are publicly and the intimate details that make us uniquely human. When you visit GlutenFree Kitchen, you're not just a data point or analytics metric. You're someone navigating dietary challenges, seeking connection, and trusting us with pieces of your culinary journey.</p>
+                            
+                            <div class="highlight-box">
+                                <h4>🌱 A Different Kind of Relationship</h4>
+                                <p>We approach your privacy like we approach cooking—with intention, care, and respect for the ingredients we're working with. Your personal information isn't just data to us; it's the foundation of trust that allows our community to flourish.</p>
+                            </div>
+
+                            <p>This policy reflects our commitment to transparency about what information we collect, why we need it, and how we protect it. Think of this as an ongoing conversation about mutual respect and digital boundaries—because that's exactly what it is.</p>
+                        </section>
+
+                        <section class="privacy-section" id="information-we-collect">
+                            <h2>2. Information We Collect</h2>
+                            <p>Understanding what information we gather helps illuminate the mechanics of our relationship. Like any meaningful connection, it starts with the basics and deepens through interaction and shared experiences.</p>
+                            
+                            <h3>Information You Provide Directly</h3>
+                            <div class="data-cards">
+                                <div class="data-card">
+                                    <h4>📝 Account Creation</h4>
+                                    <p>Name, email address, username, and password when you join our community. This is your digital handshake with us.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>💬 Community Engagement</h4>
+                                    <p>Comments, recipe reviews, photos of your creations, and forum posts that bring our community to life.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>📧 Communication</h4>
+                                    <p>Messages you send through contact forms, customer support interactions, and newsletter preferences.</p>
+                                </div>
+                            </div>
+
+                            <h3>Information We Collect Automatically</h3>
+                            <p>As you navigate through our digital kitchen, we gather technical information that helps us understand how to serve you better. This automatic collection feels impersonal, but it serves deeply personal purposes—like remembering your dietary preferences or ensuring our recipes load quickly on your devices.</p>
+
+                            <ul>
+                                <li><strong>Usage Data:</strong> Pages you visit, time spent reading recipes, search queries, and browsing patterns</li>
+                                <li><strong>Device Information:</strong> IP address, browser type, operating system, and device characteristics</li>
+                                <li><strong>Location Data:</strong> General geographic location (city/region level) for content localization</li>
+                                <li><strong>Performance Data:</strong> How our site performs on your device, loading times, and error reports</li>
+                            </ul>
+
+                            <div class="info-box">
+                                <h4>🔍 The Psychology of Data Collection</h4>
+                                <p>We collect information not to invade your privacy, but to create a more personalized and meaningful experience. Every data point helps us understand the subtle preferences that make your culinary journey unique.</p>
+                            </div>
+                        </section>
+
+                        <section class="privacy-section" id="how-we-use">
+                            <h2>3. How We Use Your Information</h2>
+                            <p>The transformation of raw information into meaningful experiences mirrors the alchemy of cooking itself. Your data becomes the ingredients for personalization, community connection, and continuous improvement of our shared digital space.</p>
+
+                            <h3>Primary Uses</h3>
+                            <ul>
+                                <li><strong>Personalization:</strong> Recommending recipes based on your dietary preferences and browsing history</li>
+                                <li><strong>Communication:</strong> Sending you newsletters, recipe updates, and community highlights you've requested</li>
+                                <li><strong>Community Building:</strong> Displaying your comments, reviews, and photos to foster connections with other members</li>
+                                <li><strong>Technical Operations:</strong> Maintaining account security, preventing fraud, and ensuring site functionality</li>
+                                <li><strong>Content Development:</strong> Understanding what recipes and content resonate most with our community</li>
+                            </ul>
+
+                            <h3>Analytics and Improvement</h3>
+                            <p>We analyze usage patterns to understand the collective behavior of our community—not to judge individual choices, but to identify opportunities for growth and enhancement. This analysis reveals fascinating insights about dietary trends, seasonal preferences, and the evolving needs of gluten-free cooking enthusiasts.</p>
+
+                            <div class="highlight-box">
+                                <h4>🧠 Understanding User Intent</h4>
+                                <p>Your interactions tell stories—which recipes you save for later, how long you linger on ingredient substitution guides, or which community discussions capture your attention. These behavioral insights help us create more intuitive and helpful experiences.</p>
+                            </div>
+                        </section>
+
+                        <section class="privacy-section" id="sharing-disclosure">
+                            <h2>4. Information Sharing & Disclosure</h2>
+                            <p>The boundaries of information sharing reflect our deepest values about community, trust, and respect. We approach sharing your information with the same careful consideration we'd apply to sharing a cherished family recipe—only when it serves a meaningful purpose and always with appropriate safeguards.</p>
+
+                            <h3>We Never Sell Your Personal Information</h3>
+                            <p>This commitment runs deeper than legal compliance—it's a fundamental principle that shapes every business decision we make. Your trust is more valuable than any potential revenue from data sales, and we structure our entire operation around this belief.</p>
+
+                            <h3>Limited Sharing Scenarios</h3>
+                            <div class="data-cards">
+                                <div class="data-card">
+                                    <h4>🔧 Service Providers</h4>
+                                    <p>Trusted partners who help us deliver our services—email providers, hosting services, and analytics platforms—under strict confidentiality agreements.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>📊 Aggregated Data</h4>
+                                    <p>Anonymous, statistical information about usage trends that can't be traced back to individual users, shared for research or business insights.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>⚖️ Legal Requirements</h4>
+                                    <p>Information disclosure when required by law, court orders, or to protect the rights and safety of our users and community.</p>
+                                </div>
+                            </div>
+
+                            <h3>Community Visibility</h3>
+                            <p>When you engage publicly on our platform—commenting on recipes, sharing photos, or participating in forums—this information becomes part of our shared community experience. We encourage thoughtful consideration of what you choose to share publicly, as these contributions become part of the collective knowledge that makes our community valuable.</p>
+                        </section>
+
+                        <section class="privacy-section" id="data-security">
+                            <h2>5. Data Security Measures</h2>
+                            <p>Security isn't just about technical protections—it's about creating a digital environment where vulnerability and trust can coexist safely. Every security measure we implement reflects our understanding that behind every data point is a real person who deserves protection and respect.</p>
+
+                            <h3>Technical Safeguards</h3>
+                            <ul>
+                                <li><strong>Encryption:</strong> All data transmission uses SSL/TLS encryption, protecting information as it travels between your device and our servers</li>
+                                <li><strong>Secure Storage:</strong> Personal information is stored on secured servers with restricted access and regular security monitoring</li>
+                                <li><strong>Access Controls:</strong> Multi-layered authentication systems ensure only authorized personnel can access sensitive data</li>
+                                <li><strong>Regular Updates:</strong> Continuous security patches and system updates to protect against emerging threats</li>
+                            </ul>
+
+                            <h3>Human Element</h3>
+                            <p>The strongest encryption means nothing without human wisdom and ethical commitment. Our team undergoes regular privacy training, operates under strict confidentiality agreements, and approaches your data with the respect it deserves. We've built a culture where protecting user privacy isn't just a job requirement—it's a shared value that guides daily decisions.</p>
+
+                            <div class="info-box">
+                                <h4>🛡️ Continuous Vigilance</h4>
+                                <p>Security isn't a destination but an ongoing journey of adaptation and improvement. We regularly assess our practices, update our protocols, and invest in new technologies to stay ahead of evolving privacy challenges.</p>
+                            </div>
+                        </section>
+
+                        <section class="privacy-section" id="cookies-tracking">
+                            <h2>6. Cookies & Tracking Technologies</h2>
+                            <p>Cookies represent a fascinating intersection of convenience and privacy concerns. These small digital breadcrumbs help create seamless, personalized experiences while raising important questions about tracking and user autonomy.</p>
+
+                            <h3>Types of Cookies We Use</h3>
+                            <div class="data-cards">
+                                <div class="data-card">
+                                    <h4>🍪 Essential Cookies</h4>
+                                    <p>Required for basic site functionality—remembering you're logged in, maintaining your shopping cart, and ensuring security features work properly.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>📈 Analytics Cookies</h4>
+                                    <p>Help us understand how users interact with our site, identifying popular content and areas for improvement through aggregate data analysis.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>⚙️ Preference Cookies</h4>
+                                    <p>Remember your settings, dietary restrictions, and customization choices to create a more personalized experience across visits.</p>
+                                </div>
+                            </div>
+
+                            <h3>Your Cookie Choices</h3>
+                            <p>We believe in informed consent and meaningful control over your digital experience. You can manage cookie preferences through your browser settings, though disabling certain cookies may limit some functionality. We've designed our cookie implementation to be as transparent and user-controlled as possible, because privacy should always be a choice, not an assumption.</p>
+
+                            <h3>Third-Party Tracking</h3>
+                            <p>We carefully evaluate any third-party services that might place cookies on your device, ensuring they align with our privacy values and provide genuine value to your experience. When we do work with external partners, we require strict data protection agreements and transparent disclosure of their practices.</p>
+                        </section>
+
+                        <section class="privacy-section" id="your-rights">
+                            <h2>7. Your Privacy Rights</h2>
+                            <p>Your relationship with your personal data reflects broader questions about autonomy, control, and digital self-determination. We recognize that true privacy requires not just protection, but empowerment—giving you meaningful ways to shape how your information is collected, used, and maintained.</p>
+
+                            <div class="rights-box">
+                                <h4>💪 Empower Your Privacy</h4>
+                                <p>Take control of your personal information and privacy settings. Your data, your choices, your peace of mind.</p>
+                                <a href="/privacy-dashboard">Manage Your Privacy</a>
+                            </div>
+
+                            <h3>Fundamental Rights</h3>
+                            <ul>
+                                <li><strong>Access:</strong> Request a complete copy of all personal information we have about you</li>
+                                <li><strong>Correction:</strong> Update or correct any inaccurate personal information in our systems</li>
+                                <li><strong>Deletion:</strong> Request removal of your personal information, subject to legal and operational requirements</li>
+                                <li><strong>Portability:</strong> Receive your data in a structured, machine-readable format for transfer to other services</li>
+                                <li><strong>Objection:</strong> Object to certain types of data processing, particularly for marketing purposes</li>
+                                <li><strong>Restriction:</strong> Request limitations on how we process your information in specific circumstances</li>
+                            </ul>
+
+                            <h3>Exercising Your Rights</h3>
+                            <p>We've designed our rights fulfillment process to be straightforward and respectful of your time. Most requests can be handled through your account dashboard, while more complex requests receive personal attention from our privacy team. We typically respond within 30 days, though some requests may require additional time for thorough processing.</p>
+
+                            <h3>The Philosophy of User Control</h3>
+                            <p>True privacy rights extend beyond legal compliance to encompass genuine respect for user autonomy. We believe you should have meaningful control over your digital footprint, not just theoretical rights buried in legal language. This philosophy shapes everything from our interface design to our customer service training.</p>
+                        </section>
+
+                        <section class="privacy-section" id="data-retention">
+                            <h2>8. Data Retention Practices</h2>
+                            <p>The lifecycle of your personal information reflects our understanding of digital memory and forgetting. In a world where data can persist indefinitely, we believe in intentional retention policies that balance practical needs with respect for your privacy evolution over time.</p>
+
+                            <h3>Retention Periods</h3>
+                            <div class="data-cards">
+                                <div class="data-card">
+                                    <h4>👤 Account Information</h4>
+                                    <p>Maintained while your account remains active, plus 2 years after deletion to prevent immediate re-registration abuse and fulfill legal obligations.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>💬 Community Content</h4>
+                                    <p>Public comments and reviews retained indefinitely as part of our community knowledge base, unless specific deletion is requested.</p>
+                                </div>
+                                <div class="data-card">
+                                    <h4>📊 Analytics Data</h4>
+                                    <p>Aggregated usage statistics retained for 3 years to identify long-term trends, with personal identifiers removed after 18 months.</p>
+                                </div>
+                            </div>
+
+                            <h3>The Right to Be Forgotten</h3>
+                            <p>Digital forgetting represents one of the most complex aspects of modern privacy. While we respect your right to request data deletion, we also consider the impact on community continuity and the valuable contributions you've made to our shared knowledge. We approach these requests with nuance, working to balance individual privacy desires with collective community benefit.</p>
+
+                            <h3>Automated Deletion</h3>
+                            <p>We've implemented automated systems to regularly purge unnecessary data, reducing our overall data footprint and your privacy exposure. These systems reflect our belief that collecting less and retaining less often serves everyone's interests better than comprehensive data hoarding.</p>
+                        </section>
+
+                        <section class="privacy-section" id="international-users">
+                            <h2>9. International Data Transfers</h2>
+                            <p>Privacy protection across borders reflects the complex realities of our interconnected digital world. While our primary operations are based in Canada, the nature of modern web infrastructure means your data may travel across jurisdictions as part of normal technical operations.</p>
+
+                            <h3>Cross-Border Data Protection</h3>
+                            <p>When we transfer data internationally, we ensure appropriate safeguards are in place through contractual protections, adequacy decisions, or other legally recognized transfer mechanisms. We carefully evaluate the privacy laws and practices of any jurisdiction where your data might be processed.</p>
+
+                            <h3>Regional Privacy Variations</h3>
+                            <ul>
+                                <li><strong>Canadian Users:</strong> Full protection under PIPEDA (Personal Information Protection and Electronic Documents Act)</li>
+                                <li><strong>EU/UK Users:</strong> GDPR compliance with enhanced rights and protections</li>
+                                <li><strong>California Residents:</strong> CCPA rights including detailed disclosure and deletion options</li>
+                                <li><strong>Other Jurisdictions:</strong> Best-practice privacy protections regardless of local requirements</li>
+                            </ul>
+
+                            <div class="highlight-box">
+                                <h4>🌍 Universal Privacy Standards</h4>
+                                <p>We believe privacy shouldn't depend on geography. Regardless of where you live, you deserve transparent, respectful data practices and meaningful control over your personal information.</p>
+                            </div>
+                        </section>
+
+                        <section class="privacy-section" id="children-privacy">
+                            <h2>10. Children's Privacy Protection</h2>
+                            <p>Protecting children's privacy requires special consideration of developmental factors, family dynamics, and the unique vulnerabilities that come with digital inexperience. Our approach to children's data reflects not just legal compliance, but genuine care for young people's digital safety and autonomy development.</p>
+
+                            <h3>Age Verification</h3>
+                            <p>We do not knowingly collect personal information from children under 13 without parental consent. Our registration process includes age verification, and we encourage parents to discuss online privacy with their children as part of broader digital literacy education.</p>
+
+                            <h3>Family Cooking Experiences</h3>
+                            <p>We recognize that cooking is often a family activity, and children may use our site under parental supervision. In these cases, we encourage parents to review this privacy policy with their children and maintain oversight of any account creation or community participation.</p>
+
+                            <h3>Educational Approach</h3>
+                            <p>When we do interact with younger users (with appropriate parental consent), we try to model good privacy practices and help them understand the importance of protecting personal information online. This educational component reflects our belief that privacy awareness should develop alongside digital skills.</p>
+                        </section>
+
+                        <section class="privacy-section" id="policy-updates">
+                            <h2>11. Privacy Policy Updates</h2>
+                            <p>Privacy policies, like relationships, evolve over time. Changes in technology, law, and business practices necessitate periodic updates that reflect new realities while maintaining our core commitment to your privacy and trust.</p>
+
+                            <h3>Notification Process</h3>
+                            <p>When we update this policy, we'll notify you through multiple channels—email updates, prominent website notices, and account dashboard alerts. Significant changes receive more prominent notification, while minor clarifications may only require standard notice.</p>
+
+                            <h3>Meaningful Consent</h3>
+                            <p>We believe policy updates should involve genuine consent, not assumed acceptance through continued use. For material changes that affect how we collect, use, or share your information, we'll seek explicit consent and provide clear explanations of what's changing and why.</p>
+
+                            <div class="info-box">
+                                <h4>📅 Change Philosophy</h4>
+                                <p>We approach policy changes with the same thoughtfulness we bring to recipe development—carefully testing, gathering feedback, and ensuring the final result serves our community's best interests.</p>
+                            </div>
+
+                            <h3>Version History</h3>
+                            <p>We maintain a complete history of policy changes, allowing you to see how our privacy practices have evolved and understand the reasoning behind specific updates. This transparency reflects our commitment to accountability in privacy governance.</p>
+                        </section>
+
+                        <section class="privacy-section" id="contact-us">
+                            <h2>12. Privacy Questions & Contact</h2>
+                            <p>Privacy concerns deserve personal attention and thoughtful responses. Whether you have questions about our practices, need help exercising your rights, or want to provide feedback on our policies, we're here to engage in meaningful dialogue about your privacy concerns.</p>
+
+                            <h3>Direct Communication</h3>
+                            <p>Our privacy team consists of real people who understand that behind every privacy question is someone trying to make informed decisions about their digital life. We respond to inquiries personally, thoroughly, and with genuine care for your concerns.</p>
+
+                            <div class="rights-box">
+                                <h4>💬 Privacy Support</h4>
+                                <p>Have questions about your privacy rights or our data practices? Our privacy team is here to help with personalized, thoughtful responses.</p>
+                                <a href="mailto:privacy@glutenfreekitchen.com">privacy@glutenfreekitchen.com</a>
+                            </div>
+
+                            <h3>Response Commitment</h3>
+                            <p>We typically respond to privacy inquiries within 48 hours, with full resolution within 7-14 days depending on complexity. For urgent concerns, we offer priority handling and expedited response times.</p>
+
+                            <h3>Continuous Improvement</h3>
+                            <p>Your feedback helps us improve our privacy practices and policies. We regularly review suggestions, concerns, and questions to identify opportunities for enhanced transparency, better user controls, and more effective privacy protections.</p>
+
+                            <h3>Privacy Officer Contact</h3>
+                            <ul>
+                                <li><strong>Email:</strong> privacy@glutenfreekitchen.com</li>
+                                <li><strong>Mail:</strong> Privacy Officer, GlutenFree Kitchen, 123 Main Street, Toronto, ON M5V 3A8, Canada</li>
+                                <li><strong>Response Time:</strong> Within 48 hours for acknowledgment, 14 days for full resolution</li>
+                            </ul>
+                        </section>
+
+                        <div class="highlight-box">
+                            <h4>🤝 Our Privacy Promise</h4>
+                            <p>Privacy isn't just a policy for us—it's a reflection of how we see our relationship with you. Every decision we make about your personal information is guided by respect, transparency, and genuine care for your trust. Thank you for being part of our community and allowing us to be part of your culinary journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GlutenFree Kitchen</h3>
+                    <ul>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/recipes">Recipe Collection</a></li>
+                        <li><a href="/community">Community</a></li>
+                        <li><a href="/newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="/help">Help Center</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                        <li><a href="/feedback">Feedback</a></li>
+                        <li><a href="/accessibility">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="/privacy">Privacy Policy</a></li>
+                        <li><a href="/terms">Terms of Service</a></li>
+                        <li><a href="/cookies">Cookie Policy</a></li>
+                        <li><a href="/dmca">DMCA</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="#" aria-label="Follow us on Instagram">Instagram</a></li>
+                        <li><a href="#" aria-label="Follow us on Facebook">Facebook</a></li>
+                        <li><a href="#" aria-label="Follow us on Pinterest">Pinterest</a></li>
+                        <li><a href="#" aria-label="Subscribe to our YouTube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved. Made with ❤️ for the gluten-free community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for TOC links
+        document.querySelectorAll('.toc a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active TOC highlighting
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.privacy-section');
+            const tocLinks = document.querySelectorAll('.toc a');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                if (window.scrollY >= sectionTop) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu?.addEventListener('click', () => {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+</html>

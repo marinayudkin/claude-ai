@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Template Generator | GlutenFree Kitchen</title>
+    <meta name="description" content="Create beautiful recipe pages with our template generator. Add ingredients, instructions, photos, and more.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #8B4513;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #8B4513;
+        }
+
+        /* Main Content */
+        main {
+            margin-top: 100px;
+            padding: 2rem 0;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-section h2 {
+            font-family: 'Playfair Display', serif;
+            color: #8B4513;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #8B4513;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .ingredient-input, .instruction-input {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            align-items: flex-start;
+        }
+
+        .ingredient-input input, .instruction-input textarea {
+            flex: 1;
+        }
+
+        .remove-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .add-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .generate-btn {
+            background: #8B4513;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .generate-btn:hover {
+            background: #6d3410;
+        }
+
+        /* Preview Section */
+        .preview-section {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .preview-header {
+            background: #8B4513;
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+
+        .preview-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+        }
+
+        .recipe-preview {
+            padding: 2rem;
+        }
+
+        .recipe-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .recipe-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+
+        .recipe-description {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .recipe-image-placeholder {
+            height: 300px;
+            background: linear-gradient(135deg, #fff8e7 0%, #f4e4bc 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 2px dashed #8B4513;
+        }
+
+        .recipe-meta-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+
+        .meta-item {
+            text-align: center;
+        }
+
+        .meta-label {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .meta-value {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #8B4513;
+        }
+
+        .recipe-section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .ingredients-list, .instructions-list {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+        }
+
+        .ingredients-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .ingredients-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .instructions-list li {
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #8B4513;
+        }
+
+        .recipe-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .recipe-tag {
+            background: #8B4513;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .export-section {
+            padding: 1.5rem 2rem;
+            background: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .export-section h4 {
+            margin-bottom: 1rem;
+            color: #8B4513;
+        }
+
+        .export-btn {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            margin-right: 1rem;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .export-btn:hover {
+            background: #5a6268;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .recipe-meta-info {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .recipe-title {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <!-- Form Section -->
+            <div class="form-section">
+                <h2>Recipe Generator</h2>
+                
+                <form id="recipeForm">
+                    <!-- Basic Info -->
+                    <div class="form-group">
+                        <label for="recipeTitle">Recipe Title</label>
+                        <input type="text" id="recipeTitle" placeholder="e.g., Gluten-Free Chocolate Chip Cookies">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="recipeDescription">Description</label>
+                        <textarea id="recipeDescription" placeholder="Brief description of your recipe..."></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prepTime">Prep Time (minutes)</label>
+                            <input type="number" id="prepTime" placeholder="15">
+                        </div>
+                        <div class="form-group">
+                            <label for="cookTime">Cook Time (minutes)</label>
+                            <input type="number" id="cookTime" placeholder="25">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="servings">Servings</label>
+                            <input type="number" id="servings" placeholder="4">
+                        </div>
+                        <div class="form-group">
+                            <label for="difficulty">Difficulty</label>
+                            <select id="difficulty">
+                                <option value="Easy">Easy</option>
+                                <option value="Medium">Medium</option>
+                                <option value="Hard">Hard</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Ingredients -->
+                    <div class="form-group">
+                        <label>Ingredients</label>
+                        <div id="ingredientsList">
+                            <div class="ingredient-input">
+                                <input type="text" placeholder="e.g., 2 cups gluten-free flour">
+                                <button type="button" class="remove-btn" onclick="removeIngredient(this)">Remove</button>
+                            </div>
+                        </div>
+                        <button type="button" class="add-btn" onclick="addIngredient()">Add Ingredient</button>
+                    </div>
+                    
+                    <!-- Instructions -->
+                    <div class="form-group">
+                        <label>Instructions</label>
+                        <div id="instructionsList">
+                            <div class="instruction-input">
+                                <textarea placeholder="Step 1: Preheat oven to 350°F..."></textarea>
+                                <button type="button" class="remove-btn" onclick="removeInstruction(this)">Remove</button>
+                            </div>
+                        </div>
+                        <button type="button" class="add-btn" onclick="addInstruction()">Add Step</button>
+                    </div>
+                    
+                    <!-- Recipe Tags -->
+                    <div class="form-group">
+                        <label for="recipeTags">Tags (comma separated)</label>
+                        <input type="text" id="recipeTags" placeholder="gluten-free, dessert, quick, kid-friendly">
+                    </div>
+                    
+                    <button type="button" class="generate-btn" onclick="generateRecipe()">Generate Recipe Preview</button>
+                </form>
+            </div>
+            
+            <!-- Preview Section -->
+            <div class="preview-section">
+                <div class="preview-header">
+                    <h2>Recipe Preview</h2>
+                </div>
+                
+                <div class="recipe-preview" id="recipePreview">
+                    <div class="recipe-header">
+                        <h1 class="recipe-title" id="previewTitle">Your Recipe Title</h1>
+                        <p class="recipe-description" id="previewDescription">Your recipe description will appear here...</p>
+                    </div>
+                    
+                    <div class="recipe-image-placeholder" id="previewImage">
+                        Recipe Image Placeholder<br>
+                        <small>(Upload feature coming soon)</small>
+                    </div>
+                    
+                    <div class="recipe-meta-info">
+                        <div class="meta-item">
+                            <div class="meta-label">Prep Time</div>
+                            <div class="meta-value" id="previewPrepTime">-- min</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Cook Time</div>
+                            <div class="meta-value" id="previewCookTime">-- min</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Total Time</div>
+                            <div class="meta-value" id="previewTotalTime">-- min</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Servings</div>
+                            <div class="meta-value" id="previewServings">--</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Difficulty</div>
+                            <div class="meta-value" id="previewDifficulty">--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="recipe-section">
+                        <h3 class="section-title">Ingredients</h3>
+                        <ul class="ingredients-list" id="previewIngredients">
+                            <li>Add ingredients using the form...</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="recipe-section">
+                        <h3 class="section-title">Instructions</h3>
+                        <ol class="instructions-list" id="previewInstructions">
+                            <li>Add instructions using the form...</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="recipe-tags" id="previewTags">
+                        <span class="recipe-tag">sample-tag</span>
+                    </div>
+                </div>
+                
+                <div class="export-section">
+                    <h4>Export Options</h4>
+                    <div>
+                        <button class="export-btn" onclick="exportHTML()">Export HTML</button>
+                        <button class="export-btn" onclick="copyToClipboard()">Copy Code</button>
+                        <button class="export-btn" onclick="printRecipe()">Print Recipe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Recipe generation functions
+        function addIngredient() {
+            const ingredientsList = document.getElementById('ingredientsList');
+            const newIngredient = document.createElement('div');
+            newIngredient.className = 'ingredient-input';
+            newIngredient.innerHTML = `
+                <input type="text" placeholder="e.g., 1 cup flour">
+                <button type="button" class="remove-btn" onclick="removeIngredient(this)">Remove</button>
+            `;
+            ingredientsList.appendChild(newIngredient);
+        }
+
+        function removeIngredient(button) {
+            button.parentElement.remove();
+        }
+
+        function addInstruction() {
+            const instructionsList = document.getElementById('instructionsList');
+            const newInstruction = document.createElement('div');
+            newInstruction.className = 'instruction-input';
+            newInstruction.innerHTML = `
+                <textarea placeholder="Describe the next step..."></textarea>
+                <button type="button" class="remove-btn" onclick="removeInstruction(this)">Remove</button>
+            `;
+            instructionsList.appendChild(newInstruction);
+        }
+
+        function removeInstruction(button) {
+            button.parentElement.remove();
+        }
+
+        function generateRecipe() {
+            // Get form data
+            const title = document.getElementById('recipeTitle').value || 'Untitled Recipe';
+            const description = document.getElementById('recipeDescription').value || 'No description provided';
+            const prepTime = document.getElementById('prepTime').value || '0';
+            const cookTime = document.getElementById('cookTime').value || '0';
+            const servings = document.getElementById('servings').value || '0';
+            const difficulty = document.getElementById('difficulty').value || 'Easy';
+            const tags = document.getElementById('recipeTags').value;
+
+            // Update preview
+            document.getElementById('previewTitle').textContent = title;
+            document.getElementById('previewDescription').textContent = description;
+            document.getElementById('previewPrepTime').textContent = prepTime + ' min';
+            document.getElementById('previewCookTime').textContent = cookTime + ' min';
+            document.getElementById('previewTotalTime').textContent = (parseInt(prepTime) + parseInt(cookTime)) + ' min';
+            document.getElementById('previewServings').textContent = servings;
+            document.getElementById('previewDifficulty').textContent = difficulty;
+
+            // Update ingredients
+            const ingredientInputs = document.querySelectorAll('#ingredientsList input');
+            const ingredientsList = document.getElementById('previewIngredients');
+            ingredientsList.innerHTML = '';
+            ingredientInputs.forEach(input => {
+                if (input.value.trim()) {
+                    const li = document.createElement('li');
+                    li.textContent = input.value.trim();
+                    ingredientsList.appendChild(li);
+                }
+            });
+
+            // Update instructions
+            const instructionTextareas = document.querySelectorAll('#instructionsList textarea');
+            const instructionsList = document.getElementById('previewInstructions');
+            instructionsList.innerHTML = '';
+            instructionTextareas.forEach((textarea, index) => {
+                if (textarea.value.trim()) {
+                    const li = document.createElement('li');
+                    li.textContent = textarea.value.trim();
+                    instructionsList.appendChild(li);
+                }
+            });
+
+            // Update tags
+            const tagsContainer = document.getElementById('previewTags');
+            tagsContainer.innerHTML = '';
+            if (tags) {
+                tags.split(',').forEach(tag => {
+                    const span = document.createElement('span');
+                    span.className = 'recipe-tag';
+                    span.textContent = tag.trim();
+                    tagsContainer.appendChild(span);
+                });
+            }
+        }
+
+        function exportHTML() {
+            const title = document.getElementById('previewTitle').textContent;
+            const description = document.getElementById('previewDescription').textContent;
+            const prepTime = document.getElementById('previewPrepTime').textContent;
+            const cookTime = document.getElementById('previewCookTime').textContent;
+            const totalTime = document.getElementById('previewTotalTime').textContent;
+            const servings = document.getElementById('previewServings').textContent;
+            const difficulty = document.getElementById('previewDifficulty').textContent;
+
+            // Get ingredients
+            const ingredientsList = Array.from(document.querySelectorAll('#previewIngredients li')).map(li => li.textContent).join('\n                            <li>') || 'No ingredients added';
+
+            // Get instructions
+            const instructionsList = Array.from(document.querySelectorAll('#previewInstructions li')).map(li => li.textContent).join('</li>\n                            <li>') || 'No instructions added';
+
+            // Get tags
+            const tags = Array.from(document.querySelectorAll('#previewTags .recipe-tag')).map(tag => `<span class="recipe-tag">${tag.textContent}</span>`).join('\n                        ');
+
+            // Include image if uploaded
+            const imageHTML = uploadedImageData ? 
+                `<div class="recipe-image">
+                    <img src="${uploadedImageData}" alt="${title}" style="width: 100%; height: 300px; object-fit: cover; border-radius: 15px;">
+                </div>` : 
+                `<div class="recipe-image-placeholder">
+                    Recipe Image Placeholder<br>
+                    <small>(Add your recipe image here)</small>
+                </div>`;
+
+            const fullHTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${title} | GlutenFree Kitchen</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; background-color: #fefefe; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .recipe-header { text-align: center; margin-bottom: 2rem; }
+        .recipe-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #8B4513; margin-bottom: 1rem; }
+        .recipe-description { font-size: 1.1rem; color: #666; max-width: 600px; margin: 0 auto; }
+        .recipe-image, .recipe-image-placeholder { height: 300px; background: linear-gradient(135deg, #fff8e7 0%, #f4e4bc 100%); display: flex; align-items: center; justify-content: center; color: #8B4513; border-radius: 15px; margin-bottom: 2rem; }
+        .recipe-meta-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; margin-bottom: 2rem; padding: 1.5rem; background: #f8f9fa; border-radius: 15px; }
+        .meta-item { text-align: center; }
+        .meta-label { font-size: 0.9rem; color: #666; text-transform: uppercase; margin-bottom: 0.5rem; }
+        .meta-value { font-size: 1.2rem; font-weight: 600; color: #8B4513; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #8B4513; margin-bottom: 1rem; }
+        .ingredients-list, .instructions-list { background: #f8f9fa; padding: 1.5rem; border-radius: 15px; margin-bottom: 2rem; }
+        .ingredients-list li { margin-bottom: 0.5rem; padding-left: 1rem; position: relative; }
+        .ingredients-list li::before { content: '✓'; position: absolute; left: 0; color: #28a745; font-weight: bold; }
+        .instructions-list li { margin-bottom: 1rem; padding: 1rem; background: white; border-radius: 8px; border-left: 4px solid #8B4513; }
+        .recipe-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 2rem; }
+        .recipe-tag { background: #8B4513; color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="recipe-header">
+            <h1 class="recipe-title">${title}</h1>
+            <p class="recipe-description">${description}</p>
+        </div>
+        
+        ${imageHTML}
+        
+        <div class="recipe-meta-info">
+            <div class="meta-item">
+                <div class="meta-label">Prep Time</div>
+                <div class="meta-value">${prepTime}</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Cook Time</div>
+                <div class="meta-value">${cookTime}</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Total Time</div>
+                <div class="meta-value">${totalTime}</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Servings</div>
+                <div class="meta-value">${servings}</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Difficulty</div>
+                <div class="meta-value">${difficulty}</div>
+            </div>
+        </div>
+        
+        <div class="recipe-section">
+            <h3 class="section-title">Ingredients</h3>
+            <ul class="ingredients-list">
+                <li>${ingredientsList}</li>
+            </ul>
+        </div>
+        
+        <div class="recipe-section">
+            <h3 class="section-title">Instructions</h3>
+            <ol class="instructions-list">
+                <li>${instructionsList}</li>
+            </ol>
+        </div>
+        
+        <div class="recipe-tags">
+            ${tags}
+        </div>
+    </div>
+</body>
+</html>`;
+            
+            const blob = new Blob([fullHTML], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${title.toLowerCase().replace(/\s+/g, '-')}.html`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function copyToClipboard() {
+            const recipeHTML = document.getElementById('recipePreview').innerHTML;
+            navigator.clipboard.writeText(recipeHTML).then(() => {
+                alert('Recipe HTML copied to clipboard!');
+            });
+        }
+
+        function printRecipe() {
+            const recipeContent = document.getElementById('recipePreview').innerHTML;
+            const printWindow = window.open('', '_blank');
+            printWindow.document.write(`
+                <html>
+                <head>
+                    <title>Print Recipe</title>
+                    <style>
+                        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; }
+                        .recipe-title { font-family: 'Playfair Display', serif; font-size: 2rem; color: #8B4513; }
+                        .recipe-meta-info { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+                        .ingredients-list, .instructions-list { background: #f8f9fa; padding: 1rem; border-radius: 8px; }
+                        .recipe-tag { background: #8B4513; color: white; padding: 0.3rem 0.8rem; border-radius: 15px; margin-right: 0.5rem; }
+                        @media print { body { margin: 0; } }
+                    </style>
+                </head>
+                <body>${recipeContent}</body>
+                </html>
+            `);
+            printWindow.document.close();
+            printWindow.print();
+        }
+
+        // Auto-generate preview when typing
+        document.addEventListener('input', () => {
+            generateRecipe();
+        });
+    </script>
+</body>
+</html>

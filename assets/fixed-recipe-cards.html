@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlutenFree Kitchen - Fixed Recipe Cards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Featured Recipes */
+        .featured-recipes {
+            padding: 4rem 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .recipe-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+        
+        /* FIXED: Updated recipe-image styles */
+        .recipe-image {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(45deg, #ddd, #f0f0f0);
+        }
+        
+        .recipe-image a {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .recipe-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        
+        .recipe-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Fallback for when no image is present */
+        .recipe-image:not(:has(img))::after {
+            content: 'Recipe Image';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #999;
+            font-size: 1rem;
+        }
+        
+        .recipe-content {
+            padding: 1.5rem;
+        }
+        
+        .recipe-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .recipe-meta {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .recipe-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        .recipe-meta span:last-child {
+            display: none; /* hides the rating */
+        }
+        
+        .recipe-description {
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Featured Recipes -->
+    <section class="featured-recipes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Recipes</h2>
+                <p>Our most popular and delicious gluten-free creations</p>
+            </div>
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <a href="cookies-recipe.html">
+                            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop" alt="Gluten-Free Chocolate Chip Cookies">
+                        </a>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Perfect Gluten-Free Chocolate Chip Cookies</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 25 min</span>
+                            <span>👥 12 cookies</span>
+                            <span class="recipe-rating">⭐ 4.8/5</span>
+                        </div>
+                        <p class="recipe-description">These chewy, delicious cookies are made with our special gluten-free flour blend.</p>
+                    </div>
+                </article>
+                
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <a href="bread-recipe.html">
+                            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400&h=300&fit=crop" alt="Gluten-Free Artisan Bread">
+                        </a>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Artisan Gluten-Free Bread</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 3 hours</span>
+                            <span>👥 1 loaf</span>
+                            <span class="recipe-rating">⭐ 4.9/5</span>
+                        </div>
+                        <p class="recipe-description">A crusty, flavorful bread that rivals any traditional bakery loaf.</p>
+                    </div>
+                </article>
+                
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <a href="muffin-recipe.html">
+                            <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&h=300&fit=crop" alt="Gluten-Free Blueberry Muffins">
+                        </a>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Fluffy Blueberry Muffins</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 35 min</span>
+                            <span>👥 12 muffins</span>
+                            <span class="recipe-rating">⭐ 4.7/5</span>
+                        </div>
+                        <p class="recipe-description">Light, fluffy muffins bursting with fresh blueberries and lemon zest.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

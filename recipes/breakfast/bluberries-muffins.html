@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluberries  Muffins | GlutenFree Kitchen</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 20px; 
+        }
+        .recipe-title { 
+            font-size: 2.5rem; 
+            color: #8B4513; 
+            margin-bottom: 1rem; 
+            font-weight: bold; 
+        }
+        .recipe-description { 
+            font-size: 1.1rem; 
+            color: #666; 
+            margin-bottom: 2rem; 
+            line-height: 1.6; 
+        }
+        .recipe-image-placeholder { 
+            width: 100%; 
+            height: 300px; 
+            background: linear-gradient(135deg, #fff8e7 0%, #f4e4bc 100%); 
+            border-radius: 15px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin-bottom: 2rem; 
+            color: #8B4513; 
+            font-weight: bold; 
+            border: 2px dashed #8B4513; 
+        }
+        .recipe-meta-info { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+            gap: 1rem; 
+            margin-bottom: 2rem; 
+        }
+        .meta-item { 
+            background: #f8f9fa; 
+            padding: 1rem; 
+            border-radius: 10px; 
+            text-align: center; 
+        }
+        .meta-label { 
+            font-size: 0.9rem; 
+            color: #666; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+            margin-bottom: 0.5rem; 
+        }
+        .meta-value { 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+            color: #8B4513; 
+        }
+        .section-title { 
+            font-size: 1.5rem; 
+            color: #8B4513; 
+            margin-bottom: 1rem; 
+            font-weight: bold; 
+            border-bottom: 2px solid #f0f0f0; 
+            padding-bottom: 0.5rem; 
+        }
+        .ingredients-list { 
+            list-style: none; 
+            padding: 0; 
+        }
+        .ingredients-list li { 
+            padding: 0.5rem 0; 
+            border-bottom: 1px solid #f0f0f0; 
+            display: flex; 
+            align-items: center; 
+        }
+        .ingredients-list li:before { 
+            content: "✓"; 
+            color: #28a745; 
+            font-weight: bold; 
+            margin-right: 1rem; 
+        }
+        .instructions-list { 
+            list-style: none; 
+            counter-reset: instruction-counter; 
+            padding: 0; 
+        }
+        .instructions-list li { 
+            counter-increment: instruction-counter; 
+            margin-bottom: 1rem; 
+            padding: 1rem; 
+            background: #f8f9fa; 
+            border-radius: 10px; 
+            position: relative; 
+            margin-left: 20px; 
+        }
+        .instructions-list li:before { 
+            content: counter(instruction-counter); 
+            position: absolute; 
+            left: -15px; 
+            top: 15px; 
+            background: #8B4513; 
+            color: white; 
+            width: 30px; 
+            height: 30px; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-weight: bold; 
+            font-size: 0.9rem; 
+        }
+        .recipe-tags { 
+            display: flex; 
+            gap: 0.5rem; 
+            flex-wrap: wrap; 
+            margin-top: 2rem; 
+        }
+        .recipe-tag { 
+            background: #e9ecef; 
+            color: #666; 
+            padding: 0.5rem 1rem; 
+            border-radius: 20px; 
+            font-size: 0.9rem; 
+            font-weight: 500; 
+        }
+    </style>
+</head>
+<body>
+<div class="recipe-preview" id="recipePreview" bis_skin_checked="1">
+                    <div class="recipe-header" bis_skin_checked="1">
+                        <h1 class="recipe-title" id="previewTitle">Bluberries  Muffins</h1>
+                        <p class="recipe-description" id="previewDescription">
+
+
+
+
+
+
+
+⅓ cup milk (dairy or non-dairy)
+
+1½ tsp vanilla extract
+
+1 cup fresh or frozen blueberries
+
+Optional: coarse sugar for topping</p>
+                    </div>
+                    
+                    <div class="recipe-image-placeholder" id="previewImage" bis_skin_checked="1">
+                        📸 Recipe Image Placeholder<br>
+                        <small>(Upload feature coming soon)</small>
+                    </div>
+                    
+                    <div class="recipe-meta-info" bis_skin_checked="1">
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Prep Time</div>
+                            <div class="meta-value" id="previewPrepTime" bis_skin_checked="1">30 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Cook Time</div>
+                            <div class="meta-value" id="previewCookTime" bis_skin_checked="1">20 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Total Time</div>
+                            <div class="meta-value" id="previewTotalTime" bis_skin_checked="1">50 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Servings</div>
+                            <div class="meta-value" id="previewServings" bis_skin_checked="1">12</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Difficulty</div>
+                            <div class="meta-value" id="previewDifficulty" bis_skin_checked="1">Easy</div>
+                        </div>
+                    </div>
+                    
+                    <div class="recipe-section" bis_skin_checked="1">
+                        <h3 class="section-title">🥄 Ingredients</h3>
+                        <ul class="ingredients-list" id="previewIngredients"><li>1½ cups all-purpose flour</li><li>¾ cup granulated sugar</li><li>2 tsp baking powder</li><li>¼ tsp salt</li><li>⅓ cup vegetable oil</li><li>1 large egg</li></ul>
+                    </div>
+                    
+                    <div class="recipe-section" bis_skin_checked="1">
+                        <h3 class="section-title">👩‍🍳 Instructions</h3>
+                        <ol class="instructions-list" id="previewInstructions"><li>Preheat oven to 400°F (204°C). Line a muffin tin with paper liners or lightly grease it.</li><li>Mix dry ingredients: In a large bowl, whisk together flour, sugar, baking powder, and salt.</li><li>Mix wet ingredients: In a measuring cup, combine oil, egg, milk, and vanilla. Whisk until smooth.</li><li>Combine: Pour wet ingredients into dry and stir gently until just combined. Don’t overmix — batter should be thick and slightly lumpy.</li><li>Fold in blueberries: Carefully stir in the blueberries.</li><li>Fill muffin cups: Divide batter evenly among the muffin cups. Sprinkle tops with coarse sugar if desired.</li><li>Bake for 15–20 minutes, or until a toothpick inserted in the center comes out clean.</li><li>Cool in the pan for 5 minutes, then transfer to a wire rack.</li></ol>
+                    </div>
+                    
+                    <div class="recipe-tags" id="previewTags" bis_skin_checked="1"><span class="recipe-tag">gluten free</span><span class="recipe-tag">easy</span><span class="recipe-tag">dessert</span></div>
+                </div>
+</body>
+</html>

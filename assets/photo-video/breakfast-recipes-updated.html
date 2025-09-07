@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gluten-Free Breakfast Recipes | Easy Morning Meals | GlutenFree Kitchen</title>
+    <link rel="stylesheet" href="/css/breakfast-recipes.css">
+    <meta name="description" content="Start your day with delicious gluten-free breakfast recipes including fluffy pancakes, blueberry muffins, and healthy oatmeal. Easy 15-30 minute recipes tested for perfect results.">
+    <meta name="keywords" content="gluten free breakfast, gluten free pancakes, gluten free muffins, healthy breakfast, celiac breakfast recipes, wheat free morning meals">
+    <meta name="author" content="GlutenFree Kitchen">
+    <meta property="og:title" content="Gluten-Free Breakfast Recipes | GlutenFree Kitchen">
+    <meta property="og:description" content="Delicious gluten-free breakfast recipes that start your day right. From fluffy pancakes to healthy muffins.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://glutenfreekitchen.com/recipes/breakfast">
+    <meta property="og:image" content="https://glutenfreekitchen.com/images/breakfast-hero.jpg">
+    <link rel="canonical" href="https://glutenfreekitchen.com/recipes/breakfast">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    
+</head>
+<body>
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Gluten-Free Breakfast Recipes",
+        "description": "Collection of delicious gluten-free breakfast recipes including pancakes, muffins, and healthy morning meals",
+        "url": "https://glutenfreekitchen.com/recipes/breakfast",
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Breakfast Recipes",
+            "numberOfItems": 6,
+            "itemListElement": [
+                {
+                    "@type": "Recipe",
+                    "position": 1,
+                    "name": "Gluten-Free Fluffy Pancakes",
+                    "description": "Light and fluffy pancakes perfect for a weekend breakfast",
+                    "prepTime": "PT15M",
+                    "recipeYield": "4 servings"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recipes/recipe-page.html">Recipes</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="/recipes/recipe-page.html">Recipes</a>
+                <span class="breadcrumb-separator">›</span>
+                <span>Breakfast Recipes</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Gluten-Free Breakfast Recipes</h1>
+                    <p>Start your morning right with our collection of tested, delicious gluten-free breakfast recipes. From fluffy pancakes to nutritious muffins, every recipe is designed to fuel your day with flavor and satisfaction.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Recipes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15 min</span>
+                            <span class="stat-label">Average Time</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.8★</span>
+                            <span class="stat-label">Avg Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="filter-tags">
+                        <span class="filter-tag active" data-filter="all">All</span>
+                        <span class="filter-tag" data-filter="quick">Quick (15 min)</span>
+                        <span class="filter-tag" data-filter="make-ahead">Make-Ahead</span>
+                        <span class="filter-tag" data-filter="kid-friendly">Kid-Friendly</span>
+                        <span class="filter-tag" data-filter="dairy-free">Dairy-Free</span>
+                        <span class="filter-tag" data-filter="high-protein">High-Protein</span>
+                    </div>
+                    <div class="sort-dropdown">
+                        <select class="sort-select">
+                            <option value="popularity">Sort by Popularity</option>
+                            <option value="time">Sort by Time</option>
+                            <option value="rating">Sort by Rating</option>
+                            <option value="newest">Sort by Newest</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recipe Grid -->
+        <section class="featured-recipes">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Popular Breakfast Recipes</h2>
+                    <p>Our most loved and tested breakfast recipes that guarantee a perfect start to your day</p>
+                </div>
+                <div class="recipe-grid" id="recipeGrid">
+                    <article class="recipe-card" data-tags="quick kid-friendly" data-time="15" data-rating="4.9">
+                        <a href="/recipes/breakfast/fluffy-pancakes.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Easy</div>
+                                <span>Fluffy Pancakes</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Gluten-Free Fluffy Pancakes</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 15 min</span>
+                                    <span>👥 4 servings</span>
+                                    <span>⭐ 4.9/5</span>
+                                </div>
+                                <p class="recipe-description">Light, airy pancakes that are indistinguishable from traditional ones. Perfect for lazy weekend mornings with the family.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">Quick</span>
+                                    <span class="recipe-tag">Kid-Friendly</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/fluffy-pancakes.html'">View Recipe</button>
+                    </article>
+
+                    <article class="recipe-card" data-tags="make-ahead" data-time="30" data-rating="4.8">
+                        <a href="/recipes/breakfast/blueberry-muffins.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Easy</div>
+                                <span>Blueberry Muffins</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Gluten-Free Blueberry Muffins</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 30 min</span>
+                                    <span>👥 12 muffins</span>
+                                    <span>⭐ 4.8/5</span>
+                                </div>
+                                <p class="recipe-description">Soft, tender muffins bursting with juicy blueberries. Perfect for meal prep or grab-and-go breakfasts.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">Make-Ahead</span>
+                                    <span class="recipe-tag">Freezer-Friendly</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/blueberry-muffins.html'">View Recipe</button>
+                    </article>
+
+                    <article class="recipe-card" data-tags="make-ahead high-protein" data-time="5" data-rating="4.7">
+                        <a href="/recipes/breakfast/overnight-oats.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Easy</div>
+                                <span>Overnight Oats</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Creamy Overnight Oats</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 5 min prep</span>
+                                    <span>👥 2 servings</span>
+                                    <span>⭐ 4.7/5</span>
+                                </div>
+                                <p class="recipe-description">Nutritious and customizable overnight oats that prep the night before for effortless morning meals.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">Make-Ahead</span>
+                                    <span class="recipe-tag">High-Protein</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/overnight-oats.html'">View Recipe</button>
+                    </article>
+
+                    <article class="recipe-card" data-tags="high-protein" data-time="25" data-rating="4.6">
+                        <a href="/recipes/breakfast/breakfast-hash.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Medium</div>
+                                <span>Breakfast Hash</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Crispy Breakfast Hash</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 25 min</span>
+                                    <span>👥 4 servings</span>
+                                    <span>⭐ 4.6/5</span>
+                                </div>
+                                <p class="recipe-description">Hearty breakfast hash with crispy potatoes, vegetables, and optional eggs. A complete meal in one pan.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">One-Pan</span>
+                                    <span class="recipe-tag">High-Protein</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/breakfast-hash.html'">View Recipe</button>
+                    </article>
+
+                    <article class="recipe-card" data-tags="kid-friendly" data-time="20" data-rating="4.9">
+                        <a href="/recipes/breakfast/french-toast.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Easy</div>
+                                <span>French Toast</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Classic French Toast</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 20 min</span>
+                                    <span>👥 4 servings</span>
+                                    <span>⭐ 4.9/5</span>
+                                </div>
+                                <p class="recipe-description">Golden, crispy French toast made with gluten-free bread. A weekend breakfast favorite that's always a hit.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">Kid-Friendly</span>
+                                    <span class="recipe-tag">Weekend Special</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/french-toast.html'">View Recipe</button>
+                    </article>
+
+                    <article class="recipe-card" data-tags="dairy-free high-protein quick" data-time="10" data-rating="4.8">
+                        <a href="/recipes/breakfast/smoothie-bowl.html" class="recipe-link">
+                            <div class="recipe-image">
+                                <div class="difficulty-badge">Easy</div>
+                                <span>Breakfast Smoothie</span>
+                            </div>
+                            <div class="recipe-content">
+                                <h3>Power-Packed Smoothie Bowl</h3>
+                                <div class="recipe-meta">
+                                    <span>⏱️ 10 min</span>
+                                    <span>👥 2 servings</span>
+                                    <span>⭐ 4.8/5</span>
+                                </div>
+                                <p class="recipe-description">Thick, creamy smoothie bowl packed with nutrients and topped with fresh fruits and gluten-free granola.</p>
+                                <div class="recipe-tags">
+                                    <span class="recipe-tag">Dairy-Free</span>
+                                    <span class="recipe-tag">High-Protein</span>
+                                </div>
+                            </div>
+                        </a>
+                        <button class="view-recipe-btn" onclick="window.location.href='/recipes/breakfast/smoothie-bowl.html'">View Recipe</button>
+                    </article>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more-container" style="text-align: center; margin-top: 2rem;">
+                    <button class="load-more-btn" style="padding: 0.75rem 2rem; background: #e67e22; color: white; border: none; border-radius: 0.5rem; cursor: pointer; font-weight: 500;">
+                        Load More Recipes
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Categories -->
+        <section class="related-categories" style="padding: 3rem 0; background: #f8f9fa;">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Explore Other Categories</h2>
+                <div class="category-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <a href="/recipes/dinner/dinner-recipes.html" class="category-card" style="background: white; padding: 1.5rem; border-radius: 0.5rem; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s;">
+                        <h3 style="margin: 0 0 0.5rem 0; color: #2c3e50;">🍽️ Dinner Recipes</h3>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Hearty evening meals and comfort food</p>
+                    </a>
+                    <a href="/recipes/desserts/desserts-recipes.html" class="category-card" style="background: white; padding: 1.5rem; border-radius: 0.5rem; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s;">
+                        <h3 style="margin: 0 0 0.5rem 0; color: #2c3e50;">🧁 Desserts</h3>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Sweet treats and baked goods</p>
+                    </a>
+                    <a href="/recipes/salads/salads-recipes.html" class="category-card" style="background: white; padding: 1.5rem; border-radius: 0.5rem; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s;">
+                        <h3 style="margin: 0 0 0.5rem 0; color: #2c3e50;">🥗 Salads</h3>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Fresh and healthy meal options</p>
+                    </a>
+                    <a href="/recipes/recipe-page.html" class="category-card" style="background: white; padding: 1.5rem; border-radius: 0.5rem; text-decoration: none; color: inherit; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s;">
+                        <h3 style="margin: 0 0 0.5rem 0; color: #2c3e50;">📚 All Recipes</h3>
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">Browse our complete recipe collection</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Never Miss a Breakfast Recipe</h2>
+                    <p>Get our latest breakfast recipes, meal prep tips, and nutritional guides delivered to your inbox weekly</p>
+                    <form class="newsletter-form" action="/newsletter" method="post">
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Recipes</h3>
+                    <ul>
+                        <li><a href="/recipes/breakfast/breakfast-recipes.html">Breakfast</a></li>
+                        <li><a href="/recipes/desserts/desserts-recipes.html">Desserts</a></li>
+                        <li><a href="/recipes/bread/bread-recipes.html">Bread & Baking</a></li>
+                        <li><a href="/recipes/dinner/dinner-recipes.html">Dinner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="/gluten-free-guide.html">Gluten-Free Guide</a></li>
+                        <li><a href="/ingredient-substitutions.html">Substitutions</a></li>
+                        <li><a href="/tips.html">Baking Tips</a></li>
+                        <li><a href="/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="/contact.html">Contact Us</a></li>
+                        <li><a href="/newsletter.html">Newsletter</a></li>
+                        <li><a href="#" rel="nofollow">Facebook</a></li>
+                        <li><a href="#" rel="nofollow">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="/privacy.html">Privacy Policy</a></li>
+                        <li><a href="/terms-conditions.html">Terms of Service</a></li>
+                        <li><a href="/disclaimer.html">Disclaimer</a></li>
+                        <li><a href="/cookies-policy.html">Cookies Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Recipe data for filtering and sorting
+        const recipes = [
+            {
+                id: 'fluffy-pancakes',
+                title: 'Gluten-Free Fluffy Pancakes',
+                category: 'breakfast',
+                tags: ['quick', 'kid-friendly'],
+                time: 15,
+                rating: 4.9,
+                url: '/recipes/breakfast/fluffy-pancakes.html'
+            },
+            {
+                id: 'blueberry-muffins',
+                title: 'Gluten-Free Blueberry Muffins',
+                category: 'breakfast',
+                tags: ['make-ahead'],
+                time: 30,
+                rating: 4.8,
+                url: '/recipes/breakfast/blueberry-muffins.html'
+            },
+            {
+                id: 'overnight-oats',
+                title: 'Creamy Overnight Oats',
+                category: 'breakfast',
+                tags: ['make-ahead', 'high-protein'],
+                time: 5,
+                rating: 4.7,
+                url: '/recipes/breakfast/overnight-oats.html'
+            },
+            {
+                id: 'breakfast-hash',
+                title: 'Crispy Breakfast Hash',
+                category: 'breakfast',
+                tags: ['high-protein'],
+                time: 25,
+                rating: 4.6,
+                url: '/recipes/breakfast/breakfast-hash.html'
+            },
+            {
+                id: 'french-toast',
+                title: 'Classic French Toast',
+                category: 'breakfast',
+                tags: ['kid-friendly'],
+                time: 20,
+                rating: 4.9,
+                url: '/recipes/breakfast/french-toast.html'
+            },
+            {
+                id: 'smoothie-bowl',
+                title: 'Power-Packed Smoothie Bowl',
+                category: 'breakfast',
+                tags: ['dairy-free', 'high-protein', 'quick'],
+                time: 10,
+                rating: 4.8,
+                url: '/recipes/breakfast/smoothie-bowl.html'
+            }
+        ];
+
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+
+        // Filter functionality
+        document.querySelectorAll('.filter-tag').forEach(tag => {
+            tag.addEventListener('click', function() {
+                document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                const cards = document.querySelectorAll('.recipe-card');
+                
+                cards.forEach(card => {
+                    if (filter === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        const cardTags = card.dataset.tags || '';
+                        if (cardTags.includes(filter)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Sort functionality
+        document.querySelector('.sort-select').addEventListener('change', function() {
+            const sortBy = this.value;
+            const grid = document.getElementById('recipeGrid');
+            const cards = Array.from(grid.querySelectorAll('.recipe-card'));
+            
+            cards.sort((a, b) => {
+                switch(sortBy) {
+                    case 'time':
+                        return parseInt(a.dataset.time) - parseInt(b.dataset.time);
+                    case 'rating':
+                        return parseFloat(b.dataset.rating) - parseFloat(a.dataset.rating);
+                    case 'popularity':
+                    default:
+                        return parseFloat(b.dataset.rating) - parseFloat(a.dataset.rating);
+                }
+            });
+            
+            // Re-append sorted cards
+            cards.forEach(card => grid.appendChild(card));
+        });
+
+        // Recipe card click handlers - Remove this to prevent conflicts with links
+        // The cards now use proper anchor tags for navigation
+
+        // Newsletter form handling
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            alert('Thank you for subscribing! You\'ll receive our latest breakfast recipes soon. (This is a demo)');
+            this.reset();
+        });
+
+        // Load more functionality
+        document.querySelector('.load-more-btn').addEventListener('click', function() {
+            // In a real implementation, this would load more recipes via API
+            alert('Loading more recipes... (This would load additional breakfast recipes in a real implementation)');
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Category card hover effects
+        document.querySelectorAll('.category-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Lazy loading simulation
+        const observeElements = () => {
+            const images = document.querySelectorAll('.recipe-image');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+            
+            images.forEach(img => {
+                img.style.opacity = '0';
+                img.style.transform = 'translateY(20px)';
+                img.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(img);
+            });
+        };
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            observeElements();
+        });
+
+        // SEO and Analytics tracking (placeholder)
+        function trackRecipeView(recipeId, recipeName) {
+            // In a real implementation, this would send data to your analytics service
+            console.log(`Recipe viewed: ${recipeName} (${recipeId})`);
+        }
+
+        // Add click tracking to recipe links
+        document.querySelectorAll('.recipe-link').forEach(link => {
+            link.addEventListener('click', function() {
+                const recipeName = this.querySelector('h3').textContent;
+                const recipeId = this.href.split('/').pop().replace('.html', '');
+                trackRecipeView(recipeId, recipeName);
+            });
+        });
+    </script>
+
+    <style>
+        .recipe-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .recipe-card {
+            position: relative;
+        }
+        
+        .view-recipe-btn {
+            position: absolute;
+            bottom: 1rem;
+            right: 1rem;
+            z-index: 10;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .load-more-btn:hover {
+            background: #d35400;
+        }
+    </style>
+</body>
+</html>

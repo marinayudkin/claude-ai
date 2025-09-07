@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savory Spoon | Home</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-bg {
+            background-image: url('http://static.photos/food/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link:hover {
+            color: #a0522d;
+        }
+
+        .btn-primary {
+            background-color: #a0522d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a4524;
+        }
+
+        .btn-secondary {
+            border: 1px solid #a0522d;
+            color: #a0522d;
+        }
+
+        .btn-secondary:hover {
+            background-color: #f9f6f1;
+        }
+    </style>
+</head>
+
+<body class="bg-[#ffffff] text-[#333333] font-sans">
+    <!-- Navigation -->
+    <nav class="bg-[#f9f6f1] py-4 px-6 shadow-sm">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-[#a0522d]">Savory Spoon</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link font-medium">Home</a>
+                <a href="appetizers.html" class="nav-link font-medium">Appetizers</a>
+                <a href="bread.html" class="nav-link font-medium">Breads</a>
+                <a href="#" class="nav-link font-medium">About</a>
+                <a href="#" class="nav-link font-medium">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-[70vh] flex items-center relative">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="max-w-6xl mx-auto px-6 relative z-10 text-white" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6">Discover Culinary Delights</h1>
+            <p class="text-xl mb-8 max-w-2xl">Explore our collection of handcrafted recipes from around the world,
+                perfected for your home kitchen.</p>
+            <div class="flex flex-wrap gap-4">
+                <a href="appetizers.html" class="btn-primary px-6 py-3 rounded-full font-medium">Browse Appetizers</a>
+                <a href="bread.html" class="btn-secondary px-6 py-3 rounded-full font-medium">Explore Breads</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section class="py-16 bg-[#f9f6f1]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-serif font-bold mb-4">Featured Recipes</h2>
+                <p class="max-w-2xl mx-auto text-lg">Handpicked selections from our culinary experts</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Recipe Card 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/101" alt="Stuffed Mushrooms"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-medium text-[#a0522d]">APPETIZER</span>
+                        <h3 class="text-xl font-serif font-bold mt-2 mb-3">Stuffed Mushrooms</h3>
+                        <p class="text-sm text-gray-600 mb-4">Creamy cheese and herb stuffed mushrooms that melt in your
+                            mouth.</p>
+                        <a href="appetizers.html" class="text-[#a0522d] font-medium flex items-center">
+                            View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/102" alt="Garlic Bread"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-medium text-[#a0522d]">BREAD</span>
+                        <h3 class="text-xl font-serif font-bold mt-2 mb-3">Garlic Bread</h3>
+                        <p class="text-sm text-gray-600 mb-4">Crusty bread with aromatic garlic butter that's perfect
+                            with any meal.</p>
+                        <a href="bread.html" class="text-[#a0522d] font-medium flex items-center">
+                            View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/103" alt="Bruschetta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-medium text-[#a0522d]">APPETIZER</span>
+                        <h3 class="text-xl font-serif font-bold mt-2 mb-3">Tomato Bruschetta</h3>
+                        <p class="text-sm text-gray-600 mb-4">Fresh tomatoes, basil, and garlic on toasted bread - a
+                            classic Italian starter.</p>
+                        <a href="appetizers.html" class="text-[#a0522d] font-medium flex items-center">
+                            View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-[#c3d9c4]">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="bg-white p-8 rounded-lg shadow-sm">
+                <h2 class="text-3xl font-serif font-bold mb-4">Join Our Culinary Community</h2>
+                <p class="mb-8 max-w-2xl mx-auto">Subscribe to receive weekly recipes, cooking tips, and exclusive
+                    content straight to your inbox.</p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" placeholder="Your email address"
+                        class="flex-grow px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-1 focus:ring-[#a0522d]">
+                    <button type="submit" class="btn-primary px-6 py-3 rounded-lg font-medium">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#333333] text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-[#d4af37]">Savory Spoon</h3>
+                    <p class="text-sm">Bringing the world's flavors to your kitchen with tested, perfected recipes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Recipes</h4>
+                    <ul class="space-y-2">
+                        <li><a href="appetizers.html" class="text-sm hover:text-[#a0522d]">Appetizers</a></li>
+                        <li><a href="bread.html" class="text-sm hover:text-[#a0522d]">Breads</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Main Courses</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Desserts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Cooking Tips</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Seasonal Guides</a></li>
+                        <li><a href="#" class="text-sm hover:text-[#a0522d]">Kitchen Essentials</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="twitter"></i></a>
+                        <a href="#" class="hover:text-[#a0522d]"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-sm text-center">
+                <p>&copy; 2023 Savory Spoon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+
+</html>

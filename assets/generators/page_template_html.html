@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Template Generator</title>
+    <link rel="stylesheet" href="page_template_css.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">PageCraft</a>
+            <ul class="nav-links">
+                <li><a href="#generator">Generator</a></li>
+                <li><a href="#preview">Preview</a></li>
+                <li><a href="#templates">Templates</a></li>
+                <li><a href="#help">Help</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="main-content">
+            <!-- Form Section -->
+            <div class="form-section" id="generator">
+                <h2>Page Template Generator</h2>
+                
+                <!-- Basic Information -->
+                <div class="form-group">
+                    <label for="pageTitle">Page Title</label>
+                    <input type="text" id="pageTitle" placeholder="Enter your page title">
+                </div>
+
+                <div class="form-group">
+                    <label for="pageSubtitle">Subtitle/Description</label>
+                    <textarea id="pageSubtitle" placeholder="Brief description or subtitle for your page"></textarea>
+                </div>
+
+                <!-- Page Settings -->
+                <div class="form-group">
+                    <div class="form-row">
+                        <div>
+                            <label for="pageCategory">Category</label>
+                            <select id="pageCategory">
+                                <option value="general">General</option>
+                                <option value="blog">Blog Post</option>
+                                <option value="guide">How-to Guide</option>
+                                <option value="documentation">Documentation</option>
+                                <option value="landing">Landing Page</option>
+                                <option value="portfolio">Portfolio</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pageAuthor">Author</label>
+                            <input type="text" id="pageAuthor" placeholder="Your name">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="form-group">
+                    <label for="mainContent">Main Content</label>
+                    <textarea id="mainContent" placeholder="Paste your main content here. You can include paragraphs, lists, and other text content. Use markdown-style formatting if desired." style="min-height: 200px;"></textarea>
+                </div>
+
+                <!-- Optional Sections -->
+                <div class="form-group">
+                    <h3 style="color: #8B4513; margin-bottom: 1rem;">Optional Sections</h3>
+                    
+                    <!-- FAQ Section Toggle -->
+                    <div style="margin-bottom: 1rem;">
+                        <label>
+                            <input type="checkbox" id="includeFaq" style="margin-right: 0.5rem;">
+                            Include FAQ Section
+                        </label>
+                    </div>
+                    
+                    <div id="faqSection" class="optional-section" style="display: none;">
+                        <h4 style="color: #666; margin-bottom: 1rem;">FAQ Items</h4>
+                        <div id="faqItems">
+                            <!-- FAQ items will be added here dynamically -->
+                        </div>
+                        <button type="button" class="add-btn" onclick="addFaqItem()">Add FAQ Item</button>
+                    </div>
+
+                    <!-- Tips Section Toggle -->
+                    <div style="margin-bottom: 1rem;">
+                        <label>
+                            <input type="checkbox" id="includeTips" style="margin-right: 0.5rem;">
+                            Include Tips Section
+                        </label>
+                    </div>
+                    
+                    <div id="tipsSection" class="optional-section" style="display: none;">
+                        <h4 style="color: #666; margin-bottom: 1rem;">Tips</h4>
+                        <div id="tipItems">
+                            <!-- Tip items will be added here dynamically -->
+                        </div>
+                        <button type="button" class="add-btn" onclick="addTipItem()">Add Tip</button>
+                    </div>
+
+                    <!-- References Section Toggle -->
+                    <div style="margin-bottom: 1rem;">
+                        <label>
+                            <input type="checkbox" id="includeReferences" style="margin-right: 0.5rem;">
+                            Include References Section
+                        </label>
+                    </div>
+                    
+                    <div id="referencesSection" class="optional-section" style="display: none;">
+                        <h4 style="color: #666; margin-bottom: 1rem;">References</h4>
+                        <div id="referenceItems">
+                            <!-- Reference items will be added here dynamically -->
+                        </div>
+                        <button type="button" class="add-btn" onclick="addReferenceItem()">Add Reference</button>
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                <div class="form-group">
+                    <label for="pageTags">Tags (comma-separated)</label>
+                    <input type="text" id="pageTags" placeholder="web design, tutorial, guide">
+                </div>
+
+                <!-- Generate Button -->
+                <button type="button" class="generate-btn" onclick="generatePreview()">Generate Page Preview</button>
+            </div>
+
+            <!-- Preview Section -->
+            <div class="preview-section" id="preview">
+                <h2>Page Preview</h2>
+                
+                <div class="page-preview" id="pagePreview">
+                    <div class="preview-placeholder">
+                        <h3>📄 Page Preview</h3>
+                        <p>Fill out the form and click "Generate Page Preview" to see your page template</p>
+                    </div>
+                </div>
+
+                <!-- Export Section -->
+                <div class="export-section">
+                    <h4>Export Options</h4>
+                    <div>
+                        <button class="export-btn" onclick="exportAsHtml()">Export HTML</button>
+                        <button class="export-btn" onclick="exportAsMarkdown()">Export Markdown</button>
+                        <button class="export-btn" onclick="copyToClipboard()">Copy HTML</button>
+                        <button class="export-btn" onclick="printPage()">Print Preview</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="page_template_js.js"></script>
+</body>
+</html>

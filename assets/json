@@ -1,0 +1,32 @@
+{
+  "quinoa": {
+    "name": "Quinoa",
+    "scientificName": "Chenopodium quinoa",
+    "origins": ["Peru", "Bolivia"],
+    "ancientCulture": "Inca",
+    "yearsDomesticated": 5000,
+    "description": "Sacred grain of the Incas, called 'chisaya mama' (mother grain)",
+    "nutritionPer100g": {
+      "protein": 14.1,
+      "fiber": 7.0,
+      "iron": 4.6
+    },
+    "cookingTime": 15,
+    "texture": "Fluffy, slightly crunchy",
+    "flavor": "Nutty, mild",
+    "modernAvailability": "Widely available",
+    "priceRange": "$$",
+    "bestFor": ["Salads", "Side dishes", "Breakfast bowls"],
+    "culturalFacts": [
+      "Inca emperors planted first quinoa seeds each year with golden tools",
+      "Spanish conquistadors called it 'Indian rice' and tried to suppress its cultivation",
+      "NASA considers it ideal food for space missions"
+    ],
+    "cookingInstructions": "Rinse thoroughly, boil 1:2 ratio with water for 15 minutes",
+    "imageUrl": "/images/grains/quinoa.jpg",
+    "substitutions": {
+      "rice": "1:1 ratio, but reduce liquid slightly",
+      "couscous": "1:1 ratio, fluffier texture"
+    }
+  }
+}

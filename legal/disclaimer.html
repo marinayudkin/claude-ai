@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer | GlutenFree Kitchen</title>
+    <meta name="description" content="Important disclaimer and liability information for GlutenFree Kitchen recipes and content. Please read before using our website.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://glutenfreekitchen.com/disclaimer.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #fefefe;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #8B4513;
+        }
+        
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: #f8f9fa;
+            padding: 0.5rem 0;
+            margin-top: 80px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .breadcrumb-nav {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .breadcrumb-nav a {
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .breadcrumb-nav a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Main Content */
+        main {
+            padding: 3rem 0;
+        }
+        
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+            background: linear-gradient(135deg, #f5f1eb 0%, #e8ddd4 100%);
+            border-radius: 15px;
+        }
+        
+        .page-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+        
+        .page-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .content-section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .content-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 0.5rem;
+        }
+        
+        .content-section h3 {
+            font-size: 1.3rem;
+            color: #333;
+            margin: 1.5rem 0 0.8rem 0;
+            font-weight: 600;
+        }
+        
+        .content-section p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .content-section ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        .content-section li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-left: 4px solid #f39c12;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .warning-box h3 {
+            color: #b7950b;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .warning-box p {
+            color: #6c5a11;
+            margin-bottom: 0;
+        }
+        
+        .medical-disclaimer {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            border-left: 4px solid #dc3545;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .medical-disclaimer h3 {
+            color: #721c24;
+            margin-top: 0;
+        }
+        
+        .medical-disclaimer p {
+            color: #721c24;
+        }
+        
+        .last-updated {
+            background: #e9ecef;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        /* Contact section */
+        .contact-info {
+            background: #e8f4fd;
+            border: 1px solid #bee5eb;
+            border-left: 4px solid #17a2b8;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .contact-info h3 {
+            color: #0c5460;
+            margin-top: 0;
+        }
+        
+        .contact-info p {
+            color: #0c5460;
+        }
+        
+        .contact-info a {
+            color: #17a2b8;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .page-header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content-section {
+                padding: 1.5rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recipes.html">Recipes</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/">Home</a> > <span>Disclaimer</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1>Disclaimer</h1>
+                <p>Important information about using GlutenFree Kitchen recipes and content</p>
+            </div>
+
+            <!-- Medical/Health Disclaimer -->
+            <div class="medical-disclaimer">
+                <h3>⚕️ Medical & Health Disclaimer</h3>
+                <p><strong>Important:</strong> This website provides recipe and cooking information for general educational purposes only. We are not medical professionals, registered dietitians, or certified nutritionists. Always consult with qualified healthcare professionals before making significant dietary changes, especially if you have celiac disease, food allergies, or other medical conditions requiring specific dietary restrictions.</p>
+            </div>
+
+            <!-- Recipe Safety -->
+            <div class="content-section">
+                <h2>Recipe Safety & Food Preparation</h2>
+                
+                <div class="warning-box">
+                    <h3>⚠️ Cross-Contamination Warning</h3>
+                    <p>While our recipes are designed to be gluten-free, we cannot guarantee that ingredients or kitchen equipment used in your home are completely free from gluten contamination. Always check ingredient labels and ensure your cooking environment is appropriate for your dietary needs.</p>
+                </div>
+
+                <h3>Food Safety Responsibilities</h3>
+                <p>When preparing our recipes, you are responsible for:</p>
+                <ul>
+                    <li><strong>Ingredient verification:</strong> Always read labels and confirm ingredients are gluten-free and suitable for your dietary restrictions</li>
+                    <li><strong>Food handling:</strong> Following proper food safety practices including temperature control, storage, and hygiene</li>
+                    <li><strong>Kitchen safety:</strong> Using equipment properly and maintaining a safe cooking environment</li>
+                    <li><strong>Allergies:</strong> Being aware of all ingredients and potential allergens in recipes</li>
+                </ul>
+
+                <h3>Recipe Accuracy</h3>
+                <p>While we strive to provide accurate recipes and instructions:</p>
+                <ul>
+                    <li>Results may vary based on ingredients, equipment, altitude, and cooking experience</li>
+                    <li>Nutritional information (when provided) is estimated and may not be completely accurate</li>
+                    <li>Cooking times and temperatures may need adjustment for your specific conditions</li>
+                </ul>
+            </div>
+
+            <!-- General Information -->
+            <div class="content-section">
+                <h2>General Information</h2>
+                <p>The content on GlutenFree Kitchen, including recipes, cooking tips, ingredient information, and other materials, is provided for general informational and educational purposes only. All content is provided "as is" without warranties of any kind, either express or implied.</p>
+
+                <h3>No Professional Advice</h3>
+                <p>The information on this website should not be considered professional medical, nutritional, or dietary advice. Individual dietary needs vary greatly, and you should consult qualified professionals for advice specific to your health condition and dietary requirements.</p>
+            </div>
+
+            <!-- Ingredient & Product Information -->
+            <div class="content-section">
+                <h2>Ingredient & Product Information</h2>
+                <p>Product formulations and availability change frequently. We recommend:</p>
+                <ul>
+                    <li>Always checking current product labels and certifications</li>
+                    <li>Contacting manufacturers directly if you have questions about specific products</li>
+                    <li>Being aware that gluten-free certifications and manufacturing practices can change</li>
+                    <li>Understanding that ingredient substitutions may affect results and safety</li>
+                </ul>
+            </div>
+
+            <!-- External Links -->
+            <div class="content-section">
+                <h2>External Links & Third-Party Content</h2>
+                <p>Our website may contain links to third-party websites, products, or services. We are not responsible for:</p>
+                <ul>
+                    <li>The accuracy, completeness, or reliability of external content</li>
+                    <li>The privacy practices or content of linked websites</li>
+                    <li>Any damages or issues resulting from your use of external sites or products</li>
+                    <li>Changes to external websites or discontinued links</li>
+                </ul>
+                <p>We do not endorse or guarantee any third-party products, services, or websites linked from our site.</p>
+            </div>
+
+            <!-- Limitation of Liability -->
+            <div class="content-section">
+                <h2>Limitation of Liability</h2>
+                <p>To the maximum extent permitted by law, GlutenFree Kitchen and its operators disclaim all liability for any loss, injury, claim, liability, or damage of any kind resulting from:</p>
+                <ul>
+                    <li>Use of recipes or cooking instructions from this website</li>
+                    <li>Reliance on nutritional or ingredient information provided</li>
+                    <li>Any errors, omissions, or inaccuracies in our content</li>
+                    <li>Food-related injuries, allergic reactions, or adverse health effects</li>
+                    <li>Equipment damage or kitchen accidents while following our recipes</li>
+                    <li>Any third-party content, links, or recommendations</li>
+                </ul>
+                
+                <p><strong>You assume all risks associated with using the information and recipes on this website.</strong></p>
+            </div>
+
+            <!-- User Responsibilities -->
+            <div class="content-section">
+                <h2>Your Responsibilities</h2>
+                <p>By using GlutenFree Kitchen, you agree to:</p>
+                <ul>
+                    <li>Use common sense and proper judgment when following recipes</li>
+                    <li>Take full responsibility for ingredient selection and food preparation</li>
+                    <li>Consult healthcare professionals for medical or dietary advice</li>
+                    <li>Verify ingredient safety for your specific dietary needs</li>
+                    <li>Follow proper food safety and kitchen safety practices</li>
+                    <li>Not hold us liable for any adverse outcomes from using our content</li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h3>Questions or Concerns?</h3>
+                <p>If you have questions about this disclaimer or need to report an issue with our content, please contact us at <a href="mailto:contact@glutenfreekitchen.com">contact@glutenfreekitchen.com</a> or visit our <a href="/contact.html">contact page</a>.</p>
+            </div>
+
+            <!-- Updates -->
+            <div class="content-section">
+                <h2>Updates to This Disclaimer</h2>
+                <p>We may update, modify, or revise this disclaimer at any time without prior notice. Changes will be effective immediately upon posting to this page. We encourage you to review this disclaimer periodically.</p>
+                
+                <p>Your continued use of GlutenFree Kitchen after any changes constitutes acceptance of the updated disclaimer.</p>
+            </div>
+
+            <!-- Last Updated -->
+            <div class="last-updated">
+                <p><strong>Last Updated:</strong> January 2025</p>
+                <p>By using this website, you acknowledge that you have read, understood, and agree to this disclaimer.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

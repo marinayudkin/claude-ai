@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Grid - Fixed Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Recipe Grid */
+        .featured-recipes {
+            padding: 4rem 0;
+            background: #fefefe;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .recipe-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .recipe-image {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #fff8e7 0%, #f4e4bc 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+            font-size: 1.1rem;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .recipe-image::before {
+            content: '🥞';
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.3;
+            top: 20px;
+            right: 20px;
+        }
+
+        .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🧁';
+        }
+
+        .recipe-card:nth-child(3) .recipe-image::before {
+            content: '🥣';
+        }
+
+        .recipe-card:nth-child(4) .recipe-image::before {
+            content: '🍳';
+        }
+
+        .recipe-card:nth-child(5) .recipe-image::before {
+            content: '🥖';
+        }
+
+        .difficulty-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(139, 69, 19, 0.9);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .recipe-content {
+            padding: 2rem;
+        }
+
+        .recipe-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #333;
+            margin-bottom: 0.8rem;
+            line-height: 1.3;
+        }
+
+        .recipe-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #666;
+            flex-wrap: wrap;
+        }
+
+        .recipe-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .recipe-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .recipe-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .recipe-tag {
+            background: #f8f9fa;
+            color: #666;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .view-recipe-btn {
+            background: #8B4513;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .view-recipe-btn:hover {
+            background: #6d3410;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="featured-recipes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Breakfast Recipes</h2>
+                <p>Our most loved and tested breakfast recipes that guarantee a perfect start to your day</p>
+            </div>
+            <div class="recipe-grid" id="recipeGrid">
+                <a href="/recipes/breakfast/fluffy-pancakes.html" class="recipe-card" data-tags="quick kid-friendly" data-time="15" data-rating="4.9">
+                    <div class="recipe-image">
+                        <div class="difficulty-badge">Easy</div>
+                        <span>Fluffy Pancakes</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gluten-Free Fluffy Pancakes</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 15 min</span>
+                            <span>👥 4 servings</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <p class="recipe-description">Light, airy pancakes that are indistinguishable from traditional ones. Perfect for lazy weekend mornings with the family.</p>
+                        <div class="recipe-tags">
+                            <span class="recipe-tag">Quick</span>
+                            <span class="recipe-tag">Kid-Friendly</span>
+                        </div>
+                        <span class="view-recipe-btn">View Recipe</span>
+                    </div>
+                </a>
+
+                <a href="/recipes/breakfast/bluberries-muffins.html" class="recipe-card" data-tags="make-ahead" data-time="30" data-rating="4.8">
+                    <div class="recipe-image">
+                        <div class="difficulty-badge">Easy</div>
+                        <span>Blueberry Muffins</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Gluten-Free Blueberry Muffins</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 30 min</span>
+                            <span>👥 12 muffins</span>
+                            <span>⭐ 4.8/5</span>
+                        </div>
+                        <p class="recipe-description">Soft, tender muffins bursting with juicy blueberries. Perfect for meal prep or grab-and-go breakfasts.</p>
+                        <div class="recipe-tags">
+                            <span class="recipe-tag">Make-Ahead</span>
+                            <span class="recipe-tag">Freezer-Friendly</span>
+                        </div>
+                        <span class="view-recipe-btn">View Recipe</span>
+                    </div>
+                </a>
+
+                <a href="/recipes/breakfast/overnight-oats.html" class="recipe-card" data-tags="make-ahead high-protein" data-time="5" data-rating="4.7">
+                    <div class="recipe-image">
+                        <div class="difficulty-badge">Easy</div>
+                        <span>Overnight Oats</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Creamy Overnight Oats</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 5 min prep</span>
+                            <span>👥 2 servings</span>
+                            <span>⭐ 4.7/5</span>
+                        </div>
+                        <p class="recipe-description">Nutritious and customizable overnight oats that prep the night before for effortless morning meals.</p>
+                        <div class="recipe-tags">
+                            <span class="recipe-tag">Make-Ahead</span>
+                            <span class="recipe-tag">High-Protein</span>
+                        </div>
+                        <span class="view-recipe-btn">View Recipe</span>
+                    </div>
+                </a>
+
+                <a href="/recipes/breakfast/breakfast-hash.html" class="recipe-card" data-tags="high-protein" data-time="25" data-rating="4.6">
+                    <div class="recipe-image">
+                        <div class="difficulty-badge">Medium</div>
+                        <span>Breakfast Hash</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Crispy Breakfast Hash</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 25 min</span>
+                            <span>👥 4 servings</span>
+                            <span>⭐ 4.6/5</span>
+                        </div>
+                        <p class="recipe-description">Hearty breakfast hash with crispy potatoes, vegetables, and optional eggs. A complete meal in one pan.</p>
+                        <div class="recipe-tags">
+                            <span class="recipe-tag">One-Pan</span>
+                            <span class="recipe-tag">High-Protein</span>
+                        </div>
+                        <span class="view-recipe-btn">View Recipe</span>
+                    </div>
+                </a>
+
+                <a href="/recipes/breakfast/shakshuka.html" class="recipe-card" data-tags="kid-friendly" data-time="20" data-rating="4.9">
+                    <div class="recipe-image">
+                        <div class="difficulty-badge">Easy</div>
+                        <span>French Toast</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Classic French Toast</h3>
+                        <div class="recipe-meta">
+                            <span>⏱️ 20 min</span>
+                            <span>👥 4 servings</span>
+                            <span>⭐ 4.9/5</span>
+                        </div>
+                        <p class="recipe-description">Golden, crispy French toast made with gluten-free bread. A weekend breakfast favorite that's always a hit.</p>
+                        <div class="recipe-tags">
+                            <span class="recipe-tag">Kid-Friendly</span>
+                            <span class="recipe-tag">Weekend Special</span>
+                        </div>
+                        <span class="view-recipe-btn">View Recipe</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

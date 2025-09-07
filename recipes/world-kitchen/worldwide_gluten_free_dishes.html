@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worldwide Gluten-Free Traditional Dishes | Global Cuisine | GlutenFree Kitchen</title>
+    <meta name="description" content="Discover authentic gluten-free traditional dishes from around the world including Mexican, Colombian, Mediterranean, Middle Eastern, Jewish, and Eastern European cuisine.">
+    <meta name="keywords" content="gluten free worldwide cuisine, traditional gluten free dishes, international celiac recipes, global gluten free food, cultural gluten free cooking">
+    <meta name="author" content="GlutenFree Kitchen">
+    <meta property="og:title" content="Worldwide Gluten-Free Traditional Dishes | GlutenFree Kitchen">
+    <meta property="og:description" content="Explore authentic gluten-free dishes from Mexican, Mediterranean, Middle Eastern, Jewish, and other world cuisines.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://glutenfreekitchen.com/recipes/worldwide">
+    <meta property="og:image" content="https://glutenfreekitchen.com/images/worldwide-hero.jpg">
+    <link rel="canonical" href="https://glutenfreekitchen.com/recipes/worldwide">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #8B4513;
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: #f8f9fa;
+            padding: 0.8rem 0;
+            margin-top: 80px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .breadcrumb-nav {
+            font-size: 0.9rem;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .breadcrumb-nav a {
+            color: #8B4513;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .breadcrumb-nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .breadcrumb-separator {
+            color: #999;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #2C5F2D 0%, #4A7C59 50%, #97BC62 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.1"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            min-width: 120px;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Filter Section */
+        .filter-section {
+            background: white;
+            padding: 2rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+        }
+        
+        .filter-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .filter-tags {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-tag {
+            padding: 0.5rem 1rem;
+            background: #f8f9fa;
+            border: 2px solid transparent;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: #2C5F2D;
+            color: white;
+            border-color: #2C5F2D;
+        }
+        
+        .sort-dropdown {
+            position: relative;
+        }
+        
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 2px solid #e9ecef;
+            border-radius: 25px;
+            background: white;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        
+        /* Cultural Sections */
+        .cultural-section {
+            padding: 4rem 0;
+            background: #fefefe;
+        }
+        
+        .cultural-section:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2C5F2D;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .culture-flag {
+            font-size: 2rem;
+        }
+        
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .recipe-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .recipe-image {
+            width: 100%;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .recipe-image::before {
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.3;
+            top: 20px;
+            right: 20px;
+        }
+        
+        /* Mexican dishes */
+        .mexican .recipe-image {
+            background: linear-gradient(135deg, #D2691E 0%, #FF6347 100%);
+        }
+        
+        .mexican .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🌮';
+        }
+        
+        .mexican .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🌶️';
+        }
+        
+        .mexican .recipe-card:nth-child(3) .recipe-image::before {
+            content: '🥑';
+        }
+        
+        /* Colombian dishes */
+        .colombian .recipe-image {
+            background: linear-gradient(135deg, #FFD700 0%, #FF8C00 100%);
+        }
+        
+        .colombian .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🌽';
+        }
+        
+        .colombian .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🥩';
+        }
+        
+        .colombian .recipe-card:nth-child(3) .recipe-image::before {
+            content: '🥥';
+        }
+        
+        /* Mediterranean dishes */
+        .mediterranean .recipe-image {
+            background: linear-gradient(135deg, #4682B4 0%, #20B2AA 100%);
+        }
+        
+        .mediterranean .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🫒';
+        }
+        
+        .mediterranean .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🍅';
+        }
+        
+        .mediterranean .recipe-card:nth-child(3) .recipe-image::before {
+            content: '🐟';
+        }
+        
+        /* North African dishes */
+        .north-african .recipe-image {
+            background: linear-gradient(135deg, #CD853F 0%, #D2B48C 100%);
+        }
+        
+        .north-african .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🍖';
+        }
+        
+        .north-african .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🥒';
+        }
+        
+        /* Middle Eastern dishes */
+        .middle-eastern .recipe-image {
+            background: linear-gradient(135deg, #B8860B 0%, #DAA520 100%);
+        }
+        
+        .middle-eastern .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🧆';
+        }
+        
+        .middle-eastern .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🥙';
+        }
+        
+        /* Jewish dishes */
+        .jewish .recipe-image {
+            background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+        }
+        
+        .jewish .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🐟';
+        }
+        
+        .jewish .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🥔';
+        }
+        
+        /* Eastern European dishes */
+        .eastern-european .recipe-image {
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        }
+        
+        .eastern-european .recipe-card:nth-child(1) .recipe-image::before {
+            content: '🥟';
+        }
+        
+        .eastern-european .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🍲';
+        }
+        
+        .difficulty-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .recipe-content {
+            padding: 2rem;
+        }
+        
+        .recipe-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #333;
+            margin-bottom: 0.8rem;
+            line-height: 1.3;
+        }
+        
+        .recipe-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #666;
+            flex-wrap: wrap;
+        }
+        
+        .recipe-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        .recipe-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .recipe-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        
+        .recipe-tag {
+            background: #f8f9fa;
+            color: #666;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .view-recipe-btn {
+            background: #2C5F2D;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+        }
+        
+        .view-recipe-btn:hover {
+            background: #1e3f1f;
+            transform: translateY(-2px);
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, #2C5F2D 0%, #4A7C59 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .newsletter::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        
+        .newsletter-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .newsletter h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .newsletter p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            max-width: 450px;
+            margin: 0 auto;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background: white;
+            outline: none;
+        }
+        
+        .newsletter-form button {
+            background: #333;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .newsletter-form button:hover {
+            background: #222;
+            transform: scale(1.05);
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: #f5f1eb;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section ul li a:hover {
+            color: #f5f1eb;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 1rem;
+            text-align: center;
+            color: #ccc;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 1rem 0;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-stats {
+                gap: 1rem;
+            }
+            
+            .filter-container {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                max-width: 100%;
+                gap: 1rem;
+                padding: 1rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+            
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-header h2 {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                gap: 0.5rem;
+            }
+            
+            .stat {
+                padding: 0.8rem;
+                min-width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Worldwide Gluten-Free Traditional Dishes",
+        "description": "Collection of authentic gluten-free traditional dishes from around the world including Mexican, Mediterranean, Middle Eastern, Jewish, and Eastern European cuisine",
+        "url": "https://glutenfreekitchen.com/recipes/worldwide",
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Global Traditional Recipes",
+            "numberOfItems": 14,
+            "itemListElement": [
+                {
+                    "@type": "Recipe",
+                    "position": 1,
+                    "name": "Mexican Corn Tortillas",
+                    "description": "Authentic handmade corn tortillas, naturally gluten-free",
+                    "prepTime": "PT30M",
+                    "recipeYield": "12 tortillas"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipe_page.html" class="active">Recipes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="recipes.html">Recipes</a>
+                <span class="breadcrumb-separator">›</span>
+                <span>Worldwide Dishes</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>🌍 Worldwide Gluten-Free Traditional Dishes</h1>
+                    <p>Explore authentic flavors from around the globe with our collection of traditional gluten-free dishes. From Mexican corn tortillas to Mediterranean delicacies, discover how cultures worldwide have created naturally gluten-free masterpieces.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Global Recipes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Cultures</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-label">Avg Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="filter-tags">
+                        <span class="filter-tag active">All Cuisines</span>
+                        <span class="filter-tag">Mexican</span>
+                        <span class="filter-tag">Mediterranean</span>
+                        <span class="filter-tag">Middle Eastern</span>
+                        <span class="filter-tag">Jewish</span>
+                        <span class="filter-tag">Eastern European</span>
+                        <span class="filter-tag">Colombian</span>
+                        <span class="filter-tag">North African</span>
+                    </div>
+                    <div class="sort-dropdown">
+                        <select class="sort-select">
+                            <option>Sort by Culture</option>
+                            <option>Sort by Time</option>
+                            <option>Sort by Difficulty</option>
+                            <option>Sort by Rating</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mexican Cuisine -->
+        <section class="cultural-section mexican">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇲🇽</span>Mexican Cuisine</h2>
+                    <p>Discover the rich tradition of Mexican corn-based dishes, naturally gluten-free and bursting with authentic flavors</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Authentic Corn Tortillas</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Traditional Corn Tortillas</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 30 min</span>
+                                <span>👥 12 tortillas</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Handmade corn tortillas using masa harina, the foundation of Mexican cuisine. Soft, pliable, and perfect for tacos, quesadillas, or eating fresh off the comal.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Traditional</span>
+                                <span class="recipe-tag">Vegan</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Elote Street Corn</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Mexican Street Corn (Elote)</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 15 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Grilled corn on the cob slathered with mayo, cotija cheese, chili powder, and lime. A beloved Mexican street food that's naturally gluten-free.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Street Food</span>
+                                <span class="recipe-tag">Vegetarian</span>
+                                <span class="recipe-tag">Quick</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Fresh Guacamole</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Authentic Guacamole</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 10 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">Creamy avocado dip with lime, cilantro, and jalapeños. The perfect accompaniment to corn tortillas and naturally gluten-free Mexican dishes.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Vegan</span>
+                                <span class="recipe-tag">Healthy</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Colombian Cuisine -->
+        <section class="cultural-section colombian">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇨🇴</span>Colombian Cuisine</h2>
+                    <p>Experience the vibrant flavors of Colombia with corn-based arepas and traditional dishes that celebrate natural ingredients</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Colombian Arepas</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Arepas Colombianas</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 25 min</span>
+                                <span>👥 8 arepas</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Golden, crispy corn cakes that can be split and stuffed with cheese, meat, or beans. A Colombian staple that's naturally gluten-free and versatile.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Versatile</span>
+                                <span class="recipe-tag">Traditional</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Bandeja Paisa</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Bandeja Paisa (GF Version)</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 90 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Colombia's national dish adapted for gluten-free diets. Rice, beans, grilled meat, plantain, and arepa create this hearty, complete meal.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Complete Meal</span>
+                                <span class="recipe-tag">Hearty</span>
+                                <span class="recipe-tag">Traditional</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Coconut Rice</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Arroz con Coco</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 35 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">Fragrant coconut rice from Colombia's Caribbean coast. Sweet, creamy, and naturally gluten-free, perfect as a side or dessert.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Coastal</span>
+                                <span class="recipe-tag">Sweet</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mediterranean Cuisine -->
+        <section class="cultural-section mediterranean">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇬🇷</span>Mediterranean Cuisine</h2>
+                    <p>Savor the healthy, olive oil-rich dishes of the Mediterranean, where many traditional recipes are naturally gluten-free</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Greek Village Salad</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Horiatiki (Greek Village Salad)</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 15 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Fresh tomatoes, cucumbers, olives, and feta cheese dressed with olive oil and oregano. A quintessential Mediterranean dish that's naturally gluten-free.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Fresh</span>
+                                <span class="recipe-tag">Healthy</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Grilled Fish</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Mediterranean Grilled Fish</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 30 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Whole fish grilled with lemon, herbs, and olive oil. Simple preparation that highlights the fresh flavors of the Mediterranean sea.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Healthy</span>
+                                <span class="recipe-tag">Protein-Rich</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Ratatouille</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Traditional Ratatouille</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 45 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">French Provençal vegetable stew with eggplant, zucchini, tomatoes, and herbs. A rustic, naturally gluten-free celebration of summer vegetables.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Vegetarian</span>
+                                <span class="recipe-tag">Rustic</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- North African Cuisine -->
+        <section class="cultural-section north-african">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇲🇦</span>North African Cuisine</h2>
+                    <p>Discover the exotic spices and flavors of North Africa with naturally gluten-free tagines and traditional dishes</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Moroccan Tagine</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Chicken and Preserved Lemon Tagine</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 90 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Aromatic Moroccan stew slow-cooked with preserved lemons, olives, and warm spices. Served over rice or with naturally gluten-free accompaniments.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Slow-Cooked</span>
+                                <span class="recipe-tag">Aromatic</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Shakshuka</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>North African Shakshuka</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 30 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Eggs poached in a spicy tomato sauce with peppers and onions. A popular breakfast dish across North Africa that's naturally gluten-free.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">One-Pan</span>
+                                <span class="recipe-tag">Breakfast</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Middle Eastern Cuisine -->
+        <section class="cultural-section middle-eastern">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇱🇧</span>Middle Eastern Cuisine</h2>
+                    <p>Explore the rich culinary heritage of the Middle East with adapted versions of classic dishes made gluten-free</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>GF Falafel</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Gluten-Free Falafel</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 45 min</span>
+                                <span>👥 20 pieces</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">Crispy chickpea fritters made with alternative binders. All the authentic flavors of traditional falafel in a gluten-free version.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Adapted GF</span>
+                                <span class="recipe-tag">Vegan</span>
+                                <span class="recipe-tag">Protein-Rich</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Hummus</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Classic Hummus</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 15 min</span>
+                                <span>👥 8 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Creamy chickpea dip with tahini, lemon, and garlic. A Middle Eastern staple that's naturally gluten-free and perfect with vegetables.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Vegan</span>
+                                <span class="recipe-tag">Quick</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jewish Cuisine -->
+        <section class="cultural-section jewish">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">✡️</span>Jewish Cuisine</h2>
+                    <p>Traditional Jewish dishes adapted for gluten-free diets, preserving the authentic flavors and cultural significance</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Gefilte Fish</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Gluten-Free Gefilte Fish</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 60 min</span>
+                                <span>👥 8 servings</span>
+                                <span>⭐ 4.6/5</span>
+                            </div>
+                            <p class="recipe-description">Traditional Ashkenazi fish dish made with alternative binders. A holiday favorite adapted for gluten-free celebrations.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Adapted GF</span>
+                                <span class="recipe-tag">Holiday</span>
+                                <span class="recipe-tag">Traditional</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Potato Kugel</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Gluten-Free Potato Kugel</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 75 min</span>
+                                <span>👥 10 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Crispy-edged potato casserole that's naturally gluten-free. A beloved Jewish comfort food perfect for Shabbat and holidays.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Naturally GF</span>
+                                <span class="recipe-tag">Comfort Food</span>
+                                <span class="recipe-tag">Holiday</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eastern European Cuisine -->
+        <section class="cultural-section eastern-european">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="culture-flag">🇵🇱</span>Eastern European Cuisine</h2>
+                    <p>Hearty comfort foods from Eastern Europe, carefully adapted to maintain their traditional soul while being gluten-free</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Hard</div>
+                            <span>GF Pierogi</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Gluten-Free Pierogi</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 120 min</span>
+                                <span>👥 24 pieces</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">Polish dumplings made with gluten-free flour blend. Filled with potato and cheese, these maintain the tender texture of traditional pierogi.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Adapted GF</span>
+                                <span class="recipe-tag">Comfort Food</span>
+                                <span class="recipe-tag">Traditional</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Goulash</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Hungarian Goulash (GF)</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 90 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Rich, paprika-spiced beef stew thickened without flour. A warming Hungarian classic that's naturally hearty and satisfying.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Adapted GF</span>
+                                <span class="recipe-tag">Hearty</span>
+                                <span class="recipe-tag">Warming</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>🌍 Explore Global Flavors Weekly</h2>
+                    <p>Get authentic gluten-free recipes from around the world, cultural cooking tips, and ingredient guides delivered to your inbox</p>
+                    <form class="newsletter-form" action="/newsletter" method="post">
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit">Join Our Global Kitchen</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Global Recipes</h3>
+                    <ul>
+                        <li><a href="/recipes/mexican">Mexican Cuisine</a></li>
+                        <li><a href="/recipes/mediterranean">Mediterranean</a></li>
+                        <li><a href="/recipes/middle-eastern">Middle Eastern</a></li>
+                        <li><a href="/recipes/jewish">Jewish Cuisine</a></li>
+                        <li><a href="/recipes/eastern-european">Eastern European</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Cultural Guides</h3>
+                    <ul>
+                        <li><a href="ingredients-guide.html">Global Ingredients</a></li>
+                        <li><a href="spice-guide.html">Spice Encyclopedia</a></li>
+                        <li><a href="cultural-tips.html">Cultural Cooking Tips</a></li>
+                        <li><a href="traditional-techniques.html">Traditional Techniques</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="newsletter.html">Newsletter</a></li>
+                        <li><a href="#" rel="nofollow">Facebook</a></li>
+                        <li><a href="#" rel="nofollow">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms of Service</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="cookies-policy.html">Cookies Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+
+        // Filter functionality
+        document.querySelectorAll('.filter-tag').forEach(tag => {
+            tag.addEventListener('click', function() {
+                document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter sections based on selection
+                const filterValue = this.textContent.toLowerCase().trim();
+                const sections = document.querySelectorAll('.cultural-section');
+                
+                sections.forEach(section => {
+                    if (filterValue === 'all cuisines') {
+                        section.style.display = 'block';
+                    } else {
+                        const sectionClass = section.classList[1]; // Get the culture class
+                        if (filterValue === 'mexican' && sectionClass === 'mexican') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'mediterranean' && sectionClass === 'mediterranean') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'middle eastern' && sectionClass === 'middle-eastern') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'jewish' && sectionClass === 'jewish') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'eastern european' && sectionClass === 'eastern-european') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'colombian' && sectionClass === 'colombian') {
+                            section.style.display = 'block';
+                        } else if (filterValue === 'north african' && sectionClass === 'north-african') {
+                            section.style.display = 'block';
+                        } else {
+                            section.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Sort functionality
+        document.querySelector('.sort-select').addEventListener('change', function() {
+            console.log('Sorting by:', this.value);
+            // Add actual sorting logic here based on the selection
+        });
+
+        // Recipe card click handlers
+        document.querySelectorAll('.recipe-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (e.target.tagName !== 'BUTTON') {
+                    const recipeName = this.querySelector('h3').textContent;
+                    console.log('Navigating to:', recipeName);
+                    // Navigate to recipe detail page
+                }
+            });
+        });
+
+        // Newsletter form handling
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            alert('¡Gracias! Thank you for joining our global kitchen! You\'ll receive worldwide gluten-free recipes soon. (This is a demo)');
+            this.reset();
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observeElements = () => {
+            const cards = document.querySelectorAll('.recipe-card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        };
+
+        // Cultural section reveal animation
+        const observeCulturalSections = () => {
+            const sections = document.querySelectorAll('.cultural-section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                    }
+                });
+            }, {
+                threshold: 0.2
+            });
+            
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        };
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            observeElements();
+            observeCulturalSections();
+            
+            // Add some CSS for the reveal animation
+            const style = document.createElement('style');
+            style.textContent = `
+                .cultural-section {
+                    opacity: 0;
+                    transform: translateY(20px);
+                    transition: opacity 0.8s ease, transform 0.8s ease;
+                }
+                .cultural-section.revealed {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            `;
+            document.head.appendChild(style);
+        });
+
+        // Add hover effects for culture flags
+        document.querySelectorAll('.culture-flag').forEach(flag => {
+            flag.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.2) rotate(10deg)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            flag.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+    </script>
+</body>
+</html>

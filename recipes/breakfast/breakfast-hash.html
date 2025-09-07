@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Hash | GlutenFree Kitchen</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 20px; 
+        }
+        .recipe-title { 
+            font-size: 2.5rem; 
+            color: #8B4513; 
+            margin-bottom: 1rem; 
+            font-weight: bold; 
+        }
+        .recipe-description { 
+            font-size: 1.1rem; 
+            color: #666; 
+            margin-bottom: 2rem; 
+            line-height: 1.6; 
+        }
+        .recipe-image-placeholder { 
+            width: 100%; 
+            height: 300px; 
+            background: linear-gradient(135deg, #fff8e7 0%, #f4e4bc 100%); 
+            border-radius: 15px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin-bottom: 2rem; 
+            color: #8B4513; 
+            font-weight: bold; 
+            border: 2px dashed #8B4513; 
+        }
+        .recipe-meta-info { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+            gap: 1rem; 
+            margin-bottom: 2rem; 
+        }
+        .meta-item { 
+            background: #f8f9fa; 
+            padding: 1rem; 
+            border-radius: 10px; 
+            text-align: center; 
+        }
+        .meta-label { 
+            font-size: 0.9rem; 
+            color: #666; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+            margin-bottom: 0.5rem; 
+        }
+        .meta-value { 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+            color: #8B4513; 
+        }
+        .section-title { 
+            font-size: 1.5rem; 
+            color: #8B4513; 
+            margin-bottom: 1rem; 
+            font-weight: bold; 
+            border-bottom: 2px solid #f0f0f0; 
+            padding-bottom: 0.5rem; 
+        }
+        .ingredients-list { 
+            list-style: none; 
+            padding: 0; 
+        }
+        .ingredients-list li { 
+            padding: 0.5rem 0; 
+            border-bottom: 1px solid #f0f0f0; 
+            display: flex; 
+            align-items: center; 
+        }
+        .ingredients-list li:before { 
+            content: "✓"; 
+            color: #28a745; 
+            font-weight: bold; 
+            margin-right: 1rem; 
+        }
+        .instructions-list { 
+            list-style: none; 
+            counter-reset: instruction-counter; 
+            padding: 0; 
+        }
+        .instructions-list li { 
+            counter-increment: instruction-counter; 
+            margin-bottom: 1rem; 
+            padding: 1rem; 
+            background: #f8f9fa; 
+            border-radius: 10px; 
+            position: relative; 
+            margin-left: 20px; 
+        }
+        .instructions-list li:before { 
+            content: counter(instruction-counter); 
+            position: absolute; 
+            left: -15px; 
+            top: 15px; 
+            background: #8B4513; 
+            color: white; 
+            width: 30px; 
+            height: 30px; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-weight: bold; 
+            font-size: 0.9rem; 
+        }
+        .recipe-tags { 
+            display: flex; 
+            gap: 0.5rem; 
+            flex-wrap: wrap; 
+            margin-top: 2rem; 
+        }
+        .recipe-tag { 
+            background: #e9ecef; 
+            color: #666; 
+            padding: 0.5rem 1rem; 
+            border-radius: 20px; 
+            font-size: 0.9rem; 
+            font-weight: 500; 
+        }
+    </style>
+</head>
+<body>
+<div class="recipe-preview" id="recipePreview" bis_skin_checked="1">
+                    <div class="recipe-header" bis_skin_checked="1">
+                        <h1 class="recipe-title" id="previewTitle">Crispy Hash</h1>
+                        <p class="recipe-description" id="previewDescription">
+
+hearty and flavorful Breakfast Hash
+
+
+</p>
+                    </div>
+                    
+                    <div class="recipe-image-placeholder" id="previewImage" bis_skin_checked="1">
+                        📸 Recipe Image Placeholder<br>
+                        <small>(Upload feature coming soon)</small>
+                    </div>
+                    
+                    <div class="recipe-meta-info" bis_skin_checked="1">
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Prep Time</div>
+                            <div class="meta-value" id="previewPrepTime" bis_skin_checked="1">60 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Cook Time</div>
+                            <div class="meta-value" id="previewCookTime" bis_skin_checked="1">30 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Total Time</div>
+                            <div class="meta-value" id="previewTotalTime" bis_skin_checked="1">90 min</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Servings</div>
+                            <div class="meta-value" id="previewServings" bis_skin_checked="1">6</div>
+                        </div>
+                        <div class="meta-item" bis_skin_checked="1">
+                            <div class="meta-label" bis_skin_checked="1">Difficulty</div>
+                            <div class="meta-value" id="previewDifficulty" bis_skin_checked="1">Easy</div>
+                        </div>
+                    </div>
+                    
+                    <div class="recipe-section" bis_skin_checked="1">
+                        <h3 class="section-title">🥄 Ingredients</h3>
+                        <ul class="ingredients-list" id="previewIngredients"><li>1 large potato, diced</li><li>3 rashers of bacon, chopped, optional</li><li>1 onion, sliced</li><li>1 roasted red pepper, chopped</li><li>1 garlic clove, minced</li><li>1 tsp paprika</li><li>2 eggs</li><li>2 tbsp olive oil</li><li>Salt and pepper to taste</li><li>Fresh parsley, avocado slices, and gluten free  bread for serving (optional)</li></ul>
+                    </div>
+                    
+                    <div class="recipe-section" bis_skin_checked="1">
+                        <h3 class="section-title">👩‍🍳 Instructions</h3>
+                        <ol class="instructions-list" id="previewInstructions"><li>Roast the potatoes: Preheat oven to 390°F (200°C). Toss diced potato with 2 tbsp olive oil, salt, and pepper. Roast for 35–40 minutes until crispy.</li><li>Sauté the base: In an oven-safe skillet, heat 1 tbsp olive oil over medium. Add onion, roasted red pepper, and bacon. Cook for 5 minutes until softened and bacon starts to crisp.</li><li>Add the eggs: Make two small wells in the hash and crack an egg into each. Transfer skillet to the oven and bake for 10 minutes, or until egg whites are set but yolks are still runny.</li><li>Garnish and serve: Top with fresh parsley, avocado slices, and serve with toasted sourdough.</li></ol>
+                    </div>
+                    
+                    <div class="recipe-tags" id="previewTags" bis_skin_checked="1"><span class="recipe-tag">gluten free</span><span class="recipe-tag">easy</span><span class="recipe-tag">cheap</span><span class="recipe-tag">breakfast</span></div>
+                </div>
+</body>
+</html>

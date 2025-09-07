@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naturally Gluten-Free | Wholesome Recipes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#f9f6f1',
+                        charcoal: '#333333',
+                        terracotta: '#a0522d',
+                        sage: '#c3d9c4',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .recipe-card:hover .recipe-image {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-charcoal">
+    <!-- Header Component -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <img src="http://static.photos/food/200x200/42" alt="Logo" class="h-12 w-12 rounded-full">
+                    <h1 class="text-2xl font-bold">Naturally Gluten-Free</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-terracotta font-medium">Home</a>
+                    <a href="recipes/index.html" class="hover:text-terracotta transition">Recipes</a>
+                    <a href="cookbook/index.html" class="hover:text-terracotta transition">Cookbook</a>
+                    <a href="videos/index.html" class="hover:text-terracotta transition">Videos</a>
+                    <a href="about/index.html" class="hover:text-terracotta transition">About</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="md:hidden">
+                        <i data-feather="menu"></i>
+                    </button>
+                    <button class="hidden md:block">
+                        <i data-feather="search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-beige py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Wholesome, Naturally Gluten-Free Recipes</h2>
+                <p class="text-lg mb-8">Discover delicious recipes that are naturally free from gluten, full of flavor,
+                    and easy to make.</p>
+                <div class="flex space-x-4">
+                    <a href="recipes/index.html"
+                        class="bg-terracotta text-white px-6 py-3 rounded-full hover:bg-opacity-90 transition">Browse
+                        Recipes</a>
+                    <a href="about/subscribe.html"
+                        class="border border-terracotta text-terracotta px-6 py-3 rounded-full hover:bg-terracotta hover:text-white transition">Subscribe</a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <img src="http://static.photos/food/1200x630/42" alt="Featured Recipe"
+                    class="rounded-lg shadow-xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Recipe Categories</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="recipes/breakfast.html"
+                    class="category-card bg-beige rounded-lg p-6 text-center hover:shadow-md transition"
+                    data-aos="zoom-in">
+                    <div class="bg-white p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="sun" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="font-bold">Breakfast</h3>
+                    <p class="text-sm mt-2">Start your day right</p>
+                </a>
+                <a href="recipes/main-course.html"
+                    class="category-card bg-beige rounded-lg p-6 text-center hover:shadow-md transition"
+                    data-aos="zoom-in" data-aos-delay="100">
+                    <div class="bg-white p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="utensils" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="font-bold">Main Courses</h3>
+                    <p class="text-sm mt-2">Hearty meals</p>
+                </a>
+                <a href="recipes/desserts.html"
+                    class="category-card bg-beige rounded-lg p-6 text-center hover:shadow-md transition"
+                    data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bg-white p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="pie-chart" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="font-bold">Desserts</h3>
+                    <p class="text-sm mt-2">Sweet treats</p>
+                </a>
+                <a href="recipes/bread.html"
+                    class="category-card bg-beige rounded-lg p-6 text-center hover:shadow-md transition"
+                    data-aos="zoom-in" data-aos-delay="300">
+                    <div class="bg-white p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="croissant" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="font-bold">Breads</h3>
+                    <p class="text-sm mt-2">Fresh baked goods</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section class="py-16 bg-beige">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl font-bold">Featured Recipes</h2>
+                <a href="recipes/index.html" class="text-terracotta flex items-center">
+                    View All <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe Card 1 -->
+                <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                    data-aos="fade-up">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/1" alt="Gluten-Free Pad Thai"
+                            class="recipe-image w-full h-64 object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Gluten-Free Pad Thai</h3>
+                            <span class="bg-sage text-xs px-2 py-1 rounded">30 min</span>
+                        </div>
+                        <p class="text-sm mb-4">Authentic Thai flavors with rice noodles and fresh vegetables.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex space-x-2">
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Dinner</span>
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Asian</span>
+                            </div>
+                            <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 2 -->
+                <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/2" alt="Gluten-Free Tacos"
+                            class="recipe-image w-full h-64 object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Gluten-Free Tacos</h3>
+                            <span class="bg-sage text-xs px-2 py-1 rounded">25 min</span>
+                        </div>
+                        <p class="text-sm mb-4">With homemade corn tortillas and fresh toppings.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex space-x-2">
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Mexican</span>
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Quick</span>
+                            </div>
+                            <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 3 -->
+                <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <img src="http://static.photos/food/640x360/3" alt="Chocolate Avocado Mousse"
+                            class="recipe-image w-full h-64 object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Chocolate Avocado Mousse</h3>
+                            <span class="bg-sage text-xs px-2 py-1 rounded">15 min</span>
+                        </div>
+                        <p class="text-sm mb-4">Rich, creamy and dairy-free dessert with healthy fats.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex space-x-2">
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Dessert</span>
+                                <span class="text-xs bg-beige px-2 py-1 rounded">Healthy</span>
+                            </div>
+                            <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/people/640x360/42" alt="About Me"
+                        class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6">Hi, I'm Sarah</h2>
+                    <p class="mb-4">After being diagnosed with celiac disease in 2015, I embarked on a journey to
+                        discover delicious, naturally gluten-free foods that don't require complicated substitutions.
+                    </p>
+                    <p class="mb-6">My mission is to share recipes that are inherently gluten-free, focusing on whole
+                        foods and global cuisines that traditionally don't rely on wheat.</p>
+                    <a href="about/index.html"
+                        class="bg-terracotta text-white px-6 py-3 rounded-full hover:bg-opacity-90 transition inline-block">My
+                        Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-terracotta text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4" data-aos="zoom-in">Get Weekly Recipes</h2>
+            <p class="max-w-2xl mx-auto mb-8" data-aos="zoom-in">Join our community and receive new gluten-free recipes
+                every week, plus exclusive content for subscribers.</p>
+            <form class="max-w-md mx-auto flex" data-aos="zoom-in">
+                <input type="email" placeholder="Your email address"
+                    class="flex-grow px-4 py-3 rounded-l-full focus:outline-none text-charcoal">
+                <button type="submit"
+                    class="bg-gold text-charcoal px-6 py-3 rounded-r-full font-medium hover:bg-opacity-90 transition">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Component -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Naturally Gluten-Free</h3>
+                    <p class="mb-4">Delicious recipes that are naturally free from gluten.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="pinterest"></i></a>
+                        <a href="#"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Recipes</h4>
+                    <ul class="space-y-2">
+                        <li><a href="recipes/breakfast.html" class="hover:text-gold transition">Breakfast</a></li>
+                        <li><a href="recipes/main-course.html" class="hover:text-gold transition">Main Courses</a></li>
+                        <li><a href="recipes/desserts.html" class="hover:text-gold transition">Desserts</a></li>
+                        <li><a href="recipes/bread.html" class="hover:text-gold transition">Breads</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="cookbook/index.html" class="hover:text-gold transition">Cookbook</a></li>
+                        <li><a href="videos/index.html" class="hover:text-gold transition">Videos</a></li>
+                        <li><a href="challenge/index.html" class="hover:text-gold transition">Cooking Challenge</a></li>
+                        <li><a href="faq.html" class="hover:text-gold transition">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about/index.html" class="hover:text-gold transition">About</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition">Contact</a></li>
+                        <li><a href="press.html" class="hover:text-gold transition">Press</a></li>
+                        <li><a href="about/shop.html" class="hover:text-gold transition">Shop</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+                <p class="mb-4 md:mb-0">© 2023 Naturally Gluten-Free. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="privacy-policy.html" class="hover:text-gold transition">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-gold transition">Terms</a>
+                    <a href="accessibility.html" class="hover:text-gold transition">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+
+</html>
+
+
+<<<<<<<<< START_TITLE recipes/index.html>>>>>>>>> END_TITLE
+    html
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gluten-Free Recipes | Naturally Gluten-Free</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            beige: '#f9f6f1',
+                            charcoal: '#333333',
+                            terracotta: '#a0522d',
+                            sage: '#c3d9c4',
+                            gold: '#d4af37',
+                        }
+                    }
+                }
+            }
+        </script>
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+        <script src="https://unpkg.com/feather-icons"></script>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+
+            body {
+                font-family: 'Source Sans 3', sans-serif;
+            }
+
+            h1,
+            h2,
+            h3,
+            h4 {
+                font-family: 'Playfair Display', serif;
+            }
+
+            .recipe-card:hover .recipe-image {
+                transform: scale(1.03);
+            }
+
+            .category-nav a.active {
+                color: #a0522d;
+                border-bottom: 2px solid #a0522d;
+            }
+        </style>
+    </head>
+
+    <body class="bg-white text-charcoal">
+        <!-- Header Component -->
+        <header class="sticky top-0 z-50 bg-white shadow-sm">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center space-x-2">
+                        <img src="http://static.photos/food/200x200/42" alt="Logo" class="h-12 w-12 rounded-full">
+                        <h1 class="text-2xl font-bold">Naturally Gluten-Free</h1>
+                    </div>
+                    <nav class="hidden md:flex space-x-8">
+                        <a href="../index.html" class="hover:text-terracotta transition">Home</a>
+                        <a href="index.html" class="text-terracotta font-medium">Recipes</a>
+                        <a href="../cookbook/index.html" class="hover:text-terracotta transition">Cookbook</a>
+                        <a href="../videos/index.html" class="hover:text-terracotta transition">Videos</a>
+                        <a href="../about/index.html" class="hover:text-terracotta transition">About</a>
+                    </nav>
+                    <div class="flex items-center space-x-4">
+                        <button class="md:hidden">
+                            <i data-feather="menu"></i>
+                        </button>
+                        <button class="hidden md:block">
+                            <i data-feather="search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Recipe Hero -->
+        <section class="bg-beige py-16">
+            <div class="container mx-auto px-4">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6" data-aos="fade-up">Gluten-Free Recipes</h1>
+                    <p class="text-xl mb-8" data-aos="fade-up" data-aos-delay="100">Discover delicious recipes that are
+                        naturally free from gluten, full of flavor, and easy to make.</p>
+                    <div class="relative max-w-md mx-auto" data-aos="fade-up" data-aos-delay="200">
+                        <input type="text" placeholder="Search recipes..."
+                            class="w-full px-6 py-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        <button class="absolute right-3 top-3 text-terracotta">
+                            <i data-feather="search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Navigation -->
+        <section class="sticky top-16 z-40 bg-white shadow-sm">
+            <div class="container mx-auto px-4 overflow-x-auto">
+                <div class="flex space-x-8 py-4">
+                    <a href="index.html" class="whitespace-nowrap pb-2 font-medium active">All Recipes</a>
+                    <a href="breakfast.html"
+                        class="whitespace-nowrap pb-2 hover:text-terracotta transition">Breakfast</a>
+                    <a href="main-course.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Main
+                        Courses</a>
+                    <a href="desserts.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Desserts</a>
+                    <a href="bread.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Breads</a>
+                    <a href="salads.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Salads</a>
+                    <a href="soups.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Soups</a>
+                    <a href="side-dishes.html" class="whitespace-nowrap pb-2 hover:text-terracotta transition">Side
+                        Dishes</a>
+                    <a href="appetizers.html"
+                        class="whitespace-nowrap pb-2 hover:text-terracotta transition">Appetizers</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recipe Grid -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex justify-between items-center mb-12">
+                    <h2 class="text-3xl font-bold">All Recipes</h2>
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm">Sort by:</span>
+                        <select
+                            class="border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-terracotta">
+                            <option>Most Popular</option>
+                            <option>Newest</option>
+                            <option>Prep Time</option>
+                            <option>Alphabetical</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Recipe Card 1 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/1" alt="Gluten-Free Pad Thai"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Gluten-Free Pad Thai</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">30 min</span>
+                            </div>
+                            <p class="text-sm mb-4">Authentic Thai flavors with rice noodles and fresh vegetables.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Dinner</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Asian</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Card 2 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up" data-aos-delay="100">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/2" alt="Gluten-Free Tacos"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Gluten-Free Tacos</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">25 min</span>
+                            </div>
+                            <p class="text-sm mb-4">With homemade corn tortillas and fresh toppings.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Mexican</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Quick</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Card 3 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/3" alt="Chocolate Avocado Mousse"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Chocolate Avocado Mousse</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">15 min</span>
+                            </div>
+                            <p class="text-sm mb-4">Rich, creamy and dairy-free dessert with healthy fats.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Dessert</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Healthy</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Card 4 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/4" alt="Quinoa Breakfast Bowl"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Quinoa Breakfast Bowl</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">20 min</span>
+                            </div>
+                            <p class="text-sm mb-4">Protein-packed start to your day with fresh fruits.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Breakfast</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Healthy</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Card 5 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up" data-aos-delay="100">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/5" alt="Cauliflower Pizza Crust"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Cauliflower Pizza Crust</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">45 min</span>
+                            </div>
+                            <p class="text-sm mb-4">Crispy crust alternative with all your favorite toppings.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Dinner</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Italian</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Card 6 -->
+                    <div class="recipe-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <div class="overflow-hidden">
+                            <img src="http://static.photos/food/640x360/6" alt="Banana Almond Butter Smoothie"
+                                class="recipe-image w-full h-64 object-cover transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Banana Almond Butter Smoothie</h3>
+                                <span class="bg-sage text-xs px-2 py-1 rounded">5 min</span>
+                            </div>
+                            <p class="text-sm mb-4">Creamy, nutritious and perfect for on-the-go mornings.</p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Breakfast</span>
+                                    <span class="text-xs bg-beige px-2 py-1 rounded">Quick</span>
+                                </div>
+                                <a href="#" class="text-terracotta text-sm font-medium">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center mt-12">
+                    <button class="bg-terracotta text-white px-6 py-3 rounded-full hover:bg-opacity-90 transition">Load
+                        More Recipes</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="py-16 bg-terracotta text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-4" data-aos="zoom-in">Get Weekly Recipes</h2>
+                <p class="max-w-2xl mx-auto mb-8" data-aos="zoom-in">Join our community and receive new gluten-free
+                    recipes every week, plus exclusive content for subscribers.</p>
+                <form class="max-w-md mx-auto flex" data-aos="zoom-in">
+                    <input type="email" placeholder="Your email address"
+                        class="flex-grow px-4 py-3 rounded-l-full focus:outline-none text-charcoal">
+                    <button type="submit"
+                        class="bg-gold text-charcoal px-6 py-3 rounded-r-full font-medium hover:bg-opacity-90 transition">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer Component -->
+        <footer class="bg-charcoal text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Naturally Gluten-Free</h3>
+                        <p class="mb-4">Delicious recipes that are naturally free from gluten.</p>
+                        <div class="flex space-x-4">
+                            <a href="#"><i data-feather="instagram"></i></a>
+                            <a href="#"><i data-feather="facebook"></i></a>
+                            <a href="#"><i data-feather="pinterest"></i></a>
+                            <a href="#"><i data-feather="youtube"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Recipes</h4>
+                        <ul class="space-y-2">
+                            <li><a href="breakfast.html" class="hover:text-gold transition">Breakfast</a></li>
+                            <li><a href="main-course.html" class="hover:text-gold transition">Main Courses</a></li>
+                            <li><a href="desserts.html" class="hover:text-gold transition">Desserts</a></li>
+                            <li><a href="bread.html" class="hover:text-gold transition">Breads</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Resources</h4>
+                        <ul class="space-y-2">
+                            <li><a href="../cookbook/index.html" class="hover:text-gold transition">Cookbook</a></li>
+                            <li><a href="../videos/index.html" class="hover:text-gold transition">Videos</a></li>
+                            <li><a href="../challenge/index.html" class="hover:text-gold transition">Cooking
+                                    Challenge</a></li>
+                            <li><a href="../faq.html" class="hover:text-gold transition">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="../about/index.html" class="hover:text-gold transition">About</a></li>
+                            <li><a href="../contact.html" class="hover:text-gold transition">Contact</a></li>
+                            <li><a href="../press.html" class="hover:text-gold transition">Press</a></li>
+                            <li><a href="../about/shop.html" class="hover:text-gold transition">Shop</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+                    <p class="mb-4 md:mb-0">© 2023 Naturally Gluten-Free. All rights reserved.</p>
+                    <div class="flex space-x-6">
+                        <a href="../privacy-policy.html" class="hover:text-gold transition">Privacy Policy</a>
+                        <a href="../terms.html" class="hover:text-gold transition">Terms</a>
+                        <a href="../accessibility.html" class="hover:text-gold transition">Accessibility</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+            feather.replace();
+        </script>
+    </body>
+
+    </html>
+
+
+    <<<<<<<<< START_TITLE about/index.html>>>>>>>>> END_TITLE
+        html
+        <!DOCTYPE html>
+        <html lang="en">
+
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>About | Naturally Gluten-Free</title>
+            <script src="https://cdn.tailwindcss.com"></script>
+            <script>
+                tailwind.config = {
+                    theme: {
+                        extend: {
+                            colors: {
+                                beige: '#f9f6f1',
+                                charcoal: '#333333',
+                                terracotta: '#a0522d',
+                                sage: '#c3d9c4',
+                                gold: '#d4af37',
+                            }
+                        }
+                    }
+                }
+            </script>
+            <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+            <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+            <script src="https://unpkg.com/feather-icons"></script>
+            <style>
+                @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+
+                body {
+                    font-family: 'Source Sans 3', sans-serif;
+                }
+
+                h1,
+                h2,
+                h3,
+                h4 {
+                    font-family: 'Playfair Display', serif;
+                }
+
+                .timeline-item:not(:last-child):after {
+                    content: '';
+                    position: absolute;
+                    left: 16px;
+                    top: 32px;
+                    height: calc(100% - 32px);
+                    width: 2px;
+                    background-color: #c3d9c4;
+                }
+            </style>
+        </head>
+
+        <body class="bg-white text-charcoal">
+            <!-- Header Component -->
+            <header class="sticky top-0 z-50 bg-white shadow-sm">
+                <div class="container mx-auto px-4 py-4">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center space-x-2">
+                            <img src="http://static.photos/food/200x200/42" alt="Logo" class="h-12 w-12 rounded-full">
+                            <h1 class="text-2xl font-bold">Naturally Gluten-Free</h1>
+                        </div>
+                        <nav class="hidden md:flex space-x-8">
+                            <a href="../index.html" class="hover:text-terracotta transition">Home</a>
+                            <a href="../recipes/index.html" class="hover:text-terracotta transition">Recipes</a>
+                            <a href="../cookbook/index.html" class="hover:text-terracotta transition">Cookbook</a>
+                            <a href="../videos/index.html" class="hover:text-terracotta transition">Videos</a>
+                            <a href="index.html" class="text-terracotta font-medium">About</a>
+                        </nav>
+                        <div class="flex items-center space-x-4">
+                            <button class="md:hidden">
+                                <i data-feather="menu"></i>
+                            </button>
+                            <button class="hidden md:block">
+                                <i data-feather="search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- About Hero -->
+            <section class="bg-beige py-20">
+                <div class="container mx-auto px-4 text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6" data-aos="fade-up">Our Story</h1>
+                    <p class="text-xl max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Discover the journey
+                        behind Naturally Gluten-Free and our mission to make gluten-free eating delicious and
+                        accessible.</p>
+                </div>
+            </section>
+
+            <!-- Founder Story -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                            <img src="http://static.photos/people/640x360/42" alt="Sarah Founder"
+                                class="rounded-lg shadow-xl w-full">
+                        </div>
+                        <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                            <h2 class="text-3xl font-bold mb-6">Hi, I'm Sarah</h2>
+                            <p class="mb-4">After being diagnosed with celiac disease in 2015, I was overwhelmed by the
+                                challenges of finding truly delicious gluten-free food. Most options were either
+                                disappointing imitations of gluten-containing foods or required complicated
+                                substitutions.</p>
+                            <p class="mb-6">That's when I decided to focus on recipes that are <span
+                                    class="font-medium">naturally gluten-free</span> - dishes from global cuisines that
+                                traditionally don't rely on wheat, like authentic Mexican corn tortillas, Thai rice
+                                noodle dishes, and Italian risottos.</p>
+                            <div class="flex space-x-4">
+                                <a href="subscribe.html"
+                                    class="bg-terracotta text-white px-6 py-3 rounded-full hover:bg-opacity-90 transition inline-block">Join
+                                    Our Community</a>
+                                <a href="../contact.html"
+                                    class="border border-terracotta text-terracotta px-6 py-3 rounded-full hover:bg-terracotta hover:text-white transition inline-block">Contact
+                                    Me</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Mission -->
+            <section class="py-16 bg-beige">
+                <div class="container mx-auto px-4">
+                    <div class="text-center max-w-3xl mx-auto mb-12">
+                        <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Our Mission</h2>
+                        <p class="text-lg" data-aos="fade-up" data-aos-delay="100">To empower people to enjoy delicious,
+                            naturally gluten-free meals without compromise or complicated substitutions.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="bg-white p-8 rounded-lg shadow-sm text-center" data-aos="fade-up">
+                            <div
+                                class="bg-sage bg-opacity-30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i data-feather="heart" class="text-terracotta"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Authentic Flavors</h3>
+                            <p>We focus on recipes that are inherently gluten-free, celebrating their natural flavors
+                                rather than trying to replicate gluten-containing dishes.</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-lg shadow-sm text-center" data-aos="fade-up"
+                            data-aos-delay="100">
+                            <div
+                                class="bg-sage bg-opacity-30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i data-feather="globe" class="text-terracotta"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Global Inspiration</h3>
+                            <p>Our recipes draw from diverse cuisines around the world that traditionally use
+                                gluten-free ingredients like rice, corn, and quinoa.</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-lg shadow-sm text-center" data-aos="fade-up"
+                            data-aos-delay="200">
+                            <div
+                                class="bg-sage bg-opacity-30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i data-feather="users" class="text-terracotta"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Inclusive Community</h3>
+                            <p>We're building a supportive community for anyone who chooses or needs to eat gluten-free,
+                                whether for health reasons or personal preference.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">Our Journey</h2>
+                    <div class="max-w-3xl mx-auto">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item relative pl-12 mb-12" data-aos="fade-right">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 rounded-full bg-terracotta flex items-center justify-center">
+                                <span class="text-white text-sm font-bold">2015</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Diagnosis & Inspiration</h3>
+                            <p>After being diagnosed with celiac disease, Sarah began experimenting with naturally
+                                gluten-free recipes from global cuisines.</p>
+                        </div>
+
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item relative pl-12 mb-12" data-aos="fade-right" data-aos-delay="100">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 rounded-full bg-terracotta flex items-center justify-center">
+                                <span class="text-white text-sm font-bold">2017</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Blog Launch</h3>
+                            <p>Naturally Gluten-Free was born as a personal blog sharing Sarah's favorite recipes and
+                                discoveries with friends and family.</p>
+                        </div>
+
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item relative pl-12 mb-12" data-aos="fade-right" data-aos-delay="200">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 rounded-full bg-terracotta flex items-center justify-center">
+                                <span class="text-white text-sm font-bold">2019</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">First Cookbook</h3>
+                            <p>Published "Naturally Gluten-Free: Global Flavors Without Compromise," which became a
+                                bestseller in the gluten-free category.</p>
+                        </div>
+
+                        <!-- Timeline Item 4 -->
+                        <div class="timeline-item relative pl-12" data-aos="fade-right" data-aos-delay="300">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 rounded-full bg-terracotta flex items-center justify-center">
+                                <span class="text-white text-sm font-bold">2023</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Growing Community</h3>
+                            <p>Now reaching over 500,000 monthly readers with an engaged community sharing recipes and
+                                support.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team -->
+            <section class="py-16 bg-beige">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">Meet The Team</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Team Member 1 -->
+                        <div class="bg-white p-6 rounded-lg shadow-sm text-center" data-aos="zoom-in">
+                            <img src="http://static.photos/people/320x240/1" alt="Sarah Founder"
+                                class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                            <h3 class="text-xl font-bold mb-2">Sarah Johnson</h3>
+                            <p class="text-terracotta mb-4">Founder & Recipe Developer</p>
+                            <p class="text-sm">Celiac advocate and gluten-free cooking expert with a passion for global
+                                flavors.</p>
+                        </div>
+
+                        <!-- Team Member 2 -->
+                        <div class="bg-white p-6 rounded-lg shadow-sm text-center" data-aos="zoom-in"
+                            data-aos-delay="100">
+                            <img src="http://static.photos/people/320x240/2" alt="Michael Photographer"
+                                class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                            <h3 class="text-xl font-bold mb-2">Michael Chen</h3>
+                            <p class="text-terracotta mb-4">Food Photographer</p>
+                            <p class="text-sm">Makes our recipes look as delicious as they taste with his stunning
+                                photography.</p>
+                        </div>
+
+                        <!-- Team Member 3 -->
+                        <div class="bg-white p-6 rounded-lg shadow-sm text-center" data-aos="zoom-in"
+                            data-aos-delay="200">
+                            <img src="http://static.photos/people/320x240/3" alt="Emma Editor"
+                                class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                            <h3 class="text-xl font-bold mb-2">Emma Rodriguez</h3>
+                            <p class="text-terracotta mb-4">Editor & Nutritionist</p>
+                            <p class="text-sm">Ensures our recipes are not only delicious but also nutritionally
+                                balanced.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="py-16 bg-terracotta text-white">
+                <div class="container mx-auto px-4 text-center">
+                    <h2 class="text-3xl font-bold mb-4" data-aos="zoom-in">Ready to Explore More?</h2>
+                    <p class="max-w-2xl mx-auto mb-8" data-aos="zoom-in">Join our community of gluten-free food lovers
+                        and discover new recipes every week.</p>
+                    <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="../recipes/index.html"
+                            class="bg-white text-terracotta px-6 py-3 rounded-full hover:bg-opacity-90 transition inline-block">Browse
+                            Recipes</a>
+                        <a href="subscribe.html"
+                            class="bg-gold text-charcoal px-6 py-3 rounded-full hover:bg-opacity-90 transition inline-block">Subscribe</a>
+                        <a href="shop.html"
+                            class="border border-white text-white px-6 py-3 rounded-full hover:bg-white hover:text-terracotta transition inline-block">Visit
+                            Shop</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer Component -->
+            <footer class="bg-charcoal text-white py-12">
+                <div class="container mx-auto px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                        <div>
+                            <h3 class="text-xl font-bold mb-4">Naturally Gluten-Free</h3>
+                            <p class="mb-4">Delicious recipes that are naturally free from gluten.</p>
+                            <div class="flex space-x-4">
+                                <a href="#"><i data-feather="instagram"></i></a>
+                                <a href="#"><i data-feather="facebook"></i></a>
+                                <a href="#"><i data-feather="pinterest"></i></a>
+                                <a href="#"><i data-feather="youtube"></i></a>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">Recipes</h4>
+                            <ul class="space-y-2">
+                                <li><a href="../recipes/breakfast.html" class="hover:text-gold transition">Breakfast</a>
+                                </li>
+                                <li><a href="../recipes/main-course.html" class="hover:text-gold transition">Main
+                                        Courses</a></li>
+                                <li><a href="../recipes/desserts.html" class="hover:text-gold transition">Desserts</a>
+                                </li>
+                                <li><a href="../recipes/bread.html" class="hover:text-gold transition">Breads</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">Resources</h4>
+                            <ul class="space-y-2">
+                                <li><a href="../cookbook/index.html" class="hover:text-gold transition">Cookbook</a>
+                                </li>
+                                <li><a href="../videos/index.html" class="hover:text-gold transition">Videos</a></li>
+                                <li><a href="../challenge/index.html" class="hover:text-gold transition">Cooking
+                                        Challenge</a></li>
+                                <li><a href="../faq.html" class="hover:text-gold transition">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">Company</h4>
+                            <ul class="space-y-2">
+                                <li><a href="index.html" class="hover:text-gold transition">About</a></li>
+                                <li><a href="../contact.html" class="hover:text-gold transition">Contact</a></li>
+                                <li><a href="../press.html" class="hover:text-gold transition">Press</a></li>
+                                <li><a href="shop.html" class="hover:text-gold transition">Shop</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+                        <p class="mb-4 md:mb-0">© 2023 Naturally Gluten-Free. All rights reserved.</p>
+                        <div class="flex space-x-6">
+                            <a href="../privacy-policy.html" class="hover:text-gold transition">Privacy Policy</a>
+                            <a href="../terms.html" class="hover:text-gold transition">Terms</a>
+                            <a href="../accessibility.html" class="hover:text-gold transition">Accessibility</a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <script>
+                AOS.init({
+                    duration: 800,
+                    once: true
+                });
+                feather.replace();
+            </script>
+        </body>
+
+        </html>
+
+
+       

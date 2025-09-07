@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakfast | Artisan Eats</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        white: '#ffffff',
+                        beige: '#f9f6f1',
+                        charcoal: '#333333',
+                        terracotta: '#a0522d',
+                        sage: '#c3d9c4',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link:hover {
+            color: #a0522d;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #a0522d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a4526;
+        }
+
+        .menu-category {
+            border-bottom: 2px solid #d4af37;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-charcoal font-sans">
+    <!-- Navigation -->
+    <nav class="bg-beige py-4 px-6 shadow-sm">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-terracotta">Artisan Eats</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="breakfast.html" class="nav-link font-medium text-terracotta">Breakfast</a>
+                <a href="condiments.html" class="nav-link font-medium">Condiments</a>
+                <a href="copycat.html" class="nav-link font-medium">Copycat Recipes</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-charcoal text-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-32 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6">Breakfast Menu</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Start your day with our handcrafted breakfast
+                creations made from locally-sourced ingredients.</p>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-beige to-transparent"></div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="py-16 bg-beige">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-serif font-bold mb-4">Morning Delights</h2>
+                <p class="text-lg max-w-2xl mx-auto">Available daily from 7am to 11:30am. All dishes can be made
+                    gluten-free upon request.</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Breakfast Classics -->
+                <div data-aos="fade-up">
+                    <h3 class="text-2xl font-serif font-bold mb-6 pb-2 menu-category">Breakfast Classics</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Farmhouse Breakfast</h4>
+                                    <p class="text-sage">Two eggs any style, artisanal toast, house potatoes, and choice
+                                        of bacon or sausage</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$14</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Avocado Toast Trio</h4>
+                                    <p class="text-sage">Sourdough toast with smashed avocado, cherry tomatoes,
+                                        microgreens, and poached eggs</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$12</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Buttermilk Pancakes</h4>
+                                    <p class="text-sage">Stack of three with maple syrup, whipped butter, and seasonal
+                                        fruit compote</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Signature Dishes -->
+                <div data-aos="fade-up">
+                    <h3 class="text-2xl font-serif font-bold mb-6 pb-2 menu-category">Signature Dishes</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Shakshuka</h4>
+                                    <p class="text-sage">North African style eggs poached in spiced tomato sauce with
+                                        feta and crusty bread</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$15</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Breakfast Poutine</h4>
+                                    <p class="text-sage">House potatoes topped with cheese curds, sausage gravy, and a
+                                        sunny-side-up egg</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$16</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Croissant French Toast</h4>
+                                    <p class="text-sage">Buttery croissant soaked in vanilla custard, served with berry
+                                        compote and maple syrup</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$14</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthy Options -->
+                <div data-aos="fade-up">
+                    <h3 class="text-2xl font-serif font-bold mb-6 pb-2 menu-category">Healthy Options</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Acai Bowl</h4>
+                                    <p class="text-sage">Blended acai with granola, banana, blueberries, coconut flakes,
+                                        and honey drizzle</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$12</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Quinoa Breakfast Bowl</h4>
+                                    <p class="text-sage">Warm quinoa with almond milk, fresh fruit, nuts, seeds, and a
+                                        touch of cinnamon</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$13</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-lg">Green Smoothie Bowl</h4>
+                                    <p class="text-sage">Kale, spinach, banana, almond butter, and almond milk topped
+                                        with superfood toppings</p>
+                                </div>
+                                <span class="font-serif text-xl text-terracotta">$11</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverages Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-bold mb-12 text-center">Beverages</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-serif font-bold mb-6 pb-2 menu-category">Hot Drinks</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span>Artisan Coffee</span>
+                            <span class="font-serif text-terracotta">$4</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Specialty Latte (vanilla, caramel, hazelnut)</span>
+                            <span class="font-serif text-terracotta">$5</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Hot Chocolate</span>
+                            <span class="font-serif text-terracotta">$4.50</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Assorted Teas</span>
+                            <span class="font-serif text-terracotta">$3.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-serif font-bold mb-6 pb-2 menu-category">Cold Drinks</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span>Iced Coffee</span>
+                            <span class="font-serif text-terracotta">$4.50</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Fresh Squeezed Orange Juice</span>
+                            <span class="font-serif text-terracotta">$5</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>House-made Lemonade</span>
+                            <span class="font-serif text-terracotta">$4</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Kombucha (seasonal flavors)</span>
+                            <span class="font-serif text-terracotta">$5.50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-serif font-bold mb-4 text-gold">Artisan Eats</h3>
+                <p class="mb-4">Crafting exceptional food experiences since 2010.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-gold"><i data-feather="instagram"></i></a>
+                    <a href="#" class="hover:text-gold"><i data-feather="facebook"></i></a>
+                    <a href="#" class="hover:text-gold"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Explore</h4>
+                <ul class="space-y-2">
+                    <li><a href="breakfast.html" class="hover:text-gold">Breakfast</a></li>
+                    <li><a href="condiments.html" class="hover:text-gold">Condiments</a></li>
+                    <li><a href="copycat.html" class="hover:text-gold">Copycat Recipes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Contact</h4>
+                <ul class="space-y-2">
+                    <li class="flex items-center"><i data-feather="mail" class="mr-2 w-4 h-4"></i> hello@artisaneats.com
+                    </li>
+                    <li class="flex items-center"><i data-feather="phone" class="mr-2 w-4 h-4"></i> (555) 123-4567</li>
+                    <li class="flex items-center"><i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 123 Food St,
+                        Culinary City</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Hours</h4>
+                <ul class="space-y-2">
+                    <li class="flex justify-between"><span>Mon-Fri</span> <span>7am - 3pm</span></li>
+                    <li class="flex justify-between"><span>Saturday</span> <span>8am - 4pm</span></li>
+                    <li class="flex justify-between"><span>Sunday</span> <span>8am - 2pm</span></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>AOS.init();</script>
+    <script>feather.replace();</script>
+</body>
+
+</html>

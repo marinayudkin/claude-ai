@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultimate Gluten-Free Ingredient Substitution Guide | GlutenFree Kitchen</title>
+  <link rel="stylesheet" href="/css/substitutions_page.css" />
+  <meta name="description" content="Complete gluten-free ingredient substitution guide with 50+ alternatives for flour, eggs, dairy & more. Perfect ratios & pro tips for successful GF baking." />
+  <meta name="keywords" content="gluten free flour substitutes, xanthan gum alternatives, egg replacers, dairy free baking, celiac safe ingredients" />
+  <link rel="canonical" href="https://glutenfreekitchen.com/ingredient-substitutions" />
+  
+  <!-- Open Graph tags -->
+  <meta property="og:title" content="Ultimate Gluten-Free Ingredient Substitution Guide | GlutenFree Kitchen" />
+  <meta property="og:description" content="Master gluten-free baking with our comprehensive substitution guide. Perfect ratios, pro tips, and 50+ ingredient swaps." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://glutenfreekitchen.com/ingredient-substitutions" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ultimate Gluten-Free Ingredient Substitution Guide" />
+  <meta name="twitter:description" content="Master gluten-free baking with perfect ratios and pro tips." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons from Lucide -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Gluten-Free Ingredient Substitutions",
+    "description": "Complete guide to substituting ingredients in gluten-free cooking and baking",
+    "image": "https://glutenfreekitchen.com/images/ingredient-substitutions-guide.jpg",
+    "totalTime": "PT5M",
+    "estimatedCost": "$0",
+    "supply": [
+      {"@type": "HowToSupply", "name": "Gluten-free flours"},
+      {"@type": "HowToSupply", "name": "Binding agents"},
+      {"@type": "HowToSupply", "name": "Egg substitutes"}
+    ],
+    "tool": [
+      {"@type": "HowToTool", "name": "Measuring cups"},
+      {"@type": "HowToTool", "name": "Kitchen scale"}
+    ],
+    "step": [
+      {
+        "@type": "HowToStep",
+        "text": "Choose appropriate flour blend based on recipe type",
+        "name": "Select Flour Blend"
+      },
+      {
+        "@type": "HowToStep", 
+        "text": "Add binding agent (xanthan gum or psyllium) at correct ratio",
+        "name": "Add Binder"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo">GlutenFree Kitchen</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="ingredient-substitutions.html" class="active">Substitutions</a></li>
+      </ul>
+      <div class="mobile-menu" onclick="toggleMobileMenu()" role="button" tabindex="0" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Breadcrumbs -->
+  <div class="breadcrumbs">
+    <div class="container">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <i data-lucide="chevron-right" size="16"></i>
+        <span>Ingredient Substitutions</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Ultimate Gluten-Free Substitution Guide</h1>
+        <p>Master the art of gluten-free cooking with our comprehensive ingredient swaps, perfect ratios, and expert tips. Never let missing ingredients stop your baking again.</p>
+        
+        <div class="quick-actions">
+          <button class="btn btn-primary" onclick="downloadPDF()">
+            <i data-lucide="download" size="18"></i>
+            Download PDF Guide
+          </button>
+          <button class="btn btn-outline" onclick="openCalculator()">
+            <i data-lucide="calculator" size="18"></i>
+            Substitution Calculator
+          </button>
+        </div>
+
+        <div class="search-container">
+          <i data-lucide="search" size="20" class="search-icon"></i>
+          <input type="text" class="search-input" placeholder="Search for an ingredient to substitute..." id="searchInput">
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All Substitutions</button>
+          <button class="filter-btn" data-filter="vegan">Vegan Only</button>
+          <button class="filter-btn" data-filter="nut-free">Nut-Free</button>
+          <button class="filter-btn" data-filter="baking">Baking</button>
+          <button class="filter-btn" data-filter="cooking">Cooking</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="content">
+    <div class="container grid">
+      <!-- Enhanced Sidebar -->
+      <aside class="sidebar" aria-label="Table of contents">
+        <h3>
+          <i data-lucide="list" size="20"></i>
+          Quick Navigation
+        </h3>
+        <ul class="toc">
+          <li><a href="#flours" data-section="flours">
+            <i data-lucide="wheat" size="16"></i>
+            Gluten-Free Flours
+          </a></li>
+          <li><a href="#binders" data-section="binders">
+            <i data-lucide="link" size="16"></i>
+            Binding Agents
+          </a></li>
+          <li><a href="#eggs" data-section="eggs">
+            <i data-lucide="egg" size="16"></i>
+            Egg Substitutes
+          </a></li>
+          <li><a href="#dairy" data-section="dairy">
+            <i data-lucide="milk" size="16"></i>
+            Dairy Alternatives
+          </a></li>
+          <li><a href="#sweeteners" data-section="sweeteners">
+            <i data-lucide="candy" size="16"></i>
+            Natural Sweeteners
+          </a></li>
+          <li><a href="#calculator" data-section="calculator">
+            <i data-lucide="calculator" size="16"></i>
+            Quick Calculator
+          </a></li>
+          <li><a href="#faq" data-section="faq">
+            <i data-lucide="help-circle" size="16"></i>
+            Common Questions
+          </a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Flour Section -->
+        <section id="flours" class="section" data-category="baking">
+          <h2>
+            <div class="section-icon">
+              <i data-lucide="wheat" size="24"></i>
+            </div>
+            Gluten-Free Flour Mastery
+          </h2>
+          <p>The foundation of successful gluten-free baking lies in understanding flour properties. Each flour brings unique characteristics—combine them strategically for the best results.</p>
+
+          <div class="callout">
+            <i data-lucide="lightbulb" size="20" class="callout-icon"></i>
+            <div class="callout-content">
+              <h4>Pro Tip: The Perfect Blend Formula</h4>
+              <p>Start with 60-70% starch-based flours (white rice, tapioca) + 30-40% protein-rich flours (brown rice, sorghum) + binding agent. This creates a versatile base for most recipes.</p>
+            </div>
+          </div>
+
+          <div class="table-container">
+            <div class="table-header">
+              <h4>Gluten-Free Flour Comparison</h4>
+              <div class="table-actions">
+                <button class="table-btn" onclick="exportTable('flours')">
+                  <i data-lucide="download" size="14"></i>
+                  Export
+                </button>
+              </div>
+            </div>
+            
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Flour Type</th>
+                    <th>Best For</th>
+                    <th>Flavor Profile</th>
+                    <th>Special Notes</th>
+                    <th>Tags</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-tags="neutral,versatile,baking">
+                    <td><strong>White Rice Flour</strong></td>
+                    <td>All-purpose blends, cakes, cookies</td>
+                    <td>Neutral, light texture</td>
+                    <td>Foundation flour—blend with others for best results</td>
+                    <td>
+                      <span class="badge">Versatile</span>
+                      <span class="badge badge-info">Mild Taste</span>
+                    </td>
+                  </tr>
+                  <tr data-tags="nutty,hearty,baking">
+                    <td><strong>Brown Rice Flour</strong></td>
+                    <td>Muffins, hearty breads</td>
+                    <td>Nutty, slightly dense</td>
+                    <td>Add extra fat/liquid to prevent dryness</td>
+                    <td>
+                      <span class="badge badge-warning">Nutty</span>
+                      <span class="badge">Nutritious</span>
+                    </td>
+                  </tr>
+                  <tr data-tags="oat,soft,vegan,nut-free,baking">
+                    <td><strong>Oat Flour</strong> <span class="badge badge-success">GF-Certified</span></td>
+                    <td>Pancakes, quick breads</td>
+                    <td>Naturally sweet, tender</td>
+                    <td>Absorbs more liquid—increase by 1-2 tbsp per cup</td>
+                    <td>
+                      <span class="badge badge-info">Sweet</span>
+                      <span class="badge">Tender</span>
+                    </td>
+                  </tr>
+                  <tr data-tags="wheat-like,mild,baking">
+                    <td><strong>Sorghum Flour</strong></td>
+                    <td>Breads, pizza dough</td>
+                    <td>Mild, wheat-like</td>
+                    <td>Excellent structure when combined with tapioca</td>
+                    <td>
+                      <span class="badge">Structured</span>
+                      <span class="badge badge-info">Mild</span>
+                    </td>
+                  </tr>
+                  <tr data-tags="rich,moist,keto">
+                    <td><strong>Almond Flour</strong></td>
+                    <td>Cookies, macarons, keto baking</td>
+                    <td>Rich, buttery, moist</td>
+                    <td>Not a direct grain flour substitute—use almond flour recipes</td>
+                    <td>
+                      <span class="badge badge-warning">Rich</span>
+                      <span class="badge">Keto-Friendly</span>
+                    </td>
+                  </tr>
+                  <tr data-tags="absorbent,coconut">
+                    <td><strong>Coconut Flour</strong></td>
+                    <td>Specialty recipes, paleo baking</td>
+                    <td>Subtle coconut, very absorbent</td>
+                    <td>Use 1/4 amount of wheat flour + increase eggs/liquid significantly</td>
+                    <td>
+                      <span class="badge badge-warning">High Absorption</span>
+                      <span class="badge">Paleo</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Mobile Cards -->
+            <div class="mobile-cards">
+              <div class="ingredient-card">
+                <div class="card-header">
+                  <div class="card-title">White Rice Flour</div>
+                  <span class="badge">Versatile</span>
+                </div>
+                <div class="card-content">
+                  <div class="card-row">
+                    <span class="card-label">Best For:</span>
+                    <span class="card-value">All-purpose blends, cakes, cookies</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Flavor:</span>
+                    <span class="card-value">Neutral, light texture</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Notes:</span>
+                    <span class="card-value">Foundation flour—blend with others for best results</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ingredient-card">
+                <div class="card-header">
+                  <div class="card-title">Brown Rice Flour</div>
+                  <span class="badge badge-warning">Nutty</span>
+                </div>
+                <div class="card-content">
+                  <div class="card-row">
+                    <span class="card-label">Best For:</span>
+                    <span class="card-value">Muffins, hearty breads</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Flavor:</span>
+                    <span class="card-value">Nutty, slightly dense</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Notes:</span>
+                    <span class="card-value">Add extra fat/liquid to prevent dryness</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ingredient-card">
+                <div class="card-header">
+                  <div class="card-title">Oat Flour <span class="badge badge-success">GF-Certified</span></div>
+                  <span class="badge badge-info">Sweet</span>
+                </div>
+                <div class="card-content">
+                  <div class="card-row">
+                    <span class="card-label">Best For:</span>
+                    <span class="card-value">Pancakes, quick breads</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Flavor:</span>
+                    <span class="card-value">Naturally sweet, tender</span>
+                  </div>
+                  <div class="card-row">
+                    <span class="card-label">Notes:</span>
+                    <span class="card-value">Absorbs more liquid—increase by 1-2 tbsp per cup</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Binders Section -->
+        <section id="binders" class="section" data-category="baking">
+          <h2>
+            <div class="section-icon">
+              <i data-lucide="link" size="24"></i>
+            </div>
+            Essential Binding Agents
+          </h2>
+          <p>Binders are the secret to gluten-free success. They provide the structure and elasticity that gluten normally gives, preventing crumbly, falling-apart results.</p>
+
+          <div class="table-container">
+            <div class="table-header">
+              <h4>Binding Agents Comparison</h4>
+            </div>
+            
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Binder</th>
+                    <th>Amount per Cup Flour</th>
+                    <th>Best Applications</th>
+                    <th>Key Benefits</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-tags="xanthan,versatile,baking">
+                    <td><strong>Xanthan Gum</strong></td>
+                    <td>1/4-1/2 tsp</td>
+                    <td>Cookies, cakes, quick breads</td>
+                    <td>Easy to use, shelf-stable, works in small amounts</td>
+                  </tr>
+                  <tr data-tags="psyllium,bread,flexible,vegan">
+                    <td><strong>Psyllium Husk Powder</strong></td>
+                    <td>1-2 tsp</td>
+                    <td>Yeasted breads, tortillas, pizza dough</td>
+                    <td>Creates flexible, sliceable texture</td>
+                  </tr>
+                  <tr data-tags="chia,flax,vegan,nutty">
+                    <td><strong>Ground Chia/Flax</strong></td>
+                    <td>1 tbsp + 3 tbsp water</td>
+                    <td>Muffins, hearty baked goods</td>
+                    <td>Adds omega-3s and fiber, natural binding</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Egg Substitutes -->
+        <section id="eggs" class="section" data-category="vegan,baking">
+          <h2>
+            <div class="section-icon">
+              <i data-lucide="egg" size="24"></i>
+            </div>
+            Perfect Egg Substitutes
+          </h2>
+          <p>Choose your egg substitute based on the egg's role in the recipe: binding, moisture, or leavening. Different substitutes excel at different jobs.</p>
+
+          <div class="table-container">
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Substitute</th>
+                    <th>Conversion (= 1 egg)</th>
+                    <th>Primary Function</th>
+                    <th>Best Used In</th>
+                    <th>Flavor Impact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-tags="flax,vegan,binding,nutty">
+                    <td><strong>Flax Egg</strong></td>
+                    <td>1 tbsp ground flax + 3 tbsp water</td>
+                    <td>Binding</td>
+                    <td>Muffins, cookies, brownies</td>
+                    <td>Slightly nutty</td>
+                  </tr>
+                  <tr data-tags="chia,vegan,binding,neutral">
+                    <td><strong>Chia Egg</strong></td>
+                    <td>1 tbsp ground chia + 3 tbsp water</td>
+                    <td>Binding + Moisture</td>
+                    <td>Quick breads, pancakes</td>
+                    <td>Nearly neutral</td>
+                  </tr>
+                  <tr data-tags="applesauce,vegan,moist,sweet">
+                    <td><strong>Applesauce</strong></td>
+                    <td>1/4 cup</td>
+                    <td>Moisture</td>
+                    <td>Cakes, muffins</td>
+                    <td>Subtle sweetness</td>
+                  </tr>
+                  <tr data-tags="banana,vegan,moist,sweet">
+                    <td><strong>Mashed Banana</strong></td>
+                    <td>1/4 cup</td>
+                    <td>Moisture + Binding</td>
+                    <td>Pancakes, quick breads</td>
+                    <td>Banana flavor</td>
+                  </tr>
+                  <tr data-tags="aquafaba,vegan,whipping,neutral">
+                    <td><strong>Aquafaba</strong></td>
+                    <td>3 tbsp chickpea liquid</td>
+                    <td>Lift + Foam</td>
+                    <td>Meringues, light cakes, macarons</td>
+                    <td>Completely neutral</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="callout">
+            <i data-lucide="info" size="20" class="callout-icon"></i>
+            <div class="callout-content">
+              <h4>Aquafaba Pro Tip</h4>
+              <p>Save the liquid from canned chickpeas—it whips up just like egg whites! Perfect for vegan meringues and fluffy cakes. Whip for 10-15 minutes for best peaks.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dairy Alternatives -->
+        <section id="dairy" class="section" data-category="vegan,dairy-free">
+          <h2>
+            <div class="section-icon">
+              <i data-lucide="milk" size="24"></i>
+            </div>
+            Dairy-Free Swaps
+          </h2>
+          <p>Modern dairy alternatives can match traditional dairy in both flavor and function. Here's how to substitute without sacrificing taste or texture.</p>
+
+          <div class="table-container">
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Traditional Dairy</th>
+                    <th>Best Substitute</th>
+                    <th>Conversion Ratio</th>
+                    <th>Flavor Notes</th>
+                    <th>Special Considerations</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-tags="milk,oat,creamy">
+                    <td><strong>Whole Milk</strong></td>
+                    <td>Oat milk, cashew milk</td>
+                    <td>1:1</td>
+                    <td>Creamy, neutral</td>
+                    <td>Oat milk froths best for coffee</td>
+                  </tr>
+                  <tr data-tags="butter,coconut,rich">
+                    <td><strong>Butter</strong></td>
+                    <td>Vegan butter, coconut oil</td>
+                    <td>1:1 (solid form)</td>
+                    <td>Rich, buttery</td>
+                    <td>Use solid coconut oil for baking</td>
+                  </tr>
+                  <tr data-tags="cream,coconut,thick">
+                    <td><strong>Heavy Cream</strong></td>
+                    <td>Coconut cream (canned)</td>
+                    <td>1:1</td>
+                    <td>Rich, slightly coconut</td>
+                    <td>Chill can overnight, use thick part only</td>
+                  </tr>
+                  <tr data-tags="yogurt,coconut,tangy">
+                    <td><strong>Greek Yogurt</strong></td>
+                    <td>Coconut yogurt, cashew yogurt</td>
+                    <td>1:1</td>
+                    <td>Tangy, creamy</td>
+                    <td>Choose unsweetened for savory recipes</td>
+                  </tr>
+                  <tr data-tags="cheese,nutritional-yeast,umami">
+                    <td><strong>Parmesan Cheese</strong></td>
+                    <td>Nutritional yeast + salt</td>
+                    <td>2 tbsp + pinch salt = 1/4 cup cheese</td>
+                    <td>Nutty, umami-rich</td>
+                    <td>Add garlic powder for extra flavor</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sweeteners -->
+        <section id="sweeteners" class="section" data-category="healthy,baking">
+          <h2>
+            <div class="section-icon">
+              <i data-lucide="candy" size="24"></i>
+            </div>
+            Natural Sweetener Guide
+          </h2>
+          <p>Swap refined sugar for natural alternatives that add unique flavors and additional nutrients to your baking.</p>
+
+          <div class="table-container">
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Natural Sweetener</th>
+                    <th>Sweetness vs Sugar</th>
+                    <th>Best Applications</th>
+                    <th>Conversion Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-tags="maple,liquid,caramel">
+                    <td><strong>Pure Maple Syrup</strong></td>
+                    <td>Equal sweetness</td>
+                    <td>Pancakes, cookies, glazes</td>
+                    <td>Reduce liquid by 1/4 cup per cup syrup used</td>
+                  </tr>
+                  <tr data-tags="honey,floral,moist">
+                    <td><strong>Raw Honey</strong></td>
+                    <td>1.5x sweeter</td>
+                    <td>Muffins, quick breads</td>
+                    <td>Use 3/4 amount, reduce liquid slightly</td>
+                  </tr>
+                  <tr data-tags="coconut,granulated,caramel">
+                    <td><strong>Coconut Sugar</strong></td>
+                    <td>Equal sweetness</td>
+                    <td>Cookies, cakes, anywhere white sugar is used</td>
+                    <td>Direct 1:1 replacement for white sugar</td>
+                  </tr>
+                  <tr data-tags="dates,whole-food,rich">
+                    <td><strong>Date Paste</strong></td>
+                    <td>Less sweet, very rich</td>
+                    <td>Brownies, energy bars, raw desserts</td>
+                    <td>Use 2/3 amount, adds moisture and fiber</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quick Calculator -->
+        <section id="calculator" class="calculator">
+          <div class="calc-header">
+            <h3>
+              <i data-lucide="calculator" size="24"></i>
+              Quick Substitution Calculator
+            </h3>
+            <p>Get instant conversion ratios for your recipes</p>
+          </div>
+
+          <div class="calc-grid">
+            <div class="calc-input">
+              <label for="ingredientSelect">I want to replace:</label>
+              <select id="ingredientSelect">
+                <option value="">Select ingredient</option>
+                <option value="egg">1 Egg</option>
+                <option value="butter">1 Cup Butter</option>
+                <option value="milk">1 Cup Milk</option>
+                <option value="flour">1 Cup All-Purpose Flour</option>
+                <option value="sugar">1 Cup White Sugar</option>
+              </select>
+            </div>
+
+            <div class="calc-input">
+              <label for="substituteTo">With:</label>
+              <select id="substituteTo">
+                <option value="">Select substitute</option>
+              </select>
+            </div>
+
+            <div class="calc-input">
+              <label for="quantity">Amount needed:</label>
+              <input type="number" id="quantity" min="1" max="20" value="1" step="0.5">
+            </div>
+
+            <div class="calc-input">
+              <button class="btn btn-primary" onclick="calculate()" style="margin-top: 1.5rem;">
+                <i data-lucide="zap" size="18"></i>
+                Calculate
+              </button>
+            </div>
+          </div>
+
+          <div class="calc-result" id="calcResult" style="display: none;">
+            <strong>Result:</strong> <span id="resultText"></span>
+          </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+          <h2 style="text-align: center; font-family: 'Playfair Display', serif; color: var(--brand); margin-bottom: 2rem;">
+            Frequently Asked Questions
+          </h2>
+
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+              <span>How much xanthan gum should I use per cup of flour?</span>
+              <i data-lucide="chevron-down" size="20" class="faq-toggle"></i>
+            </div>
+            <div class="faq-answer">
+              <p>For most recipes, use 1/4 to 1/2 teaspoon of xanthan gum per cup of gluten-free flour. Use less (1/4 tsp) for cookies and muffins, more (1/2 tsp) for breads and pizza dough. Too much will make your baked goods gummy.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+              <span>Can I substitute almond flour 1:1 for regular flour?</span>
+              <i data-lucide="chevron-down" size="20" class="faq-toggle"></i>
+            </div>
+            <div class="faq-answer">
+              <p>No, almond flour behaves very differently from grain-based flours. It's much higher in fat and protein, and lacks starch. It's best to use recipes specifically designed for almond flour rather than trying to substitute it directly.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+              <span>What's the difference between coconut flour and other gluten-free flours?</span>
+              <i data-lucide="chevron-down" size="20" class="faq-toggle"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Coconut flour is extremely absorbent—it soaks up about 6x more liquid than wheat flour. When substituting, use only 1/4 the amount of coconut flour and increase eggs and liquids significantly. It works best in recipes designed specifically for it.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+              <span>How do I make my gluten-free bread less crumbly?</span>
+              <i data-lucide="chevron-down" size="20" class="faq-toggle"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Add psyllium husk powder (1-2 tsp per cup of flour) and let your dough rest for 30 minutes before baking. This allows the psyllium to hydrate and create flexibility. Also ensure you're using enough binding agents and not over-mixing.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>GlutenFree Kitchen</h3>
+          <p>Your trusted source for delicious gluten-free recipes, tips, and ingredient guides. Making gluten-free living delicious and simple.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="recipes.html">Latest Recipes</a></li>
+            <li><a href="ingredient-substitutions.html">Substitution Guide</a></li>
+            <li><a href="baking-tips.html">Baking Tips</a></li>
+            <li><a href="meal-plans.html">Meal Plans</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="beginner-guide.html">Beginner's Guide</a></li>
+            <li><a href="shopping-lists.html">Shopping Lists</a></li>
+            <li><a href="brand-reviews.html">Product Reviews</a></li>
+            <li><a href="conversion-charts.html">Conversion Charts</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="/legal/privacy.html">Privacy Policy</a></li>
+            <li><a href="/legal/terms_conditions.html">Terms of Service</a></li>
+            <li><a href="/legal/disclaimer.html">Disclaimer</a></li>
+            <li><a href="/legal/cookies-policy.html">Cookies Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 GlutenFree Kitchen. All rights reserved. Made with ❤️ for the gluten-free community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', updateScrollProgress);
+    
+    function updateScrollProgress() {
+      const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      document.getElementById('scrollProgress').style.width = scrolled + '%';
+    }
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const nav = document.querySelector('.nav-links');
+      const menu = document.querySelector('.mobile-menu');
+      nav.classList.toggle('active');
+      menu.classList.toggle('active');
+    }
+
+    // Smooth Scrolling for TOC
+    document.querySelectorAll('.toc a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+        
+        // Update active state
+        document.querySelectorAll('.toc a').forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+        
+        // Smooth scroll
+        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Search Functionality
+    document.getElementById('searchInput').addEventListener('input', function() {
+      const searchTerm = this.value.toLowerCase();
+      const rows = document.querySelectorAll('tbody tr');
+      const cards = document.querySelectorAll('.ingredient-card');
+      
+      // Search in tables
+      rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+        const isVisible = text.includes(searchTerm);
+        row.style.display = isVisible ? '' : 'none';
+      });
+      
+      // Search in mobile cards
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const isVisible = text.includes(searchTerm);
+        card.style.display = isVisible ? '' : 'none';
+      });
+    });
+
+    // Filter Functionality
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        // Update active button
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        
+        const filter = this.dataset.filter;
+        const sections = document.querySelectorAll('.section');
+        
+        sections.forEach(section => {
+          if (filter === 'all') {
+            section.style.display = 'block';
+          } else {
+            const hasCategory = section.dataset.category && section.dataset.category.includes(filter);
+            section.style.display = hasCategory ? 'block' : 'none';
+          }
+        });
+      });
+    });
+
+    // Calculator Functionality
+    const substitutions = {
+      egg: {
+        'flax-egg': { ratio: '1 tbsp ground flax + 3 tbsp water', note: 'Let sit 5 minutes to thicken' },
+        'chia-egg': { ratio: '1 tbsp ground chia + 3 tbsp water', note: 'Great for binding' },
+        'applesauce': { ratio: '1/4 cup unsweetened applesauce', note: 'Adds moisture, slightly sweet' },
+        'banana': { ratio: '1/4 cup mashed banana', note: 'Adds banana flavor' }
+      },
+      butter: {
+        'coconut-oil': { ratio: '3/4 cup solid coconut oil', note: 'Use at room temperature' },
+        'vegan-butter': { ratio: '1 cup vegan butter', note: 'Direct replacement' },
+        'applesauce': { ratio: '1/2 cup applesauce', note: 'Reduces fat, adds moisture' }
+      },
+      milk: {
+        'oat-milk': { ratio: '1 cup oat milk', note: 'Creamy, froths well' },
+        'almond-milk': { ratio: '1 cup unsweetened almond milk', note: 'Light flavor' },
+        'coconut-milk': { ratio: '1 cup full-fat coconut milk', note: 'Rich and creamy' }
+      },
+      flour: {
+        'gf-blend': { ratio: '1 cup GF flour blend + 1/4 tsp xanthan gum', note: 'Use store-bought blend or make your own' },
+        'almond-flour': { ratio: '3/4 cup almond flour', note: 'Not a direct substitute - use AF recipes' },
+        'rice-flour': { ratio: '7/8 cup white rice flour', note: 'Combine with other flours for best results' }
+      },
+      sugar: {
+        'coconut-sugar': { ratio: '1 cup coconut sugar', note: 'Direct replacement' },
+        'maple-syrup': { ratio: '3/4 cup maple syrup', note: 'Reduce liquid by 1/4 cup' },
+        'honey': { ratio: '3/4 cup honey', note: 'Reduce liquid slightly' }
+      }
+    };
+
+    // Update substitute options when ingredient changes
+    document.getElementById('ingredientSelect').addEventListener('change', function() {
+      const ingredient = this.value;
+      const substituteSelect = document.getElementById('substituteTo');
+      
+      // Clear previous options
+      substituteSelect.innerHTML = '<option value="">Select substitute</option>';
+      
+      if (ingredient && substitutions[ingredient]) {
+        Object.keys(substitutions[ingredient]).forEach(sub => {
+          const option = document.createElement('option');
+          option.value = sub;
+          option.textContent = sub.charAt(0).toUpperCase() + sub.slice(1).replace('-', ' ');
+          substituteSelect.appendChild(option);
+        });
+      }
+    });
+
+    function calculate() {
+      const ingredient = document.getElementById('ingredientSelect').value;
+      const substitute = document.getElementById('substituteTo').value;
+      const quantity = parseFloat(document.getElementById('quantity').value);
+      const result = document.getElementById('calcResult');
+      const resultText = document.getElementById('resultText');
+      
+      if (!ingredient || !substitute || !quantity) {
+        alert('Please fill in all fields');
+        return;
+      }
+      
+      const subData = substitutions[ingredient][substitute];
+      if (subData) {
+        let ratio = subData.ratio;
+        
+        // Adjust for quantity if not 1
+        if (quantity !== 1) {
+          // Simple multiplier for demonstration
+          if (ratio.includes('1 tbsp')) {
+            ratio = ratio.replace('1 tbsp', `${quantity} tbsp`);
+          } else if (ratio.includes('1 cup')) {
+            ratio = ratio.replace('1 cup', `${quantity} cup${quantity !== 1 ? 's' : ''}`);
+          } else if (ratio.includes('3/4 cup')) {
+            const newAmount = (0.75 * quantity).toFixed(2);
+            ratio = ratio.replace('3/4 cup', `${newAmount} cups`);
+          } else if (ratio.includes('1/4 cup')) {
+            const newAmount = (0.25 * quantity).toFixed(2);
+            ratio = ratio.replace('1/4 cup', `${newAmount} cups`);
+          }
+        }
+        
+        resultText.innerHTML = `${ratio}<br><small style="color: var(--muted);">${subData.note}</small>`;
+        result.style.display = 'block';
+      }
+    }
+
+    // FAQ Toggle
+    function toggleFAQ(element) {
+      const answer = element.nextElementSibling;
+      const toggle = element.querySelector('.faq-toggle');
+      
+      answer.classList.toggle('open');
+      toggle.classList.toggle('open');
+    }
+
+    // Download PDF (placeholder)
+    function downloadPDF() {
+      alert('PDF download feature would be implemented with a backend service. For now, you can print this page or save as PDF using your browser.');
+    }
+
+    // Open Calculator (scroll to it)
+    function openCalculator() {
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Export Table (placeholder)
+    function exportTable(tableId) {
+      alert(`Export functionality for ${tableId} table would be implemented. This could generate CSV, Excel, or PDF formats.`);
+    }
+
+    // Intersection Observer for TOC highlighting
+    const observerOptions = {
+      rootMargin: '-20% 0px -70% 0px',
+      threshold: 0
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const id = entry.target.getAttribute('id');
+        const tocLink = document.querySelector(`.toc a[href="#${id}"]`);
+        
+        if (entry.isIntersecting) {
+          document.querySelectorAll('.toc a').forEach(link => link.classList.remove('active'));
+          if (tocLink) tocLink.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all sections
+    document.querySelectorAll('.section').forEach(section => {
+      if (section.id) observer.observe(section);
+    });
+
+    // Add animation delay to sections
+    document.querySelectorAll('.section').forEach((section, index) => {
+      section.style.animationDelay = `${index * 0.1}s`;
+    });
+  </script>
+</body>
+</html>

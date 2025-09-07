@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Artisan Eats</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        white: '#ffffff',
+                        beige: '#f9f6f1',
+                        charcoal: '#333333',
+                        terracotta: '#a0522d',
+                        sage: '#c3d9c4',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-bg {
+            background-image: url('http://static.photos/food/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link:hover {
+            color: #a0522d;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #a0522d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a4526;
+        }
+
+        .btn-secondary {
+            border: 2px solid #a0522d;
+            color: #a0522d;
+        }
+
+        .btn-secondary:hover {
+            background-color: #a0522d;
+            color: white;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-charcoal font-sans">
+    <!-- Navigation -->
+    <nav class="bg-beige py-4 px-6 shadow-sm">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-terracotta">Artisan Eats</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="breakfast.html" class="nav-link font-medium">Breakfast</a>
+                <a href="condiments.html" class="nav-link font-medium">Condiments</a>
+                <a href="copycat.html" class="nav-link font-medium">Copycat Recipes</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-[70vh] flex items-center relative">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="max-w-6xl mx-auto px-6 z-10 text-white" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6">Crafting Culinary Delights</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl">Discover our handcrafted breakfasts, artisanal condiments, and
+                famous copycat recipes.</p>
+            <div class="flex flex-wrap gap-4">
+                <a href="breakfast.html" class="btn-primary px-8 py-3 rounded-full font-medium">Explore Breakfast</a>
+                <a href="condiments.html" class="btn-secondary px-8 py-3 rounded-full font-medium">Shop Condiments</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-16 bg-beige">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-bold mb-12 text-center">Our Offerings</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up">
+                    <div class="h-48 mb-6 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/101" alt="Breakfast"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-3 text-terracotta">Breakfast</h3>
+                    <p class="mb-4">Start your day with our signature breakfast creations made from locally-sourced
+                        ingredients.</p>
+                    <a href="breakfast.html" class="text-terracotta font-medium flex items-center">
+                        View Menu <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="h-48 mb-6 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/102" alt="Condiments"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-3 text-terracotta">Condiments</h3>
+                    <p class="mb-4">Small-batch, handcrafted condiments that elevate any meal to gourmet status.</p>
+                    <a href="condiments.html" class="text-terracotta font-medium flex items-center">
+                        Shop Now <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <div class="h-48 mb-6 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/103" alt="Copycat Recipes"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-3 text-terracotta">Copycat Recipes</h3>
+                    <p class="mb-4">Recreate famous restaurant dishes at home with our tested and perfected recipes.</p>
+                    <a href="copycat.html" class="text-terracotta font-medium flex items-center">
+                        Get Recipes <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-serif font-bold mb-4 text-gold">Artisan Eats</h3>
+                <p class="mb-4">Crafting exceptional food experiences since 2010.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-gold"><i data-feather="instagram"></i></a>
+                    <a href="#" class="hover:text-gold"><i data-feather="facebook"></i></a>
+                    <a href="#" class="hover:text-gold"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Explore</h4>
+                <ul class="space-y-2">
+                    <li><a href="breakfast.html" class="hover:text-gold">Breakfast</a></li>
+                    <li><a href="condiments.html" class="hover:text-gold">Condiments</a></li>
+                    <li><a href="copycat.html" class="hover:text-gold">Copycat Recipes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Contact</h4>
+                <ul class="space-y-2">
+                    <li class="flex items-center"><i data-feather="mail" class="mr-2 w-4 h-4"></i> hello@artisaneats.com
+                    </li>
+                    <li class="flex items-center"><i data-feather="phone" class="mr-2 w-4 h-4"></i> (555) 123-4567</li>
+                    <li class="flex items-center"><i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 123 Food St,
+                        Culinary City</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-gold">Newsletter</h4>
+                <p class="mb-4">Subscribe for recipes and special offers.</p>
+                <form class="flex">
+                    <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg w-full text-charcoal">
+                    <button type="submit" class="bg-gold text-charcoal px-4 py-2 rounded-r-lg">
+                        <i data-feather="send"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script>AOS.init();</script>
+    <script>feather.replace();</script>
+</body>
+
+</html>

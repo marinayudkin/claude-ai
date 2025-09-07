@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naturally Gluten-Free Foods Guide | Safe Ingredients | GlutenFree Kitchen</title>
+    <meta name="description" content="Discover naturally gluten-free foods including fruits, vegetables, grains, proteins, and pantry staples. Your comprehensive guide to safe, wholesome ingredients.">
+    <meta name="keywords" content="naturally gluten free foods, gluten free ingredients, celiac safe foods, whole foods gluten free, natural ingredients">
+    <meta name="author" content="GlutenFree Kitchen">
+    <meta property="og:title" content="Naturally Gluten-Free Foods Guide | GlutenFree Kitchen">
+    <meta property="og:description" content="Complete guide to naturally gluten-free foods including fresh produce, grains, proteins, and pantry essentials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://glutenfreekitchen.com/naturally-gluten-free-foods">
+    <meta property="og:image" content="https://glutenfreekitchen.com/images/naturally-gluten-free-hero.jpg">
+    <link rel="canonical" href="https://glutenfreekitchen.com/naturally-gluten-free-foods">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #2d5016;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #2d5016;
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: #f8f9fa;
+            padding: 0.8rem 0;
+            margin-top: 80px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .breadcrumb-nav {
+            font-size: 0.9rem;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .breadcrumb-nav a {
+            color: #2d5016;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .breadcrumb-nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .breadcrumb-separator {
+            color: #999;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0f8e7 0%, #e8f4d9 100%);
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23e8f4d9" fill-opacity="0.1"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            color: #2d5016;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            min-width: 120px;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d5016;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Filter Section */
+        .filter-section {
+            background: white;
+            padding: 2rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+        }
+        
+        .filter-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .filter-tags {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-tag {
+            padding: 0.5rem 1rem;
+            background: #f8f9fa;
+            border: 2px solid transparent;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: #2d5016;
+            color: white;
+            border-color: #2d5016;
+        }
+        
+        .search-box {
+            position: relative;
+            max-width: 300px;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 0.5rem 1rem 0.5rem 2.5rem;
+            border: 2px solid #e9ecef;
+            border-radius: 25px;
+            background: white;
+            font-size: 0.9rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+        
+        .search-input:focus {
+            border-color: #2d5016;
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 0.8rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+        }
+        
+        /* Food Categories */
+        .food-categories {
+            padding: 4rem 0;
+            background: #fefefe;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2d5016;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .category-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .category-header {
+            background: linear-gradient(135deg, #2d5016 0%, #3d6b1e 100%);
+            color: white;
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .category-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .category-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .category-description {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .category-icon {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 2rem;
+            opacity: 0.3;
+            z-index: 1;
+        }
+        
+        .food-list {
+            padding: 1.5rem;
+        }
+        
+        .food-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+        }
+        
+        .food-item {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .food-item:hover {
+            background: #e8f4d9;
+            transform: translateY(-2px);
+        }
+        
+        .food-emoji {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .food-name {
+            font-weight: 500;
+            color: #333;
+            font-size: 0.9rem;
+        }
+        
+        .view-all-btn {
+            background: #2d5016;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+        }
+        
+        .view-all-btn:hover {
+            background: #1f3a0f;
+            transform: translateY(-2px);
+        }
+        
+        /* Tips Section */
+        .tips-section {
+            background: linear-gradient(135deg, #2d5016 0%, #3d6b1e 100%);
+            color: white;
+            padding: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tips-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        
+        .tips-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .tip-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .tip-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .tip-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .tip-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .tip-card p {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            background: #f8f9fa;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .newsletter-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #2d5016;
+            margin-bottom: 1rem;
+        }
+        
+        .newsletter-content p {
+            margin-bottom: 2rem;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            max-width: 450px;
+            margin: 0 auto;
+            gap: 1rem;
+            background: white;
+            padding: 0.5rem;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background: transparent;
+            outline: none;
+        }
+        
+        .newsletter-form button {
+            background: #2d5016;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .newsletter-form button:hover {
+            background: #1f3a0f;
+            transform: scale(1.05);
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: #f5f1eb;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section ul li a:hover {
+            color: #f5f1eb;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 1rem;
+            text-align: center;
+            color: #ccc;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 1rem 0;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-stats {
+                gap: 1rem;
+            }
+            
+            .filter-container {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                max-width: 100%;
+                gap: 1rem;
+                padding: 1rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+            
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                gap: 0.5rem;
+            }
+            
+            .stat {
+                padding: 0.8rem;
+                min-width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Naturally Gluten-Free Foods Guide",
+        "description": "Complete guide to naturally gluten-free foods including fresh produce, grains, proteins, and pantry essentials",
+        "url": "https://glutenfreekitchen.com/naturally-gluten-free-foods",
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Naturally Gluten-Free Food Categories",
+            "numberOfItems": 6,
+            "itemListElement": [
+                {
+                    "@type": "Thing",
+                    "position": 1,
+                    "name": "Fresh Fruits & Vegetables"
+                },
+                {
+                    "@type": "Thing",
+                    "position": 2,
+                    "name": "Gluten-Free Grains & Starches"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipe_page.html">Recipes</a></li>
+                <li><a href="naturally-gluten-free.html" class="active">Natural Foods</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <span>Naturally Gluten-Free Foods</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Naturally Gluten-Free Foods</h1>
+                    <p>Discover wholesome, unprocessed foods that are naturally free from gluten. From fresh produce to ancient grains, build your pantry with confidence using nature's safest ingredients.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Safe Foods</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">6</span>
+                            <span class="stat-label">Categories</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Natural</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="filter-tags">
+                        <span class="filter-tag active">All Foods</span>
+                        <span class="filter-tag">Produce</span>
+                        <span class="filter-tag">Grains</span>
+                        <span class="filter-tag">Proteins</span>
+                        <span class="filter-tag">Dairy</span>
+                        <span class="filter-tag">Pantry</span>
+                    </div>
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" class="search-input" placeholder="Search foods...">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Categories -->
+        <section class="food-categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Complete Food Categories Guide</h2>
+                    <p>Explore our comprehensive collection of naturally gluten-free foods organized by category</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card" data-category="produce">
+                        <div class="category-header">
+                            <div class="category-icon">🥬</div>
+                            <h3>Fresh Fruits & Vegetables</h3>
+                            <p class="category-description">All fresh, unprocessed fruits and vegetables are naturally gluten-free</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">🍎</div>
+                                    <div class="food-name">Apples</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥕</div>
+                                    <div class="food-name">Carrots</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥬</div>
+                                    <div class="food-name">Spinach</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🍌</div>
+                                    <div class="food-name">Bananas</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥦</div>
+                                    <div class="food-name">Broccoli</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🍓</div>
+                                    <div class="food-name">Berries</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Produce (80+ items)</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="grains">
+                        <div class="category-header">
+                            <div class="category-icon">🌾</div>
+                            <h3>Gluten-Free Grains & Starches</h3>
+                            <p class="category-description">Ancient grains and starches that are naturally free from gluten</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">🍚</div>
+                                    <div class="food-name">Rice</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🌾</div>
+                                    <div class="food-name">Quinoa</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥔</div>
+                                    <div class="food-name">Potatoes</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🌽</div>
+                                    <div class="food-name">Corn</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥜</div>
+                                    <div class="food-name">Buckwheat</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🌾</div>
+                                    <div class="food-name">Millet</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Grains (25+ items)</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="proteins">
+                        <div class="category-header">
+                            <div class="category-icon">🥩</div>
+                            <h3>Pure Proteins</h3>
+                            <p class="category-description">Unprocessed meats, fish, poultry, and plant-based proteins</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">🐟</div>
+                                    <div class="food-name">Fresh Fish</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🐔</div>
+                                    <div class="food-name">Chicken</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥩</div>
+                                    <div class="food-name">Beef</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥚</div>
+                                    <div class="food-name">Eggs</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🫘</div>
+                                    <div class="food-name">Legumes</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥜</div>
+                                    <div class="food-name">Nuts</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Proteins (30+ items)</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="dairy">
+                        <div class="category-header">
+                            <div class="category-icon">🥛</div>
+                            <h3>Plain Dairy Products</h3>
+                            <p class="category-description">Pure dairy products without additives or flavorings</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">🥛</div>
+                                    <div class="food-name">Plain Milk</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🧀</div>
+                                    <div class="food-name">Natural Cheese</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🧈</div>
+                                    <div class="food-name">Butter</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥛</div>
+                                    <div class="food-name">Plain Yogurt</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🧀</div>
+                                    <div class="food-name">Cottage Cheese</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥛</div>
+                                    <div class="food-name">Heavy Cream</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Dairy (15+ items)</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="oils">
+                        <div class="category-header">
+                            <div class="category-icon">🫒</div>
+                            <h3>Oils, Fats & Condiments</h3>
+                            <p class="category-description">Pure oils, vinegars, and simple seasonings</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">🫒</div>
+                                    <div class="food-name">Olive Oil</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥥</div>
+                                    <div class="food-name">Coconut Oil</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🧂</div>
+                                    <div class="food-name">Salt</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🌶️</div>
+                                    <div class="food-name">Pepper</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🍯</div>
+                                    <div class="food-name">Honey</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥄</div>
+                                    <div class="food-name">Vinegar</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Condiments (20+ items)</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="beverages">
+                        <div class="category-header">
+                            <div class="category-icon">🥤</div>
+                            <h3>Natural Beverages</h3>
+                            <p class="category-description">Pure drinks without artificial additives or flavorings</p>
+                        </div>
+                        <div class="food-list">
+                            <div class="food-items">
+                                <div class="food-item">
+                                    <div class="food-emoji">💧</div>
+                                    <div class="food-name">Water</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🍵</div>
+                                    <div class="food-name">Pure Tea</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">☕</div>
+                                    <div class="food-name">Coffee</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥤</div>
+                                    <div class="food-name">Fresh Juice</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥛</div>
+                                    <div class="food-name">Plant Milks</div>
+                                </div>
+                                <div class="food-item">
+                                    <div class="food-emoji">🥥</div>
+                                    <div class="food-name">Coconut Water</div>
+                                </div>
+                            </div>
+                            <button class="view-all-btn">View All Beverages (25+ items)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips Section -->
+        <section class="tips-section">
+            <div class="container">
+                <div class="tips-content">
+                    <div class="section-header">
+                        <h2 style="color: white;">Essential Shopping Tips</h2>
+                        <p style="color: rgba(255,255,255,0.9);">Expert advice for safely navigating your gluten-free grocery shopping</p>
+                    </div>
+                    
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon">📋</div>
+                            <h3>Read Labels Carefully</h3>
+                            <p>Even naturally gluten-free foods can be processed in facilities with gluten. Always check labels for cross-contamination warnings and look for certified gluten-free symbols when available.</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">🏪</div>
+                            <h3>Shop the Perimeter</h3>
+                            <p>Focus on the outer edges of the grocery store where fresh produce, meats, and dairy are located. These whole foods are naturally gluten-free and form the foundation of a healthy diet.</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">❌</div>
+                            <h3>Avoid Cross-Contamination</h3>
+                            <p>Be cautious with bulk bins, deli counters, and shared preparation areas. Choose pre-packaged naturally gluten-free items when possible to minimize contamination risk.</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">🌟</div>
+                            <h3>Start Simple</h3>
+                            <p>Begin with single-ingredient foods like fresh fruits, vegetables, plain meats, and pure spices. As you gain confidence, you can explore more complex naturally gluten-free options.</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">📱</div>
+                            <h3>Use Helpful Apps</h3>
+                            <p>Download gluten-free scanning apps and keep a list of safe brands on your phone. This makes shopping faster and gives you confidence in your choices.</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">👨‍⚕️</div>
+                            <h3>Consult Professionals</h3>
+                            <p>Work with a registered dietitian who specializes in celiac disease and gluten sensitivity to create a personalized nutrition plan that meets all your dietary needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Stay Updated on Safe Foods</h2>
+                    <p>Get our latest food safety guides, product reviews, and naturally gluten-free ingredient spotlights delivered weekly</p>
+                    <form class="newsletter-form" action="/newsletter" method="post">
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Food Categories</h3>
+                    <ul>
+                        <li><a href="#produce">Fruits & Vegetables</a></li>
+                        <li><a href="#grains">Gluten-Free Grains</a></li>
+                        <li><a href="#proteins">Pure Proteins</a></li>
+                        <li><a href="#dairy">Plain Dairy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="gluten-free-guide.html">Beginner's Guide</a></li>
+                        <li><a href="cross-contamination.html">Cross-Contamination</a></li>
+                        <li><a href="label-reading.html">Reading Labels</a></li>
+                        <li><a href="safe-brands.html">Safe Brands</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="newsletter.html">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms of Service</a></li>
+                        <li><a href="disclaimer.html">Medical Disclaimer</a></li>
+                        <li><a href="cookies-policy.html">Cookies Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+
+        // Filter functionality
+        document.querySelectorAll('.filter-tag').forEach(tag => {
+            tag.addEventListener('click', function() {
+                document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filterValue = this.textContent.toLowerCase();
+                const cards = document.querySelectorAll('.category-card');
+                
+                cards.forEach(card => {
+                    if (filterValue === 'all foods') {
+                        card.style.display = 'block';
+                    } else {
+                        const category = card.getAttribute('data-category');
+                        if (filterValue.includes(category) || category.includes(filterValue.replace(/s$/, ''))) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Search functionality
+        document.querySelector('.search-input').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const cards = document.querySelectorAll('.category-card');
+            const foodItems = document.querySelectorAll('.food-item');
+            
+            if (searchTerm === '') {
+                cards.forEach(card => card.style.display = 'block');
+                foodItems.forEach(item => item.style.display = 'block');
+                return;
+            }
+            
+            cards.forEach(card => {
+                const categoryName = card.querySelector('h3').textContent.toLowerCase();
+                const foodNames = Array.from(card.querySelectorAll('.food-name')).map(el => el.textContent.toLowerCase());
+                
+                const matchesCategory = categoryName.includes(searchTerm);
+                const matchesFoods = foodNames.some(name => name.includes(searchTerm));
+                
+                if (matchesCategory || matchesFoods) {
+                    card.style.display = 'block';
+                    // Highlight matching food items
+                    card.querySelectorAll('.food-item').forEach(item => {
+                        const foodName = item.querySelector('.food-name').textContent.toLowerCase();
+                        if (foodName.includes(searchTerm)) {
+                            item.style.background = '#e8f4d9';
+                            item.style.transform = 'scale(1.02)';
+                        } else {
+                            item.style.background = '#f8f9fa';
+                            item.style.transform = 'scale(1)';
+                        }
+                    });
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Category card interactions
+        document.querySelectorAll('.category-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (e.target.classList.contains('view-all-btn')) {
+                    const category = this.getAttribute('data-category');
+                    console.log(`Navigate to detailed ${category} page`);
+                    // In a real app, this would navigate to a detailed category page
+                    alert(`This would open a detailed page showing all ${category} items. (Demo)`);
+                }
+            });
+        });
+
+        // Food item interactions
+        document.querySelectorAll('.food-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const foodName = this.querySelector('.food-name').textContent;
+                // In a real app, this could show detailed information about the food
+                console.log(`Show details for: ${foodName}`);
+            });
+        });
+
+        // Newsletter form handling
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            alert('Thank you for subscribing! You\'ll receive our food safety guides soon. (This is a demo)');
+            this.reset();
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observeElements = () => {
+            const cards = document.querySelectorAll('.category-card, .tip-card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        };
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            observeElements();
+        });
+
+        // Keyboard navigation support
+        document.addEventListener('keydown', function(e) {
+            if (e.key === '/') {
+                e.preventDefault();
+                document.querySelector('.search-input').focus();
+            }
+            if (e.key === 'Escape') {
+                document.querySelector('.search-input').blur();
+                document.querySelector('.search-input').value = '';
+                // Reset search results
+                document.querySelectorAll('.category-card').forEach(card => card.style.display = 'block');
+            }
+        });
+    </script>
+</body>
+</html>

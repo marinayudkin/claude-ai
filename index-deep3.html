@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Delicious recipes for every occasion - from desserts to main courses, find your next culinary inspiration">
+    <title>FlavorFusion | Home of Delicious Recipes</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#292F36',
+                        light: '#F7FFF7'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="bg-light">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold flex items-center">
+                <i data-feather="coffee" class="mr-2"></i>
+                FlavorFusion
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent font-medium">Home</a>
+                <a href="main-course.html" class="hover:text-accent font-medium">Main Course</a>
+                <a href="desserts.html" class="hover:text-accent font-medium">Desserts</a>
+                <a href="salads.html" class="hover:text-accent font-medium">Salads</a>
+                <a href="soups.html" class="hover:text-accent font-medium">Soups</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-primary-dark px-4 py-2" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-accent">Home</a>
+            <a href="main-course.html" class="block py-2 hover:text-accent">Main Course</a>
+            <a href="desserts.html" class="block py-2 hover:text-accent">Desserts</a>
+            <a href="salads.html" class="block py-2 hover:text-accent">Salads</a>
+            <a href="soups.html" class="block py-2 hover:text-accent">Soups</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-down">Discover Culinary Delights</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up">Explore our collection of delicious recipes for
+                every taste and occasion</p>
+            <div class="flex flex-wrap justify-center gap-4" data-aos="zoom-in">
+                <a href="#featured"
+                    class="bg-accent text-dark font-bold px-6 py-3 rounded-full hover:bg-yellow-400 transition">Explore
+                    Recipes</a>
+                <a href="#newsletter"
+                    class="bg-white text-dark font-bold px-6 py-3 rounded-full hover:bg-gray-100 transition">Subscribe</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Categories -->
+    <section id="featured" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Recipe Categories</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Category Cards -->
+                <a href="main-course.html"
+                    class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/1" alt="Main Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Main Course</h3>
+                        <p class="text-gray-600">Hearty dishes that satisfy</p>
+                    </div>
+                </a>
+
+                <a href="desserts.html" class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/2" alt="Desserts" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Desserts</h3>
+                        <p class="text-gray-600">Sweet treats for every occasion</p>
+                    </div>
+                </a>
+
+                <a href="salads.html" class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/3" alt="Salads" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Salads</h3>
+                        <p class="text-gray-600">Fresh and healthy options</p>
+                    </div>
+                </a>
+
+                <a href="soups.html" class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/food/640x360/4" alt="Soups" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">Soups</h3>
+                        <p class="text-gray-600">Comfort in every bowl</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Recipes -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Popular Recipes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe Cards -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="zoom-in">
+                    <img src="http://static.photos/food/640x360/5" alt="Chicken Parmesan"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-secondary font-bold text-sm">Main Course</span>
+                        <h3 class="text-xl font-bold text-dark my-2">Chicken Parmesan</h3>
+                        <p class="text-gray-600 mb-4">Crispy breaded chicken topped with marinara and melted cheese</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 45
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/6" alt="Chocolate Lava Cake"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-secondary font-bold text-sm">Dessert</span>
+                        <h3 class="text-xl font-bold text-dark my-2">Chocolate Lava Cake</h3>
+                        <p class="text-gray-600 mb-4">Decadent chocolate cake with a molten center</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 30
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/7" alt="Caesar Salad" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-secondary font-bold text-sm">Salad</span>
+                        <h3 class="text-xl font-bold text-dark my-2">Classic Caesar Salad</h3>
+                        <p class="text-gray-600 mb-4">Crisp romaine with creamy dressing and croutons</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 15
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Subscribe to Our Newsletter</h2>
+            <p class="mb-8 max-w-2xl mx-auto">Get the latest recipes and cooking tips delivered straight to your inbox
+            </p>
+            <form class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email address"
+                    class="flex-grow px-4 py-3 rounded-l-lg focus:outline-none text-dark">
+                <button type="submit"
+                    class="bg-accent text-dark font-bold px-6 py-3 rounded-r-lg hover:bg-yellow-400 transition">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FlavorFusion</h3>
+                    <p class="text-gray-400">Bringing delicious recipes to your kitchen since 2023.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="main-course.html" class="text-gray-400 hover:text-white">Main Course</a></li>
+                        <li><a href="desserts.html" class="text-gray-400 hover:text-white">Desserts</a></li>
+                        <li><a href="salads.html" class="text-gray-400 hover:text-white">Salads</a></li>
+                        <li><a href="soups.html" class="text-gray-400 hover:text-white">Soups</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">More</h4>
+                    <ul class="space-y-2">
+                        <li><a href="sandwiches.html" class="text-gray-400 hover:text-white">Sandwiches</a></li>
+                        <li><a href="side-dishes.html" class="text-gray-400 hover:text-white">Side Dishes</a></li>
+                        <li><a href="drinks.html" class="text-gray-400 hover:text-white">Drinks</a></li>
+                        <li><a href="kid-friendly.html" class="text-gray-400 hover:text-white">Kid Friendly</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 FlavorFusion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+
+</html>

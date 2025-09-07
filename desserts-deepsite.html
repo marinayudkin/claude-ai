@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Fresh and healthy salad recipes - from light side dishes to hearty main course salads">
+    <title>Salad Recipes | FlavorFusion</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#292F36',
+                        light: '#F7FFF7'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="bg-light">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold flex items-center">
+                <i data-feather="coffee" class="mr-2"></i>
+                FlavorFusion
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent font-medium">Home</a>
+                <a href="main-course.html" class="hover:text-accent font-medium">Main Course</a>
+                <a href="desserts.html" class="hover:text-accent font-medium">Desserts</a>
+                <a href="salads.html" class="hover:text-accent font-medium border-b-2 border-accent">Salads</a>
+                <a href="soups.html" class="hover:text-accent font-medium">Soups</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-primary-dark px-4 py-2" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-accent">Home</a>
+            <a href="main-course.html" class="block py-2 hover:text-accent">Main Course</a>
+            <a href="desserts.html" class="block py-2 hover:text-accent">Desserts</a>
+            <a href="salads.html" class="block py-2 hover:text-accent border-l-4 border-accent pl-2">Salads</a>
+            <a href="soups.html" class="block py-2 hover:text-accent">Soups</a>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-down">Salad Recipes</h1>
+            <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up">Fresh, vibrant, and full of flavor - perfect for any
+                meal</p>
+        </div>
+    </header>
+
+    <!-- Recipe Grid -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-dark">Featured Salads</h2>
+                <div class="flex items-center">
+                    <span class="mr-2 text-gray-600">Filter:</span>
+                    <select class="bg-light border border-gray-300 rounded px-3 py-1 focus:outline-none">
+                        <option>All</option>
+                        <option>Vegetable</option>
+                        <option>Fruit</option>
+                        <option>Protein</option>
+                        <option>Grain</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe Cards -->
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition"
+                    data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/20" alt="Caesar Salad" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Classic Caesar Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Protein</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Romaine lettuce with creamy dressing, croutons and parmesan</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 15
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/21" alt="Greek Salad" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Greek Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Vegetable</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Crisp vegetables with feta cheese and olives</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 20
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/22" alt="Quinoa Salad" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Mediterranean Quinoa Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Grain</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Protein-packed quinoa with vegetables and feta</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 25
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <img src="http://static.photos/food/640x360/23" alt="Caprese Salad"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Caprese Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Vegetable</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Fresh mozzarella, tomatoes, and basil with balsamic</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 10
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="400">
+                    <img src="http://static.photos/food/640x360/24" alt="Waldorf Salad"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Waldorf Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Fruit</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Apples, grapes, walnuts and celery in creamy dressing</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 15
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="500">
+                    <img src="http://static.photos/food/640x360/25" alt="Cobb Salad" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Cobb Salad</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Protein</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Hearty salad with chicken, bacon, eggs and avocado</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 30
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <button class="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-red-500 transition">
+                    Load More Recipes
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Salad Tips -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Salad Making Tips</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in">
+                    <div class="text-primary mb-4">
+                        <i data-feather="droplet" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Dry Greens</h3>
+                    <p class="text-gray-600">Ensure greens are completely dry before dressing to prevent wilting and
+                        allow dressing to cling better.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-primary mb-4">
+                        <i data-feather="layers" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Layering</h3>
+                    <p class="text-gray-600">Place heavier ingredients at the bottom and delicate greens on top to
+                        prevent crushing.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-primary mb-4">
+                        <i data-feather="clock" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Dress Just Before Serving</h3>
+                    <p class="text-gray-600">Add dressing right before serving to maintain crispness, especially for
+                        delicate greens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FlavorFusion</h3>
+                    <p class="text-gray-400">Bringing delicious recipes to your kitchen since 2023.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="main-course.html" class="text-gray-400 hover:text-white">Main Course</a></li>
+                        <li><a href="desserts.html" class="text-gray-400 hover:text-white">Desserts</a></li>
+                        <li><a href="salads.html" class="text-gray-400 hover:text-white">Salads</a></li>
+                        <li><a href="soups.html" class="text-gray-400 hover:text-white">Soups</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">More</h4>
+                    <ul class="space-y-2">
+                        <li><a href="sandwiches.html" class="text-gray-400 hover:text-white">Sandwiches</a></li>
+                        <li><a href="side-dishes.html" class="text-gray-400 hover:text-white">Side Dishes</a></li>
+                        <li><a href="drinks.html" class="text-gray-400 hover:text-white">Drinks</a></li>
+                        <li><a href="kid-friendly.html" class="text-gray-400 hover:text-white">Kid Friendly</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 FlavorFusion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+
+</html>

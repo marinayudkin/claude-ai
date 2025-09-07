@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Delicious dessert recipes for every sweet tooth - from cakes to cookies and everything in between">
+    <title>Dessert Recipes | FlavorFusion</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#292F36',
+                        light: '#F7FFF7'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="bg-light">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold flex items-center">
+                <i data-feather="coffee" class="mr-2"></i>
+                FlavorFusion
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent font-medium">Home</a>
+                <a href="main-course.html" class="hover:text-accent font-medium">Main Course</a>
+                <a href="desserts.html" class="hover:text-accent font-medium border-b-2 border-accent">Desserts</a>
+                <a href="salads.html" class="hover:text-accent font-medium">Salads</a>
+                <a href="soups.html" class="hover:text-accent font-medium">Soups</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-primary-dark px-4 py-2" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-accent">Home</a>
+            <a href="main-course.html" class="block py-2 hover:text-accent">Main Course</a>
+            <a href="desserts.html" class="block py-2 hover:text-accent border-l-4 border-accent pl-2">Desserts</a>
+            <a href="salads.html" class="block py-2 hover:text-accent">Salads</a>
+            <a href="soups.html" class="block py-2 hover:text-accent">Soups</a>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-down">Dessert Recipes</h1>
+            <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up">Sweet treats to satisfy every craving</p>
+        </div>
+    </header>
+
+    <!-- Recipe Grid -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-dark">Featured Desserts</h2>
+                <div class="flex items-center">
+                    <span class="mr-2 text-gray-600">Filter:</span>
+                    <select class="bg-light border border-gray-300 rounded px-3 py-1 focus:outline-none">
+                        <option>All</option>
+                        <option>Cakes</option>
+                        <option>Cookies</option>
+                        <option>Pies</option>
+                        <option>No-Bake</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe Cards -->
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition"
+                    data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/14" alt="Chocolate Cake"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Triple Chocolate Cake</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Cake</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Rich chocolate cake with ganache and chocolate chips</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 1.5
+                                hours</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/15" alt="Apple Pie" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Classic Apple Pie</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Pie</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Flaky crust with cinnamon-spiced apples</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 1.25
+                                hours</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/16" alt="Cheesecake" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">New York Cheesecake</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Cake</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Creamy classic cheesecake with graham cracker crust</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 5
+                                hours</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <img src="http://static.photos/food/640x360/17" alt="Macarons" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">French Macarons</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Cookie</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Delicate almond cookies with ganache filling</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 2
+                                hours</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="400">
+                    <img src="http://static.photos/food/640x360/18" alt="Tiramisu" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Classic Tiramisu</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">No-Bake</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Coffee-flavored Italian dessert with mascarpone</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 30
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-xl transition" data-aos="fade-up"
+                    data-aos-delay="500">
+                    <img src="http://static.photos/food/640x360/19" alt="Brownies" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-dark">Fudge Brownies</h3>
+                            <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">Bar</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Rich, chocolatey brownies with crisp edges</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500"><i data-feather="clock" class="inline mr-1"></i> 45
+                                mins</span>
+                            <a href="#" class="text-primary font-bold hover:text-primary-dark">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <button class="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-red-500 transition">
+                    Load More Recipes
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Baking Tips -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Dessert Baking Tips</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in">
+                    <div class="text-primary mb-4">
+                        <i data-feather="thermometer" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Room Temperature</h3>
+                    <p class="text-gray-600">Ensure ingredients like butter, eggs, and dairy are at room temperature for
+                        better incorporation and smoother batters.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-primary mb-4">
+                        <i data-feather="scale" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Precise Measurements</h3>
+                    <p class="text-gray-600">Use a kitchen scale for accurate measurements, especially for flour which
+                        can vary greatly by volume.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-primary mb-4">
+                        <i data-feather="rotate-cw" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Don't Overmix</h3>
+                    <p class="text-gray-600">Mix just until ingredients are combined to avoid developing too much
+                        gluten, which can make baked goods tough.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FlavorFusion</h3>
+                    <p class="text-gray-400">Bringing delicious recipes to your kitchen since 2023.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="main-course.html" class="text-gray-400 hover:text-white">Main Course</a></li>
+                        <li><a href="desserts.html" class="text-gray-400 hover:text-white">Desserts</a></li>
+                        <li><a href="salads.html" class="text-gray-400 hover:text-white">Salads</a></li>
+                        <li><a href="soups.html" class="text-gray-400 hover:text-white">Soups</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">More</h4>
+                    <ul class="space-y-2">
+                        <li><a href="sandwiches.html" class="text-gray-400 hover:text-white">Sandwiches</a></li>
+                        <li><a href="side-dishes.html" class="text-gray-400 hover:text-white">Side Dishes</a></li>
+                        <li><a href="drinks.html" class="text-gray-400 hover:text-white">Drinks</a></li>
+                        <li><a href="kid-friendly.html" class="text-gray-400 hover:text-white">Kid Friendly</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 FlavorFusion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+
+</html>

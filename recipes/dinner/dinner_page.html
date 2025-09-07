@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gluten-Free Dinner Recipes | Easy Evening Meals | GlutenFree Kitchen</title>
+    <meta name="description" content="Discover satisfying gluten-free dinner recipes including pasta dishes, hearty casseroles, and family-friendly meals. Easy 30-45 minute recipes tested for perfect results.">
+    <meta name="keywords" content="gluten free dinner, gluten free pasta, gluten free casseroles, healthy dinner, celiac dinner recipes, wheat free evening meals">
+    <meta name="author" content="GlutenFree Kitchen">
+    <meta property="og:title" content="Gluten-Free Dinner Recipes | GlutenFree Kitchen">
+    <meta property="og:description" content="Satisfying gluten-free dinner recipes that bring families together. From comforting pasta to hearty casseroles.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://glutenfreekitchen.com/recipes/dinner">
+    <meta property="og:image" content="https://glutenfreekitchen.com/images/dinner-hero.jpg">
+    <link rel="canonical" href="https://glutenfreekitchen.com/recipes/dinner">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fefefe;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #8B4513;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #8B4513;
+        }
+        
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Breadcrumbs */
+        .breadcrumbs {
+            background: #f8f9fa;
+            padding: 0.8rem 0;
+            margin-top: 80px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .breadcrumb-nav {
+            font-size: 0.9rem;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .breadcrumb-nav a {
+            color: #8B4513;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .breadcrumb-nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .breadcrumb-separator {
+            color: #999;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #2c1810 0%, #8B4513 50%, #d2691e 100%);
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.1"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            color: #fff;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            min-width: 120px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #fff;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.8);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Filter Section */
+        .filter-section {
+            background: white;
+            padding: 2rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+        }
+        
+        .filter-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .filter-tags {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-tag {
+            padding: 0.5rem 1rem;
+            background: #f8f9fa;
+            border: 2px solid transparent;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: #8B4513;
+            color: white;
+            border-color: #8B4513;
+        }
+        
+        .sort-dropdown {
+            position: relative;
+        }
+        
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 2px solid #e9ecef;
+            border-radius: 25px;
+            background: white;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        
+        /* Recipe Grid */
+        .featured-recipes {
+            padding: 4rem 0;
+            background: #fefefe;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .recipe-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .recipe-image {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #2c1810 0%, #8B4513 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .recipe-image::before {
+            content: '🍝';
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.3;
+            top: 20px;
+            right: 20px;
+        }
+        
+        .recipe-card:nth-child(2) .recipe-image::before {
+            content: '🥘';
+        }
+        
+        .recipe-card:nth-child(3) .recipe-image::before {
+            content: '🍲';
+        }
+        
+        .recipe-card:nth-child(4) .recipe-image::before {
+            content: '🍗';
+        }
+        
+        .recipe-card:nth-child(5) .recipe-image::before {
+            content: '🥩';
+        }
+        
+        .recipe-card:nth-child(6) .recipe-image::before {
+            content: '🍛';
+        }
+        
+        .difficulty-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #8B4513;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .recipe-content {
+            padding: 2rem;
+        }
+        
+        .recipe-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #333;
+            margin-bottom: 0.8rem;
+            line-height: 1.3;
+        }
+        
+        .recipe-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: #666;
+            flex-wrap: wrap;
+        }
+        
+        .recipe-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        .recipe-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .recipe-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        
+        .recipe-tag {
+            background: #f8f9fa;
+            color: #666;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .view-recipe-btn {
+            background: #8B4513;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+        }
+        
+        .view-recipe-btn:hover {
+            background: #6d3410;
+            transform: translateY(-2px);
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, #8B4513 0%, #a0521a 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .newsletter::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/></g></svg>') repeat;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        
+        .newsletter-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .newsletter h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .newsletter p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            max-width: 450px;
+            margin: 0 auto;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background: white;
+            outline: none;
+        }
+        
+        .newsletter-form button {
+            background: #333;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .newsletter-form button:hover {
+            background: #222;
+            transform: scale(1.05);
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: #f5f1eb;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section ul li a:hover {
+            color: #f5f1eb;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 1rem;
+            text-align: center;
+            color: #ccc;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 1rem 0;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-stats {
+                gap: 1rem;
+            }
+            
+            .filter-container {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                max-width: 100%;
+                gap: 1rem;
+                padding: 1rem;
+            }
+            
+            .container {
+                padding: 0 15px;
+            }
+            
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                gap: 0.5rem;
+            }
+            
+            .stat {
+                padding: 0.8rem;
+                min-width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Gluten-Free Dinner Recipes",
+        "description": "Collection of satisfying gluten-free dinner recipes including pasta dishes, casseroles, and hearty family meals",
+        "url": "https://glutenfreekitchen.com/recipes/dinner",
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Dinner Recipes",
+            "numberOfItems": 6,
+            "itemListElement": [
+                {
+                    "@type": "Recipe",
+                    "position": 1,
+                    "name": "Gluten-Free Creamy Pasta Primavera",
+                    "description": "Rich and creamy pasta loaded with fresh vegetables",
+                    "prepTime": "PT35M",
+                    "recipeYield": "6 servings"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipe_page.html" class="active">Recipes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="recipes.html">Recipes</a>
+                <span class="breadcrumb-separator">›</span>
+                <span>Dinner Recipes</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Gluten-Free Dinner Recipes</h1>
+                    <p>End your day with satisfaction using our collection of hearty, family-friendly gluten-free dinner recipes. From comforting pasta dishes to protein-packed casseroles, every meal brings everyone to the table with joy.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">35+</span>
+                            <span class="stat-label">Recipes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">45 min</span>
+                            <span class="stat-label">Average Time</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-label">Avg Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="filter-tags">
+                        <span class="filter-tag active">All</span>
+                        <span class="filter-tag">One-Pot</span>
+                        <span class="filter-tag">Family-Friendly</span>
+                        <span class="filter-tag">Quick (30 min)</span>
+                        <span class="filter-tag">Vegetarian</span>
+                        <span class="filter-tag">High-Protein</span>
+                        <span class="filter-tag">Meal Prep</span>
+                    </div>
+                    <div class="sort-dropdown">
+                        <select class="sort-select">
+                            <option>Sort by Popularity</option>
+                            <option>Sort by Time</option>
+                            <option>Sort by Rating</option>
+                            <option>Sort by Newest</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recipe Grid -->
+        <section class="featured-recipes">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Family Favorite Dinners</h2>
+                    <p>Our most beloved and tested dinner recipes that bring families together around the table</p>
+                </div>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Creamy Pasta Primavera</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Gluten-Free Creamy Pasta Primavera</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 35 min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Rich, creamy pasta loaded with fresh seasonal vegetables. A colorful and nutritious dinner that's ready in under 40 minutes.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Vegetarian</span>
+                                <span class="recipe-tag">Family-Friendly</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>Chicken & Rice Casserole</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>One-Pot Chicken & Rice Casserole</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 55 min</span>
+                                <span>👥 8 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Comforting casserole with tender chicken, seasoned rice, and vegetables. Perfect for meal prep or feeding a crowd.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">One-Pot</span>
+                                <span class="recipe-tag">Meal Prep</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Hearty Beef Stew</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Hearty Gluten-Free Beef Stew</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 2h 15min</span>
+                                <span>👥 6 servings</span>
+                                <span>⭐ 4.9/5</span>
+                            </div>
+                            <p class="recipe-description">Slow-cooked beef stew with tender vegetables and rich, savory broth. Comfort food at its finest for cold evenings.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Slow-Cooked</span>
+                                <span class="recipe-tag">High-Protein</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Herb-Crusted Salmon</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Herb-Crusted Baked Salmon</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 25 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.7/5</span>
+                            </div>
+                            <p class="recipe-description">Flaky salmon with a crispy herb crust, served with roasted vegetables. A healthy, elegant dinner ready in 25 minutes.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Quick (30 min)</span>
+                                <span class="recipe-tag">Vegetarian</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Never Miss a Dinner Recipe</h2>
+                    <p>Get our latest dinner recipes, meal planning tips, and family-friendly guides delivered to your inbox weekly</p>
+                    <form class="newsletter-form" action="/newsletter" method="post">
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Recipes</h3>
+                    <ul>
+                        <li><a href="/recipes/breakfast">Breakfast</a></li>
+                        <li><a href="/recipes/desserts">Desserts</a></li>
+                        <li><a href="/recipes/bread">Bread & Baking</a></li>
+                        <li><a href="/recipes/dinner">Dinner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="gluten-free-guide.html">Gluten-Free Guide</a></li>
+                        <li><a href="ingredient-substitutions.html">Substitutions</a></li>
+                        <li><a href="tips.html">Baking Tips</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="newsletter.html">Newsletter</a></li>
+                        <li><a href="#" rel="nofollow">Facebook</a></li>
+                        <li><a href="#" rel="nofollow">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms of Service</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="cookies-policy.html">Cookies Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+
+        // Filter functionality
+        document.querySelectorAll('.filter-tag').forEach(tag => {
+            tag.addEventListener('click', function() {
+                document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                // Add actual filtering logic here
+            });
+        });
+
+        // Sort functionality
+        document.querySelector('.sort-select').addEventListener('change', function() {
+            // Add actual sorting logic here
+            console.log('Sorting by:', this.value);
+        });
+
+        // Recipe card click handlers
+        document.querySelectorAll('.recipe-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (e.target.tagName !== 'BUTTON') {
+                    // Navigate to recipe detail page
+                    const recipeName = this.querySelector('h3').textContent;
+                    console.log('Navigating to:', recipeName);
+                }
+            });
+        });
+
+        // Newsletter form handling
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            // Handle newsletter signup
+            alert('Thank you for subscribing! You\'ll receive our latest dinner recipes soon. (This is a demo)');
+            this.reset();
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Lazy loading simulation
+        const observeElements = () => {
+            const images = document.querySelectorAll('.recipe-image');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+            
+            images.forEach(img => {
+                img.style.opacity = '0';
+                img.style.transform = 'translateY(20px)';
+                img.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(img);
+            });
+        };
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            observeElements();
+        });
+    </script>
+</body>
+</html>30 min)</span>
+                                <span class="recipe-tag">High-Protein</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Medium</div>
+                            <span>BBQ Pulled Pork</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Slow Cooker BBQ Pulled Pork</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 6 hours</span>
+                                <span>👥 8 servings</span>
+                                <span>⭐ 4.8/5</span>
+                            </div>
+                            <p class="recipe-description">Tender, smoky pulled pork with homemade gluten-free BBQ sauce. Set it and forget it for an easy weeknight dinner.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Slow Cooker</span>
+                                <span class="recipe-tag">Meal Prep</span>
+                            </div>
+                            <button class="view-recipe-btn">View Recipe</button>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <div class="difficulty-badge">Easy</div>
+                            <span>Veggie Fried Rice</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Colorful Veggie Fried Rice</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 20 min</span>
+                                <span>👥 4 servings</span>
+                                <span>⭐ 4.6/5</span>
+                            </div>
+                            <p class="recipe-description">Quick and colorful fried rice packed with fresh vegetables and scrambled eggs. Perfect for using up leftover rice.</p>
+                            <div class="recipe-tags">
+                                <span class="recipe-tag">Quick (

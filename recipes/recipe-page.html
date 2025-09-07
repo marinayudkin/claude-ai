@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gluten-Free Recipes | GlutenFree Kitchen</title>
+    <link rel="stylesheet" href="/css/recipes-page.css">
+    <meta name="description" content="Browse our collection of delicious gluten-free recipes. From breakfast to dinner, desserts to bread - find your perfect gluten-free dish.">
+    <meta name="keywords" content="gluten free recipes, celiac recipes, wheat free cooking, gluten free breakfast, gluten free dinner, gluten free desserts">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">GlutenFree Kitchen</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recipes/recipe-page.html">Recipes</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/index.html">Home</a> > <span>Recipes</span>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="recipes-hero">
+            <div class="container">
+                <h1>Gluten-Free Recipes</h1>
+                <p>Discover our complete collection of tested, delicious gluten-free recipes. From quick weeknight dinners to special occasion treats, find your next favorite dish.</p>
+            </div>
+        </section>
+
+        <!-- Search & Filter -->
+        <section class="search-filter-section">
+            <div class="container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search recipes...">
+                    <button type="button">Search</button>
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active">All Recipes</button>
+                    <button class="filter-tab">Breakfast</button>
+                    <button class="filter-tab">Lunch</button>
+                    <button class="filter-tab">Dinner</button>
+                    <button class="filter-tab">Desserts</button>
+                    <button class="filter-tab">Bread & Baking</button>
+                    <button class="filter-tab">Quick & Easy</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recipe Categories -->
+        <section class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Recipe Categories</h2>
+                    <p>Browse recipes by category to find exactly what you're looking for</p>
+                </div>
+                <div class="categories-grid">
+                    <a href="recipes/breakfeast/breakfast_recipes.html" class="category-card">
+                        <div class="category-image">
+                            <img src="assets/photo-video/pancake-unsplash.jpg" alt="Breakfast Recipes">
+                        </div>
+                        <div class="category-content">
+                            <h3>Breakfast</h3>
+                            <p>Start your day right with fluffy pancakes, hearty oatmeal, and delicious breakfast breads.</p>
+                            <div class="recipe-count">24 recipes</div>
+                        </div>
+                    </a>
+
+                    <a href="recipes/dinner/dinner_page.html" class="category-card">
+                        <div class="category-image">
+                            <img src="assets/photo-video/italian-pasta-unsplash.jpg" alt="Dinner Recipes">
+                        </div>
+                        <div class="category-content">
+                            <h3>Dinner</h3>
+                            <p>Satisfying dinner recipes that the whole family will love, from pasta to hearty casseroles.</p>
+                            <div class="recipe-count">36 recipes</div>
+                        </div>
+                    </a>
+
+                    <a href="recipes/desserts/desserts.html" class="category-card">
+                        <div class="category-image">
+                            <img src="assets/photo-video/choco-chips-unsplash.jpg" alt="Dessert Recipes">
+                        </div>
+                        <div class="category-content">
+                            <h3>Desserts</h3>
+                            <p>Indulgent cookies, cakes, and sweet treats that no one will guess are gluten-free.</p>
+                            <div class="recipe-count">28 recipes</div>
+                        </div>
+                    </a>
+
+                    <a href="recipes/bread/bread-baking.html" class="category-card">
+                        <div class="category-image">
+                            <span>Bread Image</span>
+                        </div>
+                        <div class="category-content">
+                            <h3>Bread & Baking</h3>
+                            <p>Master the art of gluten-free baking with our tested bread, muffin, and pastry recipes.</p>
+                            <div class="recipe-count">18 recipes</div>
+                        </div>
+                    </a>
+
+                    <a href="recipes/salads/salads_page.html" class="category-card">
+                        <div class="category-image">
+                            <img src="assets/photo-video/vegetables-unsplash.jpg" alt="Salad Recipes">
+                        </div>
+                        <div class="category-content">
+                            <h3>Salads</h3>
+                            <p>Fresh, vibrant salads perfect as sides or complete meals, all naturally gluten-free.</p>
+                            <div class="recipe-count">22 recipes</div>
+                        </div>
+                    </a>
+
+                    <a href="recipes/world-kitchen/worldwide_gluten_free_dishes.html" class="category-card">
+                        <div class="category-image">
+                            <span>International Food</span>
+                        </div>
+                        <div class="category-content">
+                            <h3>World Kitchen</h3>
+                            <p>Discover naturally gluten-free dishes from cuisines around the world.</p>
+                            <div class="recipe-count">31 recipes</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Recipes Grid -->
+        <section class="recipes-grid-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Popular Recipes</h2>
+                    <p>Our most loved and frequently made gluten-free recipes</p>
+                </div>
+                <div class="recipes-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <a href="cookies-recipe.html">
+                                <img src="assets/photo-video/choco-chips-unsplash.jpg" alt="Chocolate Chip Cookies">
+                            </a>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Perfect Chocolate Chip Cookies</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 25 min</span>
+                                <span>👥 12 cookies</span>
+                                <span class="difficulty">Easy</span>
+                            </div>
+                            <p class="recipe-description">Soft, chewy cookies loaded with chocolate chips. The perfect gluten-free treat.</p>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <a href="pancakes-recipe.html">
+                                <img src="assets/photo-video/pancake-unsplash.jpg" alt="Fluffy Pancakes">
+                            </a>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Fluffy Gluten-Free Pancakes</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 15 min</span>
+                                <span>👥 4 servings</span>
+                                <span class="difficulty">Easy</span>
+                            </div>
+                            <p class="recipe-description">Light, fluffy pancakes perfect for weekend mornings with your favorite toppings.</p>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <a href="pasta-recipe.html">
+                                <img src="assets/photo-video/italian-pasta-unsplash.jpg" alt="Gluten-Free Pasta">
+                            </a>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Creamy Garlic Pasta</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 30 min</span>
+                                <span>👥 4 servings</span>
+                                <span class="difficulty medium">Medium</span>
+                            </div>
+                            <p class="recipe-description">Rich, creamy pasta dish that's ready in under 30 minutes and packed with flavor.</p>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <span>Banana Bread</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Moist Banana Bread</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 1 hr 15 min</span>
+                                <span>👥 8 slices</span>
+                                <span class="difficulty">Easy</span>
+                            </div>
+                            <p class="recipe-description">Incredibly moist and flavorful banana bread that's perfect with coffee or tea.</p>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="assets/photo-video/vegetables-unsplash.jpg" alt="Mediterranean Salad">
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Mediterranean Quinoa Salad</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 20 min</span>
+                                <span>👥 6 servings</span>
+                                <span class="difficulty">Easy</span>
+                            </div>
+                            <p class="recipe-description">Fresh, healthy salad packed with vegetables, herbs, and protein-rich quinoa.</p>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <span>Chicken Stir Fry</span>
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Quick Chicken Stir Fry</h3>
+                            <div class="recipe-meta">
+                                <span>⏱️ 25 min</span>
+                                <span>👥 4 servings</span>
+                                <span class="difficulty">Easy</span>
+                            </div>
+                            <p class="recipe-description">Colorful, nutritious stir fry with tender chicken and crisp vegetables in savory sauce.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Never Miss a Recipe</h2>
+                <p>Get our latest gluten-free recipes and tips delivered straight to your inbox</p>
+                <form class="newsletter-form" action="newsletter.html" method="post">
+                    <input type="email" name="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Recipes</h3>
+                    <ul>
+
+                        <div class="recipe-categories">
+                            <a href="/recipes/breakfast/breakfast-recipes.html" class="category-card">
+                                <h3>Breakfast</h3>
+                                <p>Start your day right</p>
+                            </a>
+                            <a href="/recipes/dinner/dinner-recipes.html" class="category-card">
+                                <h3>Dinner</h3>
+                                <p>Hearty evening meals</p>
+                            </a>
+                            <a href="/recipes/salads/salads-recipes.html" class="category-card">
+                                <h3>Salads</h3>
+                                <p>Fresh and healthy</p>
+                            </a>
+                            <!-- etc -->
+                        </div>
+                        
+                        <!-- All recipes grid -->
+                        <div class="all-recipes-grid">
+                            <!-- Mix of recipes from all categories -->
+                        </div>
+                        <a href="/recipes/dinner/dinner-recipes.html" class="category-card"></a>
+                        <li><a href="recipes/breakfeast/breakfast_recipes.html">Breakfast</a></li>
+                        <li><a href="recipes/desserts/desserts.html">Desserts</a></li>
+                        <li><a href="recipes/bread/bread-baking.html">Bread & Baking</a></li>
+                        <li><a href="recipes/dinner/dinner_page.html">Dinner</a></li>
+                        <li><a href="recipes/gathering-and-good-time/gathering_page.html">Gathering & Good Time</a></li>
+                        <li><a href="recipes/naturally-gluten-free/naturally_gluten_free_page.html">Naturally Gluten Free</a></li>
+                        <li><a href="recipes/salads/salads_page.html">Salads</a></li>
+                        <li><a href="recipes/world-kitchen/worldwide_gluten_free_dishes.html">Worldwide Gluten Free Dishes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="gluten-free-guide.html">Gluten-Free Guide</a></li>
+                        <li><a href="ingredient-substitutions.html">Substitutions</a></li>
+                        <li><a href="tips.html">Baking Tips</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="newsletter.html">Newsletter</a></li>
+                        <li><a href="#" rel="nofollow">Facebook</a></li>
+                        <li><a href="#" rel="nofollow">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="/legal/privacy.html">Privacy Policy</a></li>
+                        <li><a href="/legal/terms_conditions.html">Terms of Service</a></li>
+                        <li><a href="/legal/disclaimer.html">Disclaimer</a></li>
+                        <li><a href="/legal/cookies-policy.html">Cookies Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GlutenFree Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

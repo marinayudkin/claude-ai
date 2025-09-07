@@ -1,0 +1,341 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Naturally Gluten-Free</title>
+    <meta name="description"
+        content="Learn about Naturally Gluten-Free and our mission to share delicious, naturally gluten-free recipes with the world.">
+    <link rel="icon" type="image/x-icon" href="/assets/images/icons/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: #333333;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .timeline-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -20px;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 20px;
+            background-color: #a0522d;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Header Component -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center">
+                <img src="http://static.photos/food/200x200/1" alt="Naturally Gluten-Free Logo"
+                    class="h-12 w-12 rounded-full">
+                <span class="ml-3 text-2xl font-bold text-charcoal">Naturally Gluten-Free</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8">
+                <a href="../index.html" class="text-charcoal hover:text-terracotta font-medium">Home</a>
+                <a href="../recipes/index.html" class="text-charcoal hover:text-terracotta font-medium">Recipes</a>
+                <a href="../cookbook/index.html" class="text-charcoal hover:text-terracotta font-medium">Cookbook</a>
+                <a href="../videos/index.html" class="text-charcoal hover:text-terracotta font-medium">Videos</a>
+                <a href="index.html" class="text-terracotta font-medium">About</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <button class="md:hidden">
+                    <i data-feather="menu"></i>
+                </button>
+                <button class="hidden md:block">
+                    <i data-feather="search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Hero -->
+    <section class="bg-beige py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Our Story</h1>
+            <p class="text-xl max-w-3xl mx-auto">Discover the journey behind Naturally Gluten-Free and our mission to
+                make gluten-free eating simple, healthy, and delicious.</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center mb-16">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8" data-aos="fade-right">
+                    <img src="http://static.photos/people/640x360/20" alt="Sarah in the Kitchen"
+                        class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6">Hi, I'm Sarah</h2>
+                    <p class="mb-4">After being diagnosed with celiac disease in 2015, I struggled to find gluten-free
+                        recipes that were both delicious and made with whole, natural ingredients. Most options relied
+                        heavily on processed substitutes that left me feeling unsatisfied.</p>
+                    <p class="mb-4">That's when I decided to focus on foods that are naturally gluten-free - whole
+                        grains like quinoa and rice, fresh fruits and vegetables, lean proteins, and dairy. I discovered
+                        that gluten-free eating could be simple, healthy, and most importantly, delicious when you focus
+                        on the right ingredients.</p>
+                    <p>Naturally Gluten-Free was born from my desire to share these discoveries with others who might be
+                        on a similar journey.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse items-center mb-16">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pl-8" data-aos="fade-left">
+                    <img src="http://static.photos/food/640x360/207" alt="Gluten-Free Ingredients"
+                        class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-6">Our Philosophy</h2>
+                    <p class="mb-4">At Naturally Gluten-Free, we believe in focusing on what you <em>can</em> eat rather
+                        than what you can't. Our recipes highlight naturally gluten-free ingredients that are wholesome,
+                        nutritious, and packed with flavor.</p>
+                    <p class="mb-4">We avoid processed gluten-free substitutes whenever possible, instead creating
+                        recipes that celebrate the natural flavors of whole foods. This approach not only makes
+                        gluten-free eating more enjoyable but also healthier.</p>
+                    <p>Whether you're gluten-free by necessity or by choice, we're here to show you how delicious and
+                        varied gluten-free eating can be.</p>
+                </div>
+            </div>
+
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-8">Our Journey</h2>
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- Timeline -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="heart" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2015</h3>
+                            <p class="text-gray-600">Sarah diagnosed with celiac disease and begins her gluten-free
+                                journey</p>
+                        </div>
+
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up" data-aos-delay="100">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="book" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2017</h3>
+                            <p class="text-gray-600">Started sharing recipes with friends and family</p>
+                        </div>
+
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up" data-aos-delay="200">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="globe" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2018</h3>
+                            <p class="text-gray-600">Launched Naturally Gluten-Free blog</p>
+                        </div>
+
+                        <!-- Timeline Item 4 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="users" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2020</h3>
+                            <p class="text-gray-600">Reached 100,000 monthly readers</p>
+                        </div>
+
+                        <!-- Timeline Item 5 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up" data-aos-delay="100">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="book-open" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2021</h3>
+                            <p class="text-gray-600">Published first cookbook</p>
+                        </div>
+
+                        <!-- Timeline Item 6 -->
+                        <div class="timeline-item relative text-center" data-aos="fade-up" data-aos-delay="200">
+                            <div
+                                class="w-16 h-16 bg-terracotta rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-feather="award" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">2023</h3>
+                            <p class="text-gray-600">Recognized as top gluten-free food blog</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-beige rounded-lg p-8 md:p-12 text-center" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-6">Join Our Community</h2>
+                <p class="mb-8 max-w-2xl mx-auto">We're more than just a recipe blog - we're a community of people
+                    passionate about delicious, healthy gluten-free eating. Join us on social media or subscribe to our
+                    newsletter to be part of the journey.</p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <a href="../about/subscribe.html"
+                        class="bg-terracotta hover:bg-charcoal text-white px-6 py-3 rounded-full font-medium transition duration-300">Subscribe</a>
+                    <a href="../contact.html"
+                        class="border-2 border-terracotta text-terracotta hover:bg-terracotta hover:text-white px-6 py-3 rounded-full font-medium transition duration-300">Contact
+                        Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Meet the Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-beige rounded-lg overflow-hidden shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/people/640x360/21" alt="Sarah" class="w-full h-64 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Sarah Johnson</h3>
+                        <p class="text-terracotta mb-2">Founder & Recipe Developer</p>
+                        <p class="text-gray-600">Sarah creates and tests all the recipes you see on the blog, drawing
+                            from her personal experience with celiac disease.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-beige rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/people/640x360/22" alt="Michael" class="w-full h-64 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Michael Chen</h3>
+                        <p class="text-terracotta mb-2">Photographer & Videographer</p>
+                        <p class="text-gray-600">Michael brings our recipes to life through stunning photography and
+                            engaging video content.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bg-beige rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/people/640x360/23" alt="Emma" class="w-full h-64 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Emma Rodriguez</h3>
+                        <p class="text-terracotta mb-2">Nutritionist & Writer</p>
+                        <p class="text-gray-600">Emma ensures our recipes are not only delicious but also nutritionally
+                            balanced and health-focused.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-terracotta text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Stay Updated</h2>
+            <p class="mb-8 max-w-2xl mx-auto">Subscribe to our newsletter for new recipes, cooking tips, and gluten-free
+                living advice.</p>
+            <form class="max-w-md mx-auto">
+                <div class="flex">
+                    <input type="email" placeholder="Your email address"
+                        class="flex-grow px-4 py-3 rounded-l-lg focus:outline-none text-charcoal">
+                    <button type="submit"
+                        class="bg-gold hover:bg-charcoal text-charcoal px-6 py-3 rounded-r-lg font-medium transition duration-300">Subscribe</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Component -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Naturally Gluten-Free</h3>
+                    <p class="mb-4">Delicious recipes that are naturally free from gluten.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-gold"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-gold"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-gold"><i data-feather="youtube"></i></a>
+                        <a href="#" class="hover:text-gold"><i data-feather="pinterest"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Recipes</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../recipes/breakfast.html" class="hover:text-gold">Breakfast</a></li>
+                        <li><a href="../recipes/main-course.html" class="hover:text-gold">Main Course</a></li>
+                        <li><a href="../recipes/desserts.html" class="hover:text-gold">Desserts</a></li>
+                        <li><a href="../recipes/bread.html" class="hover:text-gold">Bread</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../cookbook/index.html" class="hover:text-gold">Cookbook</a></li>
+                        <li><a href="../videos/index.html" class="hover:text-gold">Videos</a></li>
+                        <li><a href="../challenge/index.html" class="hover:text-gold">Cooking Challenge</a></li>
+                        <li><a href="../faq.html" class="hover:text-gold">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-gold">About</a></li>
+                        <li><a href="../contact.html" class="hover:text-gold">Contact</a></li>
+                        <li><a href="../press.html" class="hover:text-gold">Press</a></li>
+                        <li><a href="../privacy-policy.html" class="hover:text-gold">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Naturally Gluten-Free. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+
+</html>
+
+
+I've created three key pages for your gluten-free food blog:
+1. The homepage (index.html) with featured recipes, about section, and newsletter signup
+2. The recipes index page with categorized recipes and pagination
+3. The about page with your story, philosophy, timeline, and team section
+
+Each page includes:
+- Responsive design using Tailwind CSS
+- Your specified color palette
+- SEO-friendly structure
+- Consistent header and footer components
+- AOS animations for scroll effects
+- Feather icons for visual elements
+- Placeholder images from static.photos
+
+Would you like me to continue with additional pages from your roadmap? I can create the cookbook page, videos page, or
+any other specific recipe category pages next.

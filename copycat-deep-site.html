@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copycat Recipes | Artisan Eats</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        white: '#ffffff',
+                        beige: '#f9f6f1',
+                        charcoal: '#333333',
+                        terracotta: '#a0522d',
+                        sage: '#c3d9c4',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link:hover {
+            color: #a0522d;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: #a0522d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a4526;
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .ingredient-list li:before {
+            content: "•";
+            color: #a0522d;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-charcoal font-sans">
+    <!-- Navigation -->
+    <nav class="bg-beige py-4 px-6 shadow-sm">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-terracotta">Artisan Eats</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="breakfast.html" class="nav-link font-medium">Breakfast</a>
+                <a href="condiments.html" class="nav-link font-medium">Condiments</a>
+                <a href="copycat.html" class="nav-link font-medium text-terracotta">Copycat Recipes</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-charcoal text-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-32 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6">Copycat Recipes</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Recreate famous restaurant dishes at home with our
+                tested and perfected recipes.</p>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-beige to-transparent"></div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="py-16 bg-beige">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-serif font-bold mb-4">Our Most Popular Copycats</h2>
+                <p class="text-lg max-w-2xl mx-auto">These recipes have been meticulously tested to match your favorite
+                    restaurant dishes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe 1 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/301" alt="Pasta" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Famous Fettuccine Alfredo</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">45 min</span>
+                        </div>
+                        <p class="mb-4">Creamy, indulgent pasta just like the iconic Italian restaurant version.</p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe1" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 2 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/302" alt="Burger"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Secret Sauce Burger</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">30 min</span>
+                        </div>
+                        <p class="mb-4">The legendary fast food burger with its signature sauce, recreated at home.</p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe2" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 3 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/303" alt="Chicken"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Spicy Fried Chicken</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">1 hr</span>
+                        </div>
+                        <p class="mb-4">Nashville-style hot chicken with the perfect balance of heat and flavor.</p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe3" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 4 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/304" alt="Pizza" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Chicago Deep Dish</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">2 hrs</span>
+                        </div>
+                        <p class="mb-4">The iconic deep dish pizza with buttery crust and layers of cheese and toppings.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe4" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 5 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/305" alt="Tacos" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Fish Tacos</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">40 min</span>
+                        </div>
+                        <p class="mb-4">West coast style fish tacos with crispy beer-battered cod and creamy slaw.</p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe5" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 6 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden recipe-card transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/640x360/306" alt="Pancakes"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-serif font-bold text-terracotta">Fluffy Pancakes</h3>
+                            <span class="bg-sage bg-opacity-30 text-xs px-2 py-1 rounded-full">25 min</span>
+                        </div>
+                        <p class="mb-4">The famous diner-style pancakes that are impossibly light and fluffy.</p>
+                        <div class="flex justify-between items-center">
+                            <a href="#recipe6" class="text-terracotta font-medium flex items-center">
+                                View Recipe <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                            <div class="flex text-gold">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipe -->
+    <section class="py-16 bg-white" id="recipe1">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-bold mb-8 text-center">Featured Recipe: Famous Fettuccine Alfredo</h2>
+
+            <div class="mb-8">
+                <img src="http://static.photos/food/1024x576/301" alt="Fettuccine Alfredo"
+                    class="w-full h-auto rounded-lg">
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-beige p-6 rounded-lg">
+                    <h3 class="font-serif font-bold mb-4 text-terracotta">Ingredients</h3>
+                    <ul class="ingredient-list space-y-2">
+                        <li>1 lb fettuccine pasta</li>
+                        <li>1 cup heavy cream</li>
+                        <li>1/2 cup unsalted butter</li>
+                        <li>1 1/2 cups freshly grated Parmesan</li>
+                        <li>1/4 tsp freshly grated nutmeg</li>
+                        <li>Salt and white pepper to taste</li>
+                        <li>Fresh parsley for garnish</li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-2">
+                    <h3 class="font-serif font-bold mb-4 text-terracotta">Instructions</h3>
+                    <ol class="space-y-4 list-decimal list-inside">
+                        <li>Cook the fettuccine in a large pot of boiling salted water until al dente. Reserve 1/2 cup
+                            of pasta water before draining.</li>
+                        <li>In a large skillet, melt the butter over medium heat. Add the heavy cream and bring to a
+                            gentle simmer.</li>
+                        <li>Reduce heat to low and gradually whisk in the Parmesan cheese until fully melted and smooth.
+                        </li>
+                        <li>Stir in the nutmeg, salt, and white pepper to taste.</li>
+                        <li>Add the drained pasta to the sauce, tossing to coat evenly. If needed, add reserved pasta
+                            water a tablespoon at a time to reach desired consistency.</li>
+                        <li>Serve immediately garnished with additional Parmesan and fresh parsley.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="bg-sage bg-opacity-20 p-6 rounded-lg">
+                <h3 class="font-serif font-bold mb-4 text-terracotta">Chef's Tips</h3>
+                <p class="mb-4">For the authentic restaurant experience, use freshly grated high-quality Parmesan (never
+                    pre-shredded) and serve the pasta in warmed bowls. The secret to the ultra-creamy texture is the
+                    combination of butter and heavy cream emulsified with the starchy pasta water.</p>
+                <div class="flex items-center">
+                    <div
+                        class="w-10 h-10 rounded-full bg-terracotta bg-opacity-20 flex items-center justify-center mr-3">
+                        <i data-feather="user" class="text-terracotta"></i>
+                    </div>
+                    <div>
+                        <p class="font-medium">Chef Michael</p>
+                        <p class="text-sm">Head Chef, Artisan Eats</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-charcoal text-white text-center">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-bold mb-6">Get More Recipes</h2>
+            <p class="mb-8">Sign up for our weekly newsletter and receive exclusive copycat recipes straight to your
+                inbox.</p>
+            <form class="flex max-w-md mx-auto">
+                <input type="email" placeholder="Your email address"
+                    class="px-6 py-4 rounded-l-lg w-full text-charcoal">
+                <button type="submit" class="bg-gold text-charcoal px-6 py-4 rounded-r-lg font-medium">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-beige py-12">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-serif font-bold mb-4 text-terracotta">Artisan Eats</h3>
+                <p class="mb-4">Crafting exceptional food experiences since 2010.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-charcoal hover:text-terracotta"><i data-feather="instagram"></i></a>
+                    <a href="#" class="text-charcoal hover:text-terracotta"><i data-feather="facebook"></i></a>
+                    <a href="#" class="text-charcoal hover:text-terracotta"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-terracotta">Explore</h4>
+                <ul class="space-y-2">
+                    <li><a href="breakfast.html" class="hover:text-terracotta">Breakfast</a></li>
+                    <li><a href="condiments.html" class="hover:text-terracotta">Condiments</a></li>
+                    <li><a href="copycat.html" class="hover:text-terracotta">Copycat Recipes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-terracotta">Contact</h4>
+                <ul class="space-y-2">
+                    <li class="flex items-center"><i data-feather="mail" class="mr-2 w-4 h-4"></i> hello@artisaneats.com
+                    </li>
+                    <li class="flex items-center"><i data-feather="phone" class="mr-2 w-4 h-4"></i> (555) 123-4567</li>
+                    <li class="flex items-center"><i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 123 Food St,
+                        Culinary City</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 text-terracotta">Recipe Categories</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-terracotta">Italian Favorites</a></li>
+                    <li><a href="#" class="hover:text-terracotta">American Classics</a></li>
+                    <li><a href="#" class="hover:text-terracotta">Asian Inspirations</a></li>
+                    <li><a href="#" class="hover:text-terracotta">Dessert Copycats</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>AOS.init();</script>
+    <script>feather.replace();</script>
+</body>
+
+</html>
