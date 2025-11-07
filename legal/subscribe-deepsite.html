@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe | Savory Spoon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        white: '#ffffff',
+                        beige: '#f9f6f1',
+                        charcoal: '#333333',
+                        terracotta: '#a0522d',
+                        sage: '#c3d9c4',
+                        gold: '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: #333333;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .subscribe-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('http://static.photos/food/1200x630/16');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-beige">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-xl font-bold text-charcoal">Savory Spoon</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-charcoal hover:text-terracotta">Home</a>
+                    <a href="soups.html" class="text-charcoal hover:text-terracotta">Soups</a>
+                    <a href="tacos.html" class="text-charcoal hover:text-terracotta">Tacos</a>
+                    <a href="subscribe.html"
+                        class="px-4 py-2 bg-terracotta text-white rounded-md hover:bg-charcoal">Subscribe</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="text-charcoal">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="subscribe-bg h-64 flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h1 class="text-4xl font-bold mb-4">Join Our Community</h1>
+            <p class="text-xl">Get exclusive recipes and cooking tips delivered weekly</p>
+        </div>
+    </section>
+
+    <!-- Subscription Form -->
+    <section class="py-16">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <h2 class="text-2xl font-bold mb-6 text-center">Subscribe to Our Newsletter</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-charcoal mb-1">Full Name</label>
+                        <input type="text" id="name"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-terracotta focus:border-terracotta"
+                            placeholder="Your name">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-charcoal mb-1">Email Address</label>
+                        <input type="email" id="email"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-terracotta focus:border-terracotta"
+                            placeholder="your@email.com">
+                    </div>
+                    <div>
+                        <label class="flex items-center">
+                            <input type="checkbox" class="rounded text-terracotta focus:ring-terracotta">
+                            <span class="ml-2 text-sm text-charcoal">I'd like to receive weekly recipe emails</span>
+                        </label>
+                    </div>
+                    <div>
+                        <label class="flex items-center">
+                            <input type="checkbox" class="rounded text-terracotta focus:ring-terracotta">
+                            <span class="ml-2 text-sm text-charcoal">I'd like to receive occasional special
+                                offers</span>
+                        </label>
+                    </div>
+                    <div>
+                        <button type="submit"
+                            class="w-full py-3 px-4 bg-terracotta text-white font-medium rounded-md hover:bg-charcoal transition duration-300">Subscribe
+                            Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">What You'll Get</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-beige rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="book-open" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Weekly Recipes</h3>
+                    <p>Seasonal dishes with step-by-step instructions and beautiful photography.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-beige rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="shopping-bag" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Shopping Guides</h3>
+                    <p>Curated grocery lists and tips for selecting the best ingredients.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-beige rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="gift" class="text-terracotta"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Exclusive Content</h3>
+                    <p>Access to subscriber-only recipes, videos, and cooking tutorials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-beige">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Subscribers Say</h2>
+            <div class="space-y-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="bg-terracotta text-white rounded-full w-10 h-10 flex items-center justify-center mr-4">
+                            <span class="font-bold">JD</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Jamie D.</h4>
+                            <p class="text-sm text-gray-500">Subscriber for 2 years</p>
+                        </div>
+                    </div>
+                    <p>"The recipes have transformed my weeknight dinners. I've discovered so many new favorite dishes!"
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="bg-terracotta text-white rounded-full w-10 h-10 flex items-center justify-center mr-4">
+                            <span class="font-bold">MS</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Maria S.</h4>
+                            <p class="text-sm text-gray-500">Subscriber for 1 year</p>
+                        </div>
+                    </div>
+                    <p>"I love the seasonal focus and how the recipes help me eat with the rhythm of nature."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Savory Spoon</h3>
+                    <p>Sharing our passion for food through carefully crafted recipes and culinary stories.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-terracotta">Home</a></li>
+                        <li><a href="soups.html" class="hover:text-terracotta">Soups</a></li>
+                        <li><a href="tacos.html" class="hover:text-terracotta">Tacos</a></li>
+                        <li><a href="subscribe.html" class="hover:text-terracotta">Subscribe</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-terracotta"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-terracotta"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-terracotta"><i data-feather="twitter"></i></a>
+                        <a href="#" class="hover:text-terracotta"><i data-feather="pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Savory Spoon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+
+</html>
